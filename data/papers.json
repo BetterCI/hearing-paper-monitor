@@ -1,29 +1,6 @@
 {
-  "generated_at": "2026-11-28T10:35:18Z",
+  "generated_at": "2026-11-29T10:35:49Z",
   "papers": [
-    {
-      "title": "Towards individualized model-based audiology: Assessing the prediction accuracy and degrees of individualization of the auditory model FADE for hearing-impaired listeners in complex acoustic scenes",
-      "authors": [
-        "Merle Gerken",
-        "Birger Kollmeier",
-        "Anna Warzybok"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2027-01-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109882",
-      "url": "https://doi.org/10.1016/j.heares.2026.109882",
-      "abstract": null,
-      "publication_stage": "early_access",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [],
-      "tags": [
-        "clinical audiology"
-      ],
-      "source": "crossref",
-      "available_online_date": "2026-11-19",
-      "first_seen_at": "2026-11-19T10:28:23Z"
-    },
     {
       "title": "A binaural loudness model for evaluating round-window stimulation based on a physiological peripheral auditory front-end module",
       "authors": [
@@ -182,12 +159,12 @@
       "first_seen_at": "2026-10-16T07:17:30Z"
     },
     {
-      "title": "A tradeoff between reliability and dimensionality in the neural code for music",
+      "title": "A tradeoff between reliability and dimensionality in the neural code for music.",
       "authors": [
-        "Pauline G. Mouawad",
+        "Pauline G Mouawad",
         "Shievanie Sabesan",
-        "Alinka E. Greasley",
-        "Nicholas A. Lesica"
+        "Alinka E Greasley",
+        "Nicholas A Lesica"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -211,6 +188,7 @@
         "abstract_hash": "37a9ad726c91e2a0",
         "updated_at": "2026-10-06T09:06:26Z"
       },
+      "first_author_affiliation": "Ear Institute, University College London, London WC1X 8EE, UK.",
       "last_author_affiliation": "Ear Institute, University College London, London WC1X 8EE, UK. Electronic address: n.lesica@ucl.ac.uk.",
       "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
@@ -225,7 +203,7 @@
         "hearing aid",
         "machine learning"
       ],
-      "source": "crossref+pubmed",
+      "source": "pubmed",
       "available_online_date": "2026-09-29",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
@@ -891,7 +869,7 @@
       "first_seen_at": "2026-10-01T09:02:42Z"
     },
     {
-      "title": "Frequency, intensity, and reference dependence of scalp-recorded auditory evoked potentials in the common marmoset",
+      "title": "Frequency, intensity, and reference dependence of scalp-recorded auditory evoked potentials in the common marmoset.",
       "authors": [
         "Kosuke Itoh",
         "Naho Konoike",
@@ -920,6 +898,7 @@
         "abstract_hash": "d92c37d8e904b4c5",
         "updated_at": "2026-10-19T07:57:21Z"
       },
+      "first_author_affiliation": "Brain Research Institute, Niigata University, Niigata, Japan. Electronic address: itoh@bri.niigata-u.ac.jp.",
       "last_author_affiliation": "Institute for the Evolutionary Origins of Human Behavior, Kyoto University, Aichi, Japan.",
       "publication_stage": "early_access",
       "section": null,
@@ -932,7 +911,7 @@
         "Reference electrode"
       ],
       "tags": [],
-      "source": "crossref+pubmed",
+      "source": "pubmed",
       "available_online_date": "2026-09-29",
       "first_seen_at": "2026-10-04T08:30:51Z"
     },
@@ -2099,6 +2078,53 @@
       "first_seen_at": "2026-11-19T10:28:16Z"
     },
     {
+      "title": "Towards individualized model-based audiology: Assessing the prediction accuracy and degrees of individualization of the auditory model FADE for hearing-impaired listeners in complex acoustic scenes",
+      "authors": [
+        "Merle Gerken",
+        "Birger Kollmeier",
+        "Anna Warzybok"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-11-19",
+      "publication_date_precision": "day",
+      "doi": "10.1016/j.heares.2026.109882",
+      "url": "https://doi.org/10.1016/j.heares.2026.109882",
+      "abstract": "Speech recognition in noise is an essential quantity in audiology, characterizing individual human hearing performance. As a supporting tool in audiology, auditory models aim at systematically and precisely predicting the hearing performance in various listening conditions. However, current evaluations focus on simple acoustic conditions that differ from realistic listening scenarios, so an evaluation of the prediction accuracy of auditory models in complex acoustic scenes is required. In this study, speech recognition thresholds (SRTs) of age-matched normal-hearing and hearing-impaired listeners in standard conditions (S0N0 and S0N90) and complex acoustic scenes (living room, pub, underground station) were predicted by the Simulation Framework for Auditory Discrimination Experiments (FADE). For an application in model-based audiology aiming at a precise characterization of individual listeners, a particular focus was set on modeling inter-individual variability by applying three different individualization strategies of increasing complexity, based on the audiogram combined with a generic, pure-tone-average-based, or tone-in-noise-detection-based suprathreshold component. FADE showed good agreement with empirical SRTs across conditions but consistently predicted lower SRTs. An individualized suprathreshold component was beneficial for the prediction accuracy compared to the generic strategy, and the tone-in-noise based strategy resulted in the highest accuracy of model predictions. By predicting the overall effects of the acoustic conditions and individual speech recognition results, the findings demonstrate the applicability of auditory modeling in acoustically complex scenes and highlight the importance of suprathreshold auditory processing for individualized model-based audiology.",
+      "last_author_affiliation": "Medizinische Physik and Cluster of Excellence Hearing4all, Carl von Ossietzky Universität Oldenburg, Germany.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Automatic speech recognition",
+        "Complex acoustic scenes",
+        "Model-based audiology",
+        "Speech intelligibility",
+        "Speech intelligibility prediction"
+      ],
+      "tags": [
+        "clinical audiology",
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-19",
+      "first_seen_at": "2026-11-19T10:28:23Z",
+      "ai_analysis": {
+        "scientific_question": "在复杂声学场景中，听觉模型FADE对听力受损听者言语识别阈值的预测准确性如何，以及不同个体化策略对预测准确性的影响如何？",
+        "key_highlight": "FADE在标准与复杂场景下与实测SRT总体吻合但系统性偏低，且基于噪声中纯音检测的超阈上成分个体化策略预测准确性最高。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示超阈上听觉加工对个体化基于模型的听力学具有重要性，并支持听觉模型在声学复杂场景中的应用潜力。",
+        "evidence": [
+          "FADE showed good agreement with empirical SRTs across conditions but consistently predicted lower SRTs.",
+          "the tone-in-noise based strategy resulted in the highest accuracy of model predictions"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "842958b2cf110db0",
+        "updated_at": "2026-11-29T10:39:20Z"
+      }
+    },
+    {
       "title": "Erratum: Contrast factor for standing-wave radiation forces on spheres: Series expansion in powers of sphere radius [JASA Express Lett. 4 , 074001 (2024)]",
       "authors": [
         "Philip L. Marston"
@@ -2771,6 +2797,22 @@
       "doi": "10.1016/j.heares.2026.109875",
       "url": "https://doi.org/10.1016/j.heares.2026.109875",
       "abstract": "In cochlear implants (CIs), loudness grows with increasing pulse amplitude (PA) or pulse phase duration (PPD). With a fixed PPD, the current field and the spread of excitation (SOE) broaden with increasing PA; with a fixed PA, the SOE increases with PPD. Current spread has been shown to be greater with monopolar (MP) than with focused stimulation. The effects of level coding and stimulation mode may reflect different aspects of recruitment. In the present study, we investigated the effects of stimulation mode (MP or focused), level coding (PA or PPD), and cochlear region on loudness growth in Cochlear and Oticon Medical (OM) device users. All charge levels were log-transformed before analysis. Loudness growth was steeper with PA than with PPD coding (p < 0.05). Loudness growth was steeper with focused than with MP stimulation, but only in OM users (p < 0.05), with no effect of stimulation mode in Cochlear users. Loudness growth was steeper in the basal than in the apical or middle regions of the cochlea (p < 0.05). The variability in loudness growth across electrodes was larger with PA than with PPD coding, but only in OM users (p < 0.05), and larger with focused than with MP stimulation, but only in Cochlear users (p < 0.05). PPD level coding may benefit CI users in terms of slower loudness growth (which may improve intensity resolution), reduced current (which may reduce electrode interaction), and less variable loudness growth across electrodes (which may better represent the acoustic input signal).",
+      "ai_analysis": {
+        "scientific_question": "在人工耳蜗使用者中，刺激模式（单极或聚焦）、电平编码方式（脉冲幅度或脉冲相位时长）以及耳蜗区域如何影响响度增长？",
+        "key_highlight": "响度增长在脉冲幅度编码下比在脉冲相位时长编码下更陡，在耳蜗基底区比在顶区或中区更陡，而刺激模式的影响因设备品牌而异。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "脉冲相位时长编码可能带来更慢的响度增长、更小的电流以及跨电极更一致的响度增长，但这些潜在益处尚需进一步验证。",
+        "evidence": [
+          "Loudness growth was steeper with PA than with PPD coding (p < 0.05).",
+          "Loudness growth was steeper in the basal than in the apical or middle regions of the cochlea (p < 0.05)."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "0cd2a422d8ca7d7a",
+        "updated_at": "2026-11-28T10:39:00Z"
+      },
       "last_author_affiliation": "House Institute Foundation, Los Angeles, CA, USA; New York University Grossman School of Medicine, New York, NY, USA.",
       "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
@@ -2789,23 +2831,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-11-13",
-      "first_seen_at": "2026-11-13T09:40:33Z",
-      "ai_analysis": {
-        "scientific_question": "在人工耳蜗使用者中，刺激模式（单极或聚焦）、电平编码方式（脉冲幅度或脉冲相位时长）以及耳蜗区域如何影响响度增长？",
-        "key_highlight": "响度增长在脉冲幅度编码下比在脉冲相位时长编码下更陡，在耳蜗基底区比在顶区或中区更陡，而刺激模式的影响因设备品牌而异。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "脉冲相位时长编码可能带来更慢的响度增长、更小的电流以及跨电极更一致的响度增长，但这些潜在益处尚需进一步验证。",
-        "evidence": [
-          "Loudness growth was steeper with PA than with PPD coding (p < 0.05).",
-          "Loudness growth was steeper in the basal than in the apical or middle regions of the cochlea (p < 0.05)."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "0cd2a422d8ca7d7a",
-        "updated_at": "2026-11-28T10:39:00Z"
-      }
+      "first_seen_at": "2026-11-13T09:40:33Z"
     },
     {
       "title": "L3 acquisition of Mandarin Chinese stop consonants by learners with L1 Spanish/Thai and L2 English",
@@ -5684,22 +5710,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047228",
-      "url": "https://doi.org/10.1121/10.0047228",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:40Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -5712,6 +5722,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:50Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047228",
+      "url": "https://doi.org/10.1121/10.0047228",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -13750,21 +13776,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -13777,6 +13788,21 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -16624,22 +16650,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046571",
-      "url": "https://doi.org/10.1121/10.0046571",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:59Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -16652,6 +16662,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:56Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046571",
+      "url": "https://doi.org/10.1121/10.0046571",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:59Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -26681,22 +26707,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044504",
-      "url": "https://doi.org/10.1121/10.0044504",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:37Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -26709,6 +26719,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:36Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044504",
+      "url": "https://doi.org/10.1121/10.0044504",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:37Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -55580,17 +55606,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Editorial Board",
@@ -55611,18 +55638,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -64602,22 +64628,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043829",
-      "url": "https://doi.org/10.1121/10.0043829",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:27Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -64630,6 +64640,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:34Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043829",
+      "url": "https://doi.org/10.1121/10.0043829",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:27Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -71732,23 +71758,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043227",
-      "url": "https://doi.org/10.1121/10.0043227",
-      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:38Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -71762,6 +71771,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:42Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043227",
+      "url": "https://doi.org/10.1121/10.0043227",
+      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:38Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -75313,8 +75339,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -75328,8 +75354,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -81208,8 +81234,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -81223,8 +81249,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
