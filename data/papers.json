@@ -1,6 +1,117 @@
 {
-  "generated_at": "2026-11-30T11:48:21Z",
+  "generated_at": "2026-12-01T19:29:31Z",
   "papers": [
+    {
+      "title": "A multi-view AI-driven behavioral analysis system for quantifying vestibular deficits across diverse mouse models",
+      "authors": [
+        "Dinglu Peng",
+        "Xiaojun Zhang",
+        "Han Chen",
+        "Fangyi Chen"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109873",
+      "url": "https://doi.org/10.1016/j.heares.2026.109873",
+      "abstract": null,
+      "publication_stage": "early_access",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-14",
+      "first_seen_at": "2026-11-15T09:33:55Z"
+    },
+    {
+      "title": "Factors Influencing Pitch Perception With Cochlear Implants and the Impact of Pitch Mismatch on Speech Intelligibility",
+      "authors": [
+        "Florian Herrmann Schmidt",
+        "Henning Bonk",
+        "Karsten Ehrt",
+        "Wilma Großmann",
+        "Robert Mlynski",
+        "Lichun Zhang"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "doi": "10.1097/aud.0000000000001922",
+      "url": "https://doi.org/10.1097/aud.0000000000001922",
+      "abstract": "Objectives: Pitch perception is a key factor influencing speech intelligibility in cochlear implant (CI) users. In CI hearing, pitch is encoded through both place and temporal cues, which may lead to pitch mismatches across the electrode array. This study investigated how these coding mechanisms affect pitch perception, the extent of pitch mismatch relative to intracochlear electrode position, and the consequences for postoperative speech outcomes. Design: A pitch-matching experiment based on the method of pitch adjustment was conducted in normal-hearing participants and CI patients with preserved low-frequency hearing in the contralateral ear, implanted with a MED-EL FLEX electrode array using the FS4 sound coding strategy. Pitch matching was performed for apical electrodes E1 to E5, using an interaural pitch-matching paradigm in which electrically evoked percepts from the implanted ear were matched to acoustic reference tones in the contralateral normal-hearing ear. Predicted electrode pitch was calculated using the Greenwood function based on postoperative electrode positions derived from Stenvers projection X-ray imaging (OTOPLAN) and compared with the adjusted frequency to quantify mismatch. Results were analyzed separately for first-fitting (at the time of CI activation) and long-term follow-up (≥19 months CI experience) groups. An octave test was performed to validate pitch judgment and control for octave confusion using octave-shifted (±1 octave) comparison tones. Word recognition score (Freiburg Monosyllabic Test) was included as a clinical outcome measure. Results: Pitch mismatch was significantly larger in CI users than in controls (0.25 ± 0.47 bark versus 1.05 ± 0.72 bark, 1.31 ± 1.92 versus 6.88 ± 3.10 semitones; U = 76.00, z = –5.19, p < 0.001, r = 0.676). Octave testing did not significantly alter pitch estimates, and CI experience may not significantly affect the adjusted frequency. For electrodes E1 to E4, pitch perception was independent of insertion depth, whereas electrode E5 showed a significant interaction ( p = 0.0216). The long-term follow-up group showed higher speech recognition scores (61.9 ± 28.3%) than the first-fitting group (40.9 ± 20.1%). Across all CI users at long-term follow-up, pitch mismatch was not significantly correlated with speech scores. In the first-fitting subgroup, an exploratory negative Pearson correlation was observed ( R = −0.56, p = 0.04), although this association was not significant using Spearman correlation. Conclusions: CI users demonstrate larger pitch mismatches and greater within-subject variability in adjusted frequency estimates than normal listeners. Temporal cues dominate pitch perception in the apical region, whereas place cues gain influence basally. Although an exploratory negative association between early pitch mismatch and speech outcomes was observed, which was not robust across correlation metrics, the findings may suggest that positioning E1 to E4 within the second cochlear turn and E5 more basally could be favorable for speech outcomes.",
+      "first_author_affiliation": "Department of Otorhinolaryngology, Head and Neck Surgery, “Otto Körner,” Rostock University Medical Center, Rostock, Germany",
+      "last_author_affiliation": "Department of Otorhinolaryngology, Head and Neck Surgery, “Otto Körner,” Rostock University Medical Center, Rostock, Germany",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "cochlear implant",
+        "hearing aid",
+        "psychoacoustics",
+        "speech perception"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-02",
+      "first_seen_at": "2026-12-01T19:29:10Z",
+      "ai_analysis": {
+        "scientific_question": "本研究探讨人工耳蜗中位置与时间编码机制如何影响音高感知、音高失配相对于耳蜗内电极位置的程度，以及这些因素与术后言语识别结果的关系。",
+        "key_highlight": "人工耳蜗使用者的音高失配显著大于正常听力对照，且顶区电极的音高感知主要由时间线索主导，而位置线索在更靠基底区域影响增强。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "早期音高失配与言语成绩之间的负相关仅为探索性且在不同相关指标间不稳健，提示电极位置安排可能与言语结果有关，但需进一步验证。",
+        "evidence": [
+          "Pitch mismatch was significantly larger in CI users than in controls (0.25 ± 0.47 bark versus 1.05 ± 0.72 bark, 1.31 ± 1.92 versus 6.88 ± 3.10 semitones; U = 76.00, z = –5.19, p < 0.001, r = 0.676).",
+          "In the first-fitting subgroup, an exploratory negative Pearson correlation was observed ( R = −0.56, p = 0.04), although this association was not significant using Spearman correlation."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "c2b16bca81ce2aad",
+        "updated_at": "2026-12-01T19:31:24Z"
+      }
+    },
+    {
+      "title": "The Association of Sleep Quality, Sleep Disturbance, and Sleep-Related Impairment to Fatigue and Academic Outcomes in Children Who Are Deaf and Hard of Hearing",
+      "authors": [
+        "Krystal L. Werfel",
+        "Alyson Hanish",
+        "Eddie Okosi",
+        "Emily Lund"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "doi": "10.1097/aud.0000000000001926",
+      "url": "https://doi.org/10.1097/aud.0000000000001926",
+      "abstract": "Objectives: The purpose of this pilot study was to evaluate sleep quality, sleep disturbance, and sleep-related disturbance in deaf and hard of hearing (DHH) children. Of particular interest were relationships between sleep quality, subjective fatigue, and spoken language and academic performance. Design: Twenty DHH children ages 6 to 12 participated in the study. Children completed subjective measures of sleep disturbance, sleep-related impairment, general fatigue, listening-related fatigue, and norm-referenced spoken language, literacy, and mathematics skills, and they wore an actigraph to objectively track sleep for 2 wk. Results: Only 5% of DHH children met recommended sleep guidelines for their age. DHH children as a group reported higher-than-expected levels of sleep disturbance but not sleep-related impairment; however, sleep-related impairment was related to fatigue, spoken language, literacy, and mathematics performance. Sleep disturbance was related to language-based skills but not mathematics. Subjective fatigue, including both general and listening-related, was not related to academic performance; only general fatigue and sleep-related impairment were significantly correlated. Listening-related fatigue was not related to sleep or academic performance. Conclusions: Our descriptive data indicate that DHH children exhibit sleep difficulties across objective and subjective measures. Some sleep variables are related to fatigue, spoken language, literacy, and mathematics skills. Future study should elucidate the relationship between sleep and fatigue in DHH children, with particular focus on developing effective sleep interventions for this population.",
+      "first_author_affiliation": "Center for Childhood Deafness, Language, and Learning, Boys Town National Research Hospital, Omaha, Nebraska, USA",
+      "last_author_affiliation": "Davies School of Communication Sciences and Disorders, Texas Christian University, Fort Worth, Texas, USA.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-02",
+      "first_seen_at": "2026-12-01T19:29:10Z",
+      "ai_analysis": {
+        "scientific_question": "在6至12岁听障儿童中，睡眠质量、睡眠紊乱和睡眠相关损害与疲劳及口语语言和学业表现之间存在怎样的关联？",
+        "key_highlight": "该试点研究描述性地报告，听障儿童普遍存在睡眠困难，且部分睡眠变量与疲劳、口语语言、读写和数学表现相关。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "摘要提示未来研究应进一步阐明听障儿童睡眠与疲劳的关系，并关注开发有效的睡眠干预措施。",
+        "evidence": [
+          "Only 5% of DHH children met recommended sleep guidelines for their age.",
+          "sleep-related impairment was related to fatigue, spoken language, literacy, and mathematics performance"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "585b31db91a01aa8",
+        "updated_at": "2026-12-01T19:31:25Z"
+      }
+    },
     {
       "title": "A binaural loudness model for evaluating round-window stimulation based on a physiological peripheral auditory front-end module",
       "authors": [
@@ -34,7 +145,6 @@
         "updated_at": "2026-10-09T09:14:21Z"
       },
       "last_author_affiliation": "Cambridge Hearing Group, Department of Psychology, University of Cambridge, Cambridge, CB2 3EB, United Kingdom.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Active middle ear implant",
@@ -52,6 +162,50 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-10-02",
       "first_seen_at": "2026-10-02T08:37:35Z"
+    },
+    {
+      "title": "A corpus-based acoustic and articulatory examination of Korean monophthongs",
+      "authors": [
+        "Sujin Oh",
+        "Harim Kwon"
+      ],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047629",
+      "url": "https://doi.org/10.1121/10.0047629",
+      "abstract": "This study provides an acoustic and articulatory description of the eight traditionally recognized Korean monophthongs by analyzing ultrasound tongue imaging and acoustic data from 60 Korean speakers. The results reveal substantial overlap between /e/ and /ɛ/ in both acoustic and articulatory measures. Meanwhile, /o/ and /u/ show little separation in F1 while remaining distinct along other dimensions. The vowel /ɯ/ occupies a relatively central position in both acoustic and articulatory spaces. These findings document the current realization of Korean monophthongs and provide multimodal evidence relevant to several vowel contrasts, contributing to a broader understanding of the contemporary Korean vowel system.",
+      "first_author_affiliation": "College of Humanities, Seoul National University 1 , Seoul 08826,",
+      "last_author_affiliation": "Department of English Language and Literature, Seoul National University 2 , Seoul 08826,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047629",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:58Z",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/12/125202/3409443/A-corpus-based-acoustic-and-articulatory",
+      "media_checked_at": "2026-12-01T19:29:39Z",
+      "open_access_image_checked_at": "2026-12-01T19:29:39Z",
+      "ai_analysis": {
+        "scientific_question": "该研究旨在通过声学和发音（超声舌成像）数据描述60名韩语使用者所发的八个传统韩语单元音。",
+        "key_highlight": "研究报告/e/与/ɛ/在声学和发音测量上均存在明显重叠，/o/与/u/在F1上分离很小但在其他维度上仍有区别，/ɯ/在两种空间中均较居中。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "这些发现记录了韩语单元音的当前实现，并为若干元音对立提供多模态证据，可能有助于理解当代韩语元音系统。",
+        "evidence": [
+          "The results reveal substantial overlap between /e/ and /ɛ/ in both acoustic and articulatory measures.",
+          "The vowel /ɯ/ occupies a relatively central position in both acoustic and articulatory spaces."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "286fba20df70efe8",
+        "updated_at": "2026-12-01T19:31:27Z"
+      }
     },
     {
       "title": "A dual-data-driven approach for predicting cochlear implant dynamic range parameters using neural response telemetry and electrically evoked auditory brainstem response thresholds",
@@ -85,7 +239,6 @@
         "updated_at": "2026-10-19T07:57:19Z"
       },
       "last_author_affiliation": "Department of Otorhinolaryngology Head and Neck Surgery, Tianjin First Central Hospital, China; Institute of Otolaryngology of Tianjin, China; Key Laboratory of Auditory Speech and Balance Medicine, China; Key Medical Cultivation Discipline of Tianjin (Otolaryngology), China; Quality Control Centre of Otolaryngology, Tianjin, 300192, China. Electronic address: wwei1106@hotmail.com.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Cochlear implant",
@@ -139,7 +292,6 @@
         "updated_at": "2026-10-26T07:54:23Z"
       },
       "last_author_affiliation": "Department of Otolaryngology, Feinberg School of Medicine, Northwestern University, Chicago, IL, USA; Hugh Knowles Center for Clinical and Basic Science in Hearing and Its Disorders, Northwestern University, Evanston, IL, USA; Department of Biomedical Engineering, Northwestern University, Evanston, IL, USA; Department of Communication Sciences and Disorders, Northwestern University, Evanston, IL, USA. Electronic address: cri529@northwestern.edu.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Bone erosion",
@@ -159,12 +311,52 @@
       "first_seen_at": "2026-10-16T07:17:30Z"
     },
     {
-      "title": "A tradeoff between reliability and dimensionality in the neural code for music.",
+      "title": "A magnetostrictive approach to underwater acceleration sensing: Modeling and experimental characterization",
       "authors": [
-        "Pauline G Mouawad",
+        "Ehsan Vatankhah",
+        "Yuqi Meng",
+        "Will Leskowitz",
+        "Zihuan Liu",
+        "Neal A. Hall"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047612",
+      "url": "https://doi.org/10.1121/10.0047612",
+      "abstract": "This work presents the design, modeling, and experimental validation of an underwater accelerometer employing a Terfenol-D magnetostrictive rod as its active sensing element. To the authors' knowledge, this is the first demonstrated single-axis underwater accelerometer based on magnetostrictive transduction. The device is housed in a neutrally buoyant spherical aluminum package engineered to suppress pressure-driven response and enhance sensitivity to particle acceleration. A combined analytical and numerical modeling framework is developed, consisting of a reduced-order electromechanical network model and a 2D axisymmetric finite element model coupling acoustic, structural, and magnetic domains. Standing-wave simulations confirm that the packaging provides more than an order-of-magnitude preference for acceleration over pressure excitation. Two complementary experimental approaches are employed to characterize the sensor's receiving sensitivity: (1) laser Doppler vibrometry–based shaker testing and (2) underwater pool measurements using burst-tone excitation, time gating, and a co-located reference accelerometer embedded within the sensor housing. The underwater sensitivities exhibit close correspondence with both the shaker-based measurements and the analytical predictions, validating the in-water response of the device between 1 and 5 kHz. These results demonstrate the feasibility of magnetostrictive transduction for low-noise underwater vector sensing and establish a foundation for future triaxial implementations.",
+      "first_author_affiliation": "Chandra Family Department of Electrical and Computer Engineering, University of Texas at Austin , Austin, Texas 78712,",
+      "last_author_affiliation": "Chandra Family Department of Electrical and Computer Engineering, University of Texas at Austin , Austin, Texas 78712,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:55Z",
+      "ai_analysis": {
+        "scientific_question": "能否利用Terfenol-D磁致伸缩杆作为敏感元件，设计并验证一种对水下质点加速度敏感、同时抑制压力响应的单轴水听器式加速度传感器？",
+        "key_highlight": "该研究据作者所知首次演示了基于磁致伸缩换能的单轴水下加速度传感器，其中性浮力球形铝封装在驻波仿真中对加速度的响应偏好比压力激励高一个数量级以上。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "1–5 kHz范围内水下灵敏度与振动台测量及解析预测吻合，表明磁致伸缩换能用于低噪声水下矢量传感具有可行性，并为后续三轴实现奠定基础；这属于作者陈述的可行性结论，而非已证实的低噪声性能。",
+        "evidence": [
+          "To the authors' knowledge, this is the first demonstrated single-axis underwater accelerometer based on magnetostrictive transduction.",
+          "Standing-wave simulations confirm that the packaging provides more than an order-of-magnitude preference for acceleration over pressure excitation."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "62b090ffbff4d3a7",
+        "updated_at": "2026-12-01T19:31:31Z"
+      }
+    },
+    {
+      "title": "A tradeoff between reliability and dimensionality in the neural code for music",
+      "authors": [
+        "Pauline G. Mouawad",
         "Shievanie Sabesan",
-        "Alinka E Greasley",
-        "Nicholas A Lesica"
+        "Alinka E. Greasley",
+        "Nicholas A. Lesica"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -190,7 +382,6 @@
       },
       "first_author_affiliation": "Ear Institute, University College London, London WC1X 8EE, UK.",
       "last_author_affiliation": "Ear Institute, University College London, London WC1X 8EE, UK. Electronic address: n.lesica@ucl.ac.uk.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Inferior colliculus",
@@ -203,12 +394,72 @@
         "hearing aid",
         "machine learning"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-29",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
     {
-      "title": "Affective nonverbal vocalizations and implications for cochlear implants: A scoping review.",
+      "title": "A two-dimensional zooming off-grid sparse Bayesian learning method for direction-of-arrival (DOA) estimation",
+      "authors": [
+        "Chenmu Li",
+        "Xuexin Gao",
+        "Bin Zhou",
+        "Qiming Ma",
+        "Zhongdi Liu"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047605",
+      "url": "https://doi.org/10.1121/10.0047605",
+      "abstract": "Conventional methods typically impose far-field assumptions on targets or adopt spherical wave models at fixed ranges, exacerbating direction-of-arrival (DOA) estimation errors in environments with range mismatches. To address this issue, a two-dimensional (2D) zooming off-grid sparse Bayesian learning (ZOG-SBL) method is proposed for DOA estimation. This method constructs a 2D (range-azimuth) off-grid model and introduces off-grid errors as hyperparameters into the Bayesian learning process. By iteratively updating parameters within the expectation-maximization (EM) framework, the predefined grids are automatically calibrated, thereby achieving precise localization of near-field targets. Furthermore, a one-dimensional (1D) spatial spectrum reconstruction technique based on Bayesian marginalization approximation is proposed. By extracting high-confidence localization results, this technique precisely projects the 2D posterior energy into a sparse 1D spatial spectrum, ultimately enhancing the DOA estimation accuracy in scenarios involving mixed near-field and far-field sources. Simulation and experimental results demonstrate that the proposed method effectively mitigates array manifold mismatches, suppresses spatial spurious peaks, and achieves superior robustness and accurate DOA estimation compared to existing state-of-the-art techniques.",
+      "first_author_affiliation": "Hangzhou Applied Acoustics Research Institute , Hangzhou, 310000,",
+      "last_author_affiliation": "Hangzhou Applied Acoustics Research Institute , Hangzhou, 310000,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:55Z",
+      "ai_analysis": {
+        "scientific_question": "针对距离失配环境下的近场与远场混合源，如何构建二维离格稀疏贝叶斯学习模型以提高波达方向（DOA）估计精度？",
+        "key_highlight": "该方法构建距离-方位二维离格模型，将离格误差作为超参数纳入贝叶斯学习，并通过EM迭代自动校准预定义网格，从而实现近场目标的精确定位。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "仿真与实验结果表明该方法可缓解阵列流形失配并抑制空间虚假峰，提示其可能提升混合近远场场景下的DOA估计稳健性，但摘要未给出定量证据。",
+        "evidence": [
+          "This method constructs a 2D (range-azimuth) off-grid model and introduces off-grid errors as hyperparameters into the Bayesian learning process.",
+          "Simulation and experimental results demonstrate that the proposed method effectively mitigates array manifold mismatches, suppresses spatial spurious peaks"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "c52b75ee507be2b1",
+        "updated_at": "2026-12-01T19:31:34Z"
+      }
+    },
+    {
+      "title": "Acoustic poroelasticity comes of age with Biot's viscodynamic operator",
+      "authors": [
+        "Andrew Norris"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047603",
+      "url": "https://doi.org/10.1121/10.0047603",
+      "abstract": "The Reflections series takes a look back on historical articles from The Journal of the Acoustical Society of America that have had a significant impact on the science and practice of acoustics.",
+      "first_author_affiliation": "Mechanical and Aerospace Engineering, Rutgers University , 98 Brett Road, Piscataway, New Jersey 08857,",
+      "last_author_affiliation": "Mechanical and Aerospace Engineering, Rutgers University , 98 Brett Road, Piscataway, New Jersey 08857,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:55Z"
+    },
+    {
+      "title": "Affective nonverbal vocalizations and implications for cochlear implants: A scoping review",
       "authors": [
         "Beatrice Fumagalli",
         "Katarzyna Pisanski",
@@ -242,7 +493,6 @@
       },
       "first_author_affiliation": "Cochlear France S.A.S., Vallauris, France; Institut de Neurosciences de la Timone, Aix-Marseille Université & CNRS, Marseille, France; Graduate School of Medical Sciences, Research School of Behavioural and Cognitive Neurosciences, University of Groningen, Groningen, Netherlands. Electronic address: beatrice.fumagalli@etu.univ-amu.fr.",
       "last_author_affiliation": "Graduate School of Medical Sciences, Research School of Behavioural and Cognitive Neurosciences, University of Groningen, Groningen, Netherlands; Department of Otorhinolaryngology / Head and Neck Surgery, University Medical Center Groningen, University of Groningen, Groningen, Netherlands; ROBOTICS, PRECISION, University Medical Center Groningen, University of Groningen, Groningen, Netherlands.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Acoustics",
@@ -256,7 +506,7 @@
         "auditory physiology",
         "cochlear implant"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-30",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
@@ -291,7 +541,6 @@
         "updated_at": "2026-10-25T07:40:12Z"
       },
       "last_author_affiliation": "ENT and Head & Neck Research Center and Department, Hazrat Rasoul Hospital, The Five Senses Institute, Iran University of Medical Sciences, Tehran, Iran.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Cochlear implant",
@@ -310,7 +559,7 @@
       "first_seen_at": "2026-10-17T07:01:41Z"
     },
     {
-      "title": "Altered hemispheric lateralization of speech-related cortical activity in unilateral severe hearing loss: an fMRI study.",
+      "title": "Altered hemispheric lateralization of speech-related cortical activity in unilateral severe hearing loss: an fMRI study",
       "authors": [
         "Katsura Yamamoto",
         "Yoshiyuki Kawashima",
@@ -337,7 +586,6 @@
       },
       "first_author_affiliation": "Department of Otolaryngology, Graduate School of Medicine, Institute of Science Tokyo, Bunkyo-ku, Tokyo, Japan. Electronic address: yamamoto.k.6d6c@m.isct.ac.jp.",
       "last_author_affiliation": "Department of Otolaryngology, Graduate School of Medicine, Institute of Science Tokyo, Bunkyo-ku, Tokyo, Japan. Electronic address: tsutsumi.oto@md.isct.ac.jp.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Functional mri",
@@ -352,9 +600,33 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-17",
       "first_seen_at": "2026-09-25T07:56:18Z"
+    },
+    {
+      "title": "Articulatory timing during continuous picture naming: An exploratory study of cumulative semantic interference",
+      "authors": [
+        "Nathan D. Maxfield",
+        "Allen Shamsi",
+        "Ratree Wayland"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047618",
+      "url": "https://doi.org/10.1121/10.0047618",
+      "abstract": "Previous work suggests that cumulative semantic interference during picture naming can affect articulation, especially near word onset [Fink, Oppenheim, and Goldrick, Lang. Cogn. Neurosci. 33(1), 12–24 (2018); Goldrick, McClain, Cibelli, et al., J. Exp. Psychol. Learn. Mem. Cogn. 45(6), 1107 (2019)]. The present study extends this work by asking whether semantic interference is reflected in fine-grained articulatory timing, rather than only in acoustic duration. Eight native speakers of American English completed a continuous picture-naming task while electromagnetic articulography recorded upper-lip, lower-lip, and jaw movements. The study measured peak-velocity timing during closing and opening movements for word-initial labial consonants, along with jaw–vowel-cycle duration [Gracco, J. Neurosci. 8(12), 4628–4639 (1988); Masapollo, Rodriguez, Gendron, et al., J. Speech Lang. Hear. Res. 68(1) 129–147 (2025)]. The condition with cumulative semantic interference was associated with later closing-phase peak-velocity latencies for all three articulators and longer jaw–vowel-cycle durations; opening-phase condition effects were not statistically detectable. Lower-lip closing, jaw closing, and jaw–vowel-cycle effects remained significant after Bonferroni correction in all eight participant-omission analyses; upper-lip closing did so in five. These findings suggest that lexical competition is expressed in the temporal organization of early articulatory movement, particularly during constriction formation and in the broader jaw-defined timing frame in which the initial consonant is produced. The results provide kinematic evidence that cumulative semantic interference reaches beyond lexical selection to influence the organization of speech motor timing.",
+      "first_author_affiliation": "University of South Florida, Department of Communication Sciences and Disorders 1 , Tampa, Florida 33260,",
+      "last_author_affiliation": "University of Florida, Department of Linguistics 2 , Gainesville, Florida 32611,",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "speech perception"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:55Z"
     },
     {
       "title": "Binaural cue characterization in cochlear implants: Impact of signal processing and interaural linked channel selection",
@@ -388,7 +660,6 @@
         "updated_at": "2026-11-02T09:40:19Z"
       },
       "last_author_affiliation": "Experimental Oto-rhino-laryngology (ExpORL) research group, Department of Neurosciences, KU Leuven, Leuven, 3000, Belgium; Leuven Brain Institute, Department of Neurosciences, KU Leuven, Leuven, 3000, Belgium. Electronic address: jan.wouters@kuleuven.be.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Binaural cues",
@@ -409,7 +680,7 @@
       "first_seen_at": "2026-10-13T09:31:29Z"
     },
     {
-      "title": "Boundary conditions for cortical speech tracking as an objective speech-in-noise marker: a three-dataset MEG/EEG benchmark.",
+      "title": "Boundary conditions for cortical speech tracking as an objective speech-in-noise marker: a three-dataset MEG/EEG benchmark",
       "authors": [
         "Li Guo",
         "Yang Li",
@@ -438,7 +709,6 @@
       },
       "first_author_affiliation": "Department of Otolaryngology, Head and Neck Surgery, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, Shaanxi, 710000, China. Electronic address: guoli1988@xjtu.edu.cn.",
       "last_author_affiliation": "Department of Otolaryngology, Head and Neck Surgery, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, Shaanxi, 710000, China.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Auditory attention",
@@ -454,16 +724,16 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-27",
       "first_seen_at": "2026-09-29T08:39:35Z"
     },
     {
-      "title": "Brain-wide mapping of neuroanatomical connections to the auditory cortex of hearing and deaf mice.",
+      "title": "Brain-wide mapping of neuroanatomical connections to the auditory cortex of hearing and deaf mice",
       "authors": [
-        "Thomas C Harmon",
-        "Andrew C Jin",
-        "Evelyn J Hardin",
+        "Thomas C. Harmon",
+        "Andrew C. Jin",
+        "Evelyn J. Hardin",
         "Richard Mooney"
       ],
       "journal": "Hearing Research",
@@ -492,7 +762,6 @@
       "pubmed_full_text_available": true,
       "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792070/",
       "pubmed_full_text_source": "pmc",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Auditory cortex",
@@ -504,9 +773,13 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-09",
-      "first_seen_at": "2026-09-10T07:21:38Z"
+      "first_seen_at": "2026-09-10T07:21:38Z",
+      "key_image_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792070/bin/nihms-2212956-f0001.webp",
+      "key_image_alt": "Fig. 1. Brain-wide labeling of auditory cortical afferent neurons. (A) Punnett square of genotypes resulting from crossing a hemizygous Ai14±/Tmc1+/Δ mouse with a Ai14−/−/Tmc1Δ/Δ mouse. Colored squares, genotypes of mice used in the experiment. (B) Sample recordings, collected from either a Tmc1+/Δ (red) or Tmc1Δ/Δ (blue) mouse, of auditory brainstem responses to brief clicks. (C) Schematic of viral strategy for labeling auditory cortical afferent neurons and identifying the injection site. (D) Left, example section collected at the injection site from the brain of a deaf mouse. Right, custom atlas projection generated for the same section by the NUTIL software. (E) Magnified image of the injection site in (D) with all color channels merged. (F) Top, image in E with color channels separated to show tdTomato-expressing neurons (left) and GFP-expressing neurons (right), contrasted with blue fluorescent nuclear staining. Bottom, projections of the brain regions (colored areas) and identified ROIs (white masks) corresponding to top images. (G) Mean ± SEM of the proportion of GFP neurons assigned to regions surrounding the injection site, calculated across all hearing (red) or deaf (deaf) mice. (H) Kernel-smoothed density plot of the euclidean distance of GFP (green) or tdTomato (red) ROIs from the injection site. (I) Magnified image of GFP-labeled axons in the medial geniculate nuclei or the cerebral peduncle. Inset, ipsilateral hemisphere of section showing source of the magnified image (dashed line box). Abbreviations: AUDd, AUDp, AUDv, dorsal, primary, and ventral auditory cortex; cc, corpus callosum; CP, caudoputamen; cp, cerebral peduncle; ECT, ectorhinal cortex; ENT, entorhinal cortex; HPF, hippocampal formation; LP, lateral posterior nucleus; MGd, MGm, and MGv, dorsal, medial, and ventral part of the medial geniculate nucleus; PIL, posterior infralaminar nucleus; PIR, piriform cortex; POL, posterior limiting nucleus; PTL, posterior parietal cortex; RS, retrosplenial cortex; SGN, suprageniculate nucleus; SS, somatosensory cortex; TEa, temporal association cortex.",
+      "media_checked_at": "2026-12-01T19:29:39Z",
+      "pubmed_full_text_image_checked_at": "2026-12-01T19:29:39Z"
     },
     {
       "title": "Central auditory decline precedes cochlear deficits in a D-galactose mimetic model of aging",
@@ -537,7 +810,6 @@
         "updated_at": "2026-10-19T07:57:17Z"
       },
       "last_author_affiliation": "Department of Biological Sciences, Purdue University, West Lafayette, IN, USA; Weldon School of Biomedical Engineering, Purdue University, West Lafayette, IN, USA. Electronic address: ebartle@purdue.edu.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Auditory brainstem response",
@@ -557,9 +829,9 @@
       "first_seen_at": "2026-10-13T09:31:29Z"
     },
     {
-      "title": "Central auditory processing skills in stuttering school-age children with and without dyslexia: a preliminary study.",
+      "title": "Central auditory processing skills in stuttering school-age children with and without dyslexia: a preliminary study",
       "authors": [
-        "Alaa Mamdouh Abdelhamed Radwan",
+        "Alaa Mamdouh abdelhamed Radwan",
         "HebatAllah Ismail Abdelmotaleb"
       ],
       "journal": "Hearing Research",
@@ -586,7 +858,6 @@
       },
       "first_author_affiliation": "Unit of Phoniatrics, Otorhinolaryngology Department, Faculty of Medicine, Alexandria University, Egypt. Electronic address: A_abdelhamed14@alexmed.edu.eg.",
       "last_author_affiliation": "Unit of audio-vestibular medicine, Otorhinolaryngology Department, Faculty of Medicine, Alexandria University, Egypt. Electronic address: H_ahmed152@alexmed.edu.eg.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Auditory temporal processing",
@@ -599,7 +870,7 @@
         "psychoacoustics",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-30",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
@@ -632,7 +903,6 @@
         "updated_at": "2026-10-09T09:14:20Z"
       },
       "last_author_affiliation": "Department of Mechanical Engineering, University of Rochester, Rochester, NY, United States; Department of Biomedical Engineering, University of Rochester, Rochester, NY, United States; Department of Neuroscience, University of Rochester, Rochester, NY, United States.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Dimethyl sulfoxide",
@@ -648,6 +918,36 @@
       "first_seen_at": "2026-10-03T08:14:20Z"
     },
     {
+      "title": "Differential Cortical Activation Patterns Underlie Speech-in-Noise Deficits in Children with Cochlear Implants",
+      "authors": [
+        "Xiaoqing Zhou",
+        "Shuyi Jiang",
+        "Zhiji Chen",
+        "Menglong Feng",
+        "Rui Luo",
+        "Jing Ke",
+        "Mingrong Leng",
+        "Yan Zhuo",
+        "Hao Liu",
+        "Wei Yuan"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109896",
+      "url": "https://doi.org/10.1016/j.heares.2026.109896",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "auditory physiology",
+        "cochlear implant",
+        "speech perception"
+      ],
+      "source": "crossref",
+      "first_seen_at": "2026-12-01T19:29:12Z"
+    },
+    {
       "title": "Editorial Board",
       "authors": [],
       "journal": "Hearing Research",
@@ -656,16 +956,14 @@
       "doi": "10.1016/s0378-5955(26)00326-6",
       "url": "https://doi.org/10.1016/s0378-5955(26)00326-6",
       "abstract": null,
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-11-06",
       "first_seen_at": "2026-11-07T08:53:38Z"
     },
     {
-      "title": "Efficacy and safety of intracochlear corticosteroid delivery as salvage therapy for complete sudden sensorineural hearing loss.",
+      "title": "Efficacy and safety of intracochlear corticosteroid delivery as salvage therapy for complete sudden sensorineural hearing loss",
       "authors": [
         "Wei Li",
         "Andi Zhang",
@@ -707,7 +1005,6 @@
       },
       "first_author_affiliation": "ENT Institute and Department of Otorhinolaryngology, Eye and ENT Hospital, Fudan University, Shanghai, China; Shanghai Key Laboratory of Gene Editing and Cell Therapy for Rare Diseases, Fudan University, Shanghai, China; NHC Key Laboratory of Hearing Medicine, Shanghai, China; Institutes of Biomedical Sciences, Fudan University, Shanghai, China; State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Fudan University, Shanghai, China.",
       "last_author_affiliation": "ENT Institute and Department of Otorhinolaryngology, Eye and ENT Hospital, Fudan University, Shanghai, China; Shanghai Key Laboratory of Gene Editing and Cell Therapy for Rare Diseases, Fudan University, Shanghai, China; NHC Key Laboratory of Hearing Medicine, Shanghai, China; Institutes of Biomedical Sciences, Fudan University, Shanghai, China; State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Fudan University, Shanghai, China. Electronic address: hwli@shmu.edu.cn.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Corticosteroid",
@@ -722,7 +1019,7 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-19",
       "first_seen_at": "2026-10-01T09:02:42Z"
     },
@@ -758,7 +1055,6 @@
         "updated_at": "2026-10-21T07:47:14Z"
       },
       "last_author_affiliation": "Genetics Research Center, University of Social Welfare and Rehabilitation Sciences, Tehran, Iran. Electronic address: bazazzadeganniloofar@gmail.com.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "MYO15A",
@@ -804,7 +1100,6 @@
         "updated_at": "2026-10-06T09:06:24Z"
       },
       "last_author_affiliation": "Neuropsychology Lab, Department of Psychology, Carl von Ossietzky University of Oldenburg, Oldenburg, Germany; Cluster of Excellence Hearing4all, Carl von Ossietzky University of Oldenburg, Oldenburg, Germany; Research Center for Neurosensory Science, University of Oldenburg, Oldenburg, Germany. Electronic address: stefan.debener@uni-oldenburg.de.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Artifact",
@@ -822,7 +1117,7 @@
       "first_seen_at": "2026-10-02T08:37:35Z"
     },
     {
-      "title": "FK506-mediated prevention of noise-induced hearing loss is associated with attenuated ER stress responses.",
+      "title": "FK506-mediated prevention of noise-induced hearing loss is associated with attenuated ER stress responses",
       "authors": [
         "Hongguo Su",
         "Fan Wu",
@@ -853,7 +1148,6 @@
       },
       "first_author_affiliation": "Department of Pathology and Laboratory Medicine, Medical University of South Carolina, Charleston, SC, 29425, USA; Department of Otorhinolaryngology-Head and Neck Surgery, Zhongnan Hospital of Wuhan University, Wuhan, 430071, China.",
       "last_author_affiliation": "Department of Pathology and Laboratory Medicine, Medical University of South Carolina, Charleston, SC, 29425, USA. Electronic address: shasu@musc.edu.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Endoplasmic reticulum stress",
@@ -866,12 +1160,12 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-26",
       "first_seen_at": "2026-10-01T09:02:42Z"
     },
     {
-      "title": "Frequency, intensity, and reference dependence of scalp-recorded auditory evoked potentials in the common marmoset.",
+      "title": "Frequency, intensity, and reference dependence of scalp-recorded auditory evoked potentials in the common marmoset",
       "authors": [
         "Kosuke Itoh",
         "Naho Konoike",
@@ -902,7 +1196,6 @@
       },
       "first_author_affiliation": "Brain Research Institute, Niigata University, Niigata, Japan. Electronic address: itoh@bri.niigata-u.ac.jp.",
       "last_author_affiliation": "Institute for the Evolutionary Origins of Human Behavior, Kyoto University, Aichi, Japan.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Auditory N1",
@@ -913,12 +1206,12 @@
         "Reference electrode"
       ],
       "tags": [],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-29",
       "first_seen_at": "2026-10-04T08:30:51Z"
     },
     {
-      "title": "Hyperacusis and noise sensitivity: Empirical evidence for two distinct but overlapping constructs.",
+      "title": "Hyperacusis and noise sensitivity: Empirical evidence for two distinct but overlapping constructs",
       "authors": [
         "Wolfgang Ellermeier",
         "Karin Zimmer",
@@ -950,7 +1243,6 @@
       },
       "first_author_affiliation": "Institute of Psychology, Technical University of Darmstadt, Darmstadt, Germany.",
       "last_author_affiliation": "Korea Institute of Civil Engineering and Building Technology, Goyang-si, Republic of Korea.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Hyperacusis",
@@ -960,16 +1252,37 @@
       "tags": [
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-11",
       "first_seen_at": "2026-09-12T07:12:30Z"
     },
     {
-      "title": "Low-frequency oscillations in frontocentral EEG responses associated with auditory motion processing.",
+      "title": "In-air sonar with machine-learned models: A review",
       "authors": [
-        "Ekaterina A Petropavlovskaia",
-        "Varvara V Semenova",
-        "Lidia B Shestopalova"
+        "Ryan Airesman",
+        "Hector Medina"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047607",
+      "url": "https://doi.org/10.1121/10.0047607",
+      "abstract": "Machine-learning (ML)—especially deep-learning (DL)—methods have enabled advanced ultrasonic in-air sonar (IAS) systems that go far beyond ranging applications, enabling three-dimensional geometry reconstruction, navigation in zero-visibility conditions, hand-gesture recognition, and device-free air writing. In this integrative review, the data collection, feature engineering, and ML architectures that have led to state-of-the-art advances are summarized and compared. We consider active sensing that uses airborne ultrasonic (or near-ultrasonic) waves to collect data that is more information-rich than simple range estimates and that is processed using ML models. A general IAS workflow and a feature-extraction taxonomy are introduced to facilitate controlled studies and systematic investigations. Key challenges, trends, and directions for future research are identified. Limited dataset size was a common theme, motivating innovations throughout the data collection and processing pipeline. Solutions included simulation, data augmentation, incremental learning, multi-modal learning, and self-supervised learning. The current trend of reduced dimensionality in IAS feature engineering and the accompanying use of larger models to enable more complex tasks further drives the need for more efficient data collection and learning methods. To the authors' knowledge, we present the first comprehensive review of active sensing with airborne ultrasonic waves and ML models.",
+      "first_author_affiliation": "School of Engineering, Liberty University , Lynchburg, Virginia 24515,",
+      "last_author_affiliation": "School of Engineering, Liberty University , Lynchburg, Virginia 24515,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:55Z"
+    },
+    {
+      "title": "Low-frequency oscillations in frontocentral EEG responses associated with auditory motion processing",
+      "authors": [
+        "Ekaterina A. Petropavlovskaia",
+        "Varvara V. Semenova",
+        "Lidia B. Shestopalova"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -991,7 +1304,6 @@
       },
       "first_author_affiliation": "Pavlov Institute of Physiology, Russian Academy of Sciences, Makarova emb., 6, Saint Petersburg, 199034, Russia. Electronic address: petropavlovskaiae@infran.ru.",
       "last_author_affiliation": "Pavlov Institute of Physiology, Russian Academy of Sciences, Makarova emb., 6, Saint Petersburg, 199034, Russia. Electronic address: shestopalovalb@infran.ru.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Auditory motion",
@@ -1004,7 +1316,7 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-16",
       "first_seen_at": "2026-09-27T08:18:09Z"
     },
@@ -1045,7 +1357,6 @@
       "pubmed_full_text_available": true,
       "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13769386/",
       "pubmed_full_text_source": "pmc",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Auditory brainstem responses",
@@ -1061,17 +1372,37 @@
       "first_seen_at": "2026-10-04T08:30:51Z"
     },
     {
-      "title": "Structure-guided mapping of ototoxicity-related proteins: drug entry, damage amplification, cell death execution, and endogenous otoprotection.",
+      "title": "REVIEWS OF ACOUSTICAL PATENTS",
+      "authors": [
+        "Sean A. Fulop"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047604",
+      "url": "https://doi.org/10.1121/10.0047604",
+      "abstract": "The purpose of these acoustical patent reviews is to provide enough information for a Journal reader to decide whether to seek more information from the patent itself. Any opinions expressed here are those of the reviewers as individuals and are not legal opinions. Patents are available via the internet at the USPTO website http://www.uspto.gov.",
+      "first_author_affiliation": "Dept. of Linguistics California State University Fresno 5245 N. Backer Ave, Fresno, California 93740-8001",
+      "last_author_affiliation": "Dept. of Linguistics California State University Fresno 5245 N. Backer Ave, Fresno, California 93740-8001",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:55Z"
+    },
+    {
+      "title": "Structure-guided mapping of ototoxicity-related proteins: drug entry, damage amplification, cell death execution, and endogenous otoprotection",
       "authors": [
         "Verónica Aranda-Chan",
-        "Gabriel I Ortega-López",
+        "Gabriel I. Ortega-López",
         "Paola Ester López-Díaz",
         "Andrea Michelle Hernández-Nava",
         "Montserrat Gutiérrez-Soto",
         "Jorge Luis Rosas Trigueros",
         "Rosaura Palma Orozco",
         "Absalom Zamorano Carrillo",
-        "Claudia G Benítez-Cardoza"
+        "Claudia G. Benítez-Cardoza"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -1093,7 +1424,6 @@
       },
       "first_author_affiliation": "Laboratorios de Investigación Bioquímica y de Biofísica Computacional, Doctorado en Ciencias en Biotecnología, SEPI-ENMH Instituto Politécnico Nacional, Av. Guillermo Massieu Helguera 239, Fracc. La Escalera, Ticomán, Gustavo A. Madero, Ciudad De México, 07320, Mexico.",
       "last_author_affiliation": "Laboratorios de Investigación Bioquímica y de Biofísica Computacional, Doctorado en Ciencias en Biotecnología, SEPI-ENMH Instituto Politécnico Nacional, Av. Guillermo Massieu Helguera 239, Fracc. La Escalera, Ticomán, Gustavo A. Madero, Ciudad De México, 07320, Mexico. Electronic address: cbenitezc@ipn.mx.",
-      "publication_stage": "early_access",
       "section": null,
       "keywords": [
         "Apoptosis",
@@ -1110,16 +1440,67 @@
         "clinical audiology",
         "hearing aid"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-13",
       "first_seen_at": "2026-09-14T07:57:46Z"
     },
     {
-      "title": "Toward accessible hearing care: A systematic review of low-cost portable otoacoustic emission devices and measurement advances.",
+      "title": "The whistler's tongue: Shape complexity and individual variation in lingual control",
+      "authors": [
+        "Masha Chernets",
+        "Jahurul Islam",
+        "Savannah Lavigne",
+        "Jessica Tse",
+        "Valerie Savalli",
+        "Bryan Gick"
+      ],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047580",
+      "url": "https://doi.org/10.1121/10.0047580",
+      "abstract": "Human tongue movement is highly complex and varied; lingual control in non-speech tasks such as whistling remains under-explored. This study tracked midsagittal tongue contours during whistling by using ultrasound imaging. Multivariate functional principal component analysis with Bayesian mixed-effects modeling revealed that pitch range directly relates to tongue control complexity. Whistlers with wider pitch ranges showed modulation of lingual shape (root advancement and concavity) and front-back translation, exhibiting greater within-speaker flexibility. Narrower-range whistlers, in contrast, showed front-back translation but minimal shape change and lower variability, indicating that tongue shape complexity and articulatory flexibility increase with proficiency.",
+      "first_author_affiliation": "Department of Linguistics, University of British Columbia , Vancouver, British Columbia,",
+      "last_author_affiliation": "Department of Linguistics, University of British Columbia , Vancouver, British Columbia,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047580",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [
+        "priority section",
+        "psychoacoustics"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:28:58Z",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/12/125201/3409445/The-whistler-s-tongue-Shape-complexity-and",
+      "media_checked_at": "2026-12-01T19:30:02Z",
+      "open_access_image_checked_at": "2026-12-01T19:30:02Z",
+      "ai_analysis": {
+        "scientific_question": "在吹口哨这一非言语任务中，舌头的矢状面轮廓形状如何随音高范围变化，以及个体间存在怎样的差异？",
+        "key_highlight": "研究发现，音高范围较宽的口哨者表现出舌根前移与凹陷等形状调制以及前后平移，而音高范围较窄者主要只有前后平移、形状变化很小。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "该结果提示舌形复杂性与发音灵活性可能随熟练度提高而增加，但这一解释仍需进一步研究验证。",
+        "evidence": [
+          "Whistlers with wider pitch ranges showed modulation of lingual shape (root advancement and concavity) and front-back translation, exhibiting greater within-speaker flexibility.",
+          "Narrower-range whistlers, in contrast, showed front-back translation but minimal shape change and lower variability"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "fdcfd58f63a88a9f",
+        "updated_at": "2026-12-01T19:31:29Z"
+      }
+    },
+    {
+      "title": "Toward accessible hearing care: A systematic review of low-cost portable otoacoustic emission devices and measurement advances",
       "authors": [
         "Hassan Almaeeni",
         "Suna Ro",
-        "Walter D Leon-Salas",
+        "Walter D. Leon-Salas",
         "Joshua Alexander",
         "Noori Kim"
       ],
@@ -1147,7 +1528,6 @@
       },
       "first_author_affiliation": "Purdue University, School of Engineering Technology, West Lafayette, 47907, IN, United States.",
       "last_author_affiliation": "Purdue University, School of Engineering Technology, West Lafayette, 47907, IN, United States. Electronic address: kim4147@purdue.edu.",
-      "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Otoacoustic emissions (OAEs)",
@@ -1158,9 +1538,125 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-24",
       "first_seen_at": "2026-10-01T09:02:42Z"
+    },
+    {
+      "title": "Military and Veteran Cohorts for the Next Phase of Tinnitus Research",
+      "authors": [
+        "Edward Orlin",
+        "Nesrine Benkafadar"
+      ],
+      "journal": "Journal of the Association for Research in Otolaryngology",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "doi": "10.1007/s10162-026-01078-4",
+      "url": "https://doi.org/10.1007/s10162-026-01078-4",
+      "abstract": null,
+      "last_author_affiliation": "Department of Otolaryngology-Head and Neck Surgery, Stanford University School of Medicine, Stanford, CA, 94305, USA. kafadar@stanford.edu.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9361184/",
+      "open_access_source": "pubmed_pmc",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9361184/",
+      "pubmed_full_text_source": "pmc",
+      "publication_stage": "early_access",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "clinical audiology"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-30",
+      "first_seen_at": "2026-12-01T19:29:05Z"
+    },
+    {
+      "title": "Neural directional filtering using a compact microphone array",
+      "authors": [
+        "Weilong Huang",
+        "Srikanth Raj Chetupalli",
+        "Mhd Modar Halimeh",
+        "Oliver Thiergart",
+        "Emanuël A. P. Habets"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047250",
+      "url": "https://doi.org/10.1121/10.0047250",
+      "abstract": "Beamforming with desired directivity patterns using compact microphone arrays is essential in many audio applications. Directivity patterns achievable using traditional beamformers depend on the number of microphones and the array aperture. Generally, their effectiveness degrades for compact arrays. Neural directional filtering (NDF) overcomes these limitations by leveraging deep neural networks to enable sound capture with a predefined directivity pattern. The NDF computes a single-channel complex mask from the microphone array signals, which is then applied to a reference microphone to produce an output that approximates the output of a virtual directional microphone with the desired directivity pattern. This paper presents a comprehensive study of NDF, introducing training strategies and data-dependent metrics for evaluating the directivity pattern and the directivity factor. It is shown that the NDF: (i) achieves a frequency-invariant directivity pattern even above the spatial aliasing frequency, (ii) can approximate diverse and higher-order patterns, (iii) can steer the pattern in different directions, and (iv) generalizes to unseen conditions. Last, experimental comparisons demonstrate superior performance over conventional beamforming and parametric approaches.",
+      "first_author_affiliation": "International Audio Laboratories Erlangen (a joint institution of Fraunhofer Institute for Integrated Circuits IIS and Friedrich-Alexander-Universität Erlangen-Nürnberg) 1 , Erlangen 91058,",
+      "last_author_affiliation": "International Audio Laboratories Erlangen (a joint institution of Fraunhofer Institute for Integrated Circuits IIS and Friedrich-Alexander-Universität Erlangen-Nürnberg) 1 , Erlangen 91058,",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "hearing aid",
+        "machine learning"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-30",
+      "first_seen_at": "2026-12-01T19:28:55Z"
+    },
+    {
+      "title": "Reconfigurable massive multiple-input multiple-output architectures for high-frequency underwater acoustic communications",
+      "authors": [
+        "Uzma Khan",
+        "Xiyuan Zhu",
+        "Y. Rosa Zheng"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047538",
+      "url": "https://doi.org/10.1121/10.0047538",
+      "abstract": "This paper presents reconfigurable hardware implementations of two acoustic massive-multiple-input multiple-output (MIMO) systems with 115 and 200 kHz carrier frequencies, respectively. The massive-MIMO transmitters are implemented on an AMD-Xilinx Zynq all-programmable system-on-chip (APSoC), supporting precoding and beamforming for 8- to 25-element arrays with a bandwidth from 14 to 25 kHz. Each transmit channel feeds an independent pulse width-modulated waveform into a Class-D power amplifier and drives a wideband acoustic transducer. Extensive lab and field experiments are conducted to evaluate the capability and performance of the massive MIMO transmitters. The experimental results demonstrate the flexibility, robustness, and energy efficiency of the massive MIMO systems.",
+      "first_author_affiliation": "Department of Electrical and Computer Engineering, Lehigh University , Bethlehem, Pennsylvania 18015,",
+      "last_author_affiliation": "Department of Electrical and Computer Engineering, Lehigh University , Bethlehem, Pennsylvania 18015,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-30",
+      "first_seen_at": "2026-12-01T19:28:55Z"
+    },
+    {
+      "title": "Toward Rapid Estimates of Spectral Resolution in Cochlear-Implant Users",
+      "authors": [
+        "Charles B. Hem",
+        "Heather A. Kreft",
+        "Meisam K. Arjmandi",
+        "Kenneth E. Hancock",
+        "Andrew J. Oxenham",
+        "Julie G. Arenberg"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "doi": "10.1097/aud.0000000000001901",
+      "url": "https://doi.org/10.1097/aud.0000000000001901",
+      "abstract": "Objectives: Cochlear implants (CIs) can partially restore hearing, but CI listeners often suffer from poor frequency selectivity. Psychophysical tuning curves (PTCs) using direct stimulation can directly measure frequency selectivity, but the process is too time-consuming for clinical use and requires a research interface. This study describes a faster method of estimating frequency selectivity with PTCs that can be administered through CI users’ clinical processors via Bluetooth (Bluetooth-PTC). The tuning parameters estimated from Bluetooth-PTCs are compared to auditory detection thresholds using focused stimulation (“focused thresholds”), which are likely related to electrode-neuron interface quality. Design: Twenty post-lingually deafened adult CI users with Advanced Bionics devices participated in this study. Auditory detection thresholds were measured using focused steered quadrupolar stimulation across the electrode array using a sweep procedure. The electrodes with the highest and lowest focused thresholds were selected from each participant to serve as the probe electrodes for the forward-masking Bluetooth-PTCs. Tuning was characterized by adaptively varying sound frequency at two fixed masker levels to obtain a five-point PTC. The tip was defined by the on-frequency masking level at the probe electrode, with two apical and two basal points relative to the probe at the two fixed masker levels. The PTCs were quantified by bandwidth of the PTC at a low- and high-masker level. Each point was measured twice, with a third estimate undertaken when the first two runs resulted in different estimated electrodes (based on frequency map) at threshold. Mixed-effects models were used to test the relationship between PTC bandwidth and focused detection thresholds within and between individuals. Results: The average PTC low masker bandwidth was 3.02 mm (SD 1.75 mm) and the average PTC high masker bandwidth was 3.98 mm (SD 1.93 mm). A significant positive association was found between focused thresholds and bandwidth of PTC with the higher masker level (standardized β = 0.30, p = 0.001). The average time to measure a Bluetooth-PTC for one channel was 38.2 min (SD 8.0 min), roughly half of the time it takes to measure a direct-stimulation PTC using the traditional 2-IFC method as reported in previous literature. The test–retest reliability was good, with 82.9% of adaptive frequency/channel masked conditions resulting in the same threshold for both runs. Conclusions: The results suggest that the new Bluetooth-PTC method produces reliable estimates of tuning. The correlation between Bluetooth-PTC tuning and focused thresholds is consistent with the hypothesis that both measures are sensitive to electrode-neuron interface quality. The Bluetooth-PTC approach provides a practical means to measure PTCs without the need for specialized equipment and in less time than previous direct-stimulation approaches, especially with future time-reducing modifications. This new method opens the way for remote testing and provides a more direct means for comparing PTCs between CI users and listeners with normal hearing.",
+      "first_author_affiliation": "Speech and Hearing Bioscience and Technology Program, Harvard University, Boston, Massachusetts, USA",
+      "last_author_affiliation": "Speech and Hearing Bioscience and Technology Program, Harvard University, Boston, Massachusetts, USA",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Auditory prosthesis",
+        "Cochlear implant",
+        "Electrode–neuron interface",
+        "Focused stimulation",
+        "Frequency selectivity",
+        "Tuning curve"
+      ],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "cochlear implant",
+        "psychoacoustics"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-30",
+      "first_seen_at": "2026-12-01T19:29:10Z"
     },
     {
       "title": "The transition to auditory threshold in the auditory brainstem response: An interpretable approach to automated estimation",
@@ -1238,6 +1734,10 @@
       "pubmed_full_text_available": true,
       "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792729/",
       "pubmed_full_text_source": "pmc",
+      "pubmed_full_text_image_checked_at": "2026-11-30T11:49:20Z",
+      "media_checked_at": "2026-11-30T11:49:20Z",
+      "key_image_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792729/bin/elife-110466-fig1.webp",
+      "key_image_alt": "Figure 1. ATP8B1 is a P4-ATPase flippase selectively expressed in outer hair cells.(A) Schematic of the proposed ATP8B1–TMEM30B complex in the plasma membrane, based on the ATP8B1–TMEM30A structure (PDB 8OX4; Dieudonné et al., 2023). Created with BioRender. (B) Cladogram of the 14 P4-ATPase family members expressed in mice. Created with BioRender. (C) Of the 14 P4-ATPases, 4 were detected in hair cells, and HA knock-in mouse lines were generated for each. ATP8B1-HA (bold) was the only flippase found to be expressed in outer hair cells. Created with BioRender. (D) qPCR analysis of Atp8b1 expression at P0, P7, and P20. Four to five cochleae were analyzed per age group (bar represents median value). (E) ATP8B1-HA immunofluorescence across development and along the cochlear tonotopic axis in the organ of Corti. Organs of Corti were stained for anti-HA and phalloidin for F-actin. (F) Orthogonal view of ATP8B1-HA immunofluorescence in a P17 organ of Corti. A Compresstome section was used to facilitate imaging of the hair bundle plane. Scale bar: 5 μm. (G) ATP8B1-HA immunofluorescence in P12 utricle showing minimal expression. Scale bar: 10 μm.",
       "section": null,
       "keywords": [
         "Adenosine Triphosphatases",
@@ -1274,11 +1774,7 @@
         "keywords"
       ],
       "needs_review": false,
-      "first_seen_at": "2026-11-24T12:35:51Z",
-      "key_image_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792729/bin/elife-110466-fig1.webp",
-      "key_image_alt": "Figure 1. ATP8B1 is a P4-ATPase flippase selectively expressed in outer hair cells.(A) Schematic of the proposed ATP8B1–TMEM30B complex in the plasma membrane, based on the ATP8B1–TMEM30A structure (PDB 8OX4; Dieudonné et al., 2023). Created with BioRender. (B) Cladogram of the 14 P4-ATPase family members expressed in mice. Created with BioRender. (C) Of the 14 P4-ATPases, 4 were detected in hair cells, and HA knock-in mouse lines were generated for each. ATP8B1-HA (bold) was the only flippase found to be expressed in outer hair cells. Created with BioRender. (D) qPCR analysis of Atp8b1 expression at P0, P7, and P20. Four to five cochleae were analyzed per age group (bar represents median value). (E) ATP8B1-HA immunofluorescence across development and along the cochlear tonotopic axis in the organ of Corti. Organs of Corti were stained for anti-HA and phalloidin for F-actin. (F) Orthogonal view of ATP8B1-HA immunofluorescence in a P17 organ of Corti. A Compresstome section was used to facilitate imaging of the hair bundle plane. Scale bar: 5 μm. (G) ATP8B1-HA immunofluorescence in P12 utricle showing minimal expression. Scale bar: 10 μm.",
-      "media_checked_at": "2026-11-30T11:49:20Z",
-      "pubmed_full_text_image_checked_at": "2026-11-30T11:49:20Z"
+      "first_seen_at": "2026-11-24T12:35:51Z"
     },
     {
       "title": "Alexandra Adams: the UK's first deaf-blind doctor.",
@@ -1310,6 +1806,40 @@
       ],
       "needs_review": false,
       "first_seen_at": "2026-11-24T12:35:51Z"
+    },
+    {
+      "title": "Distinct facial encoding of the intensity and affective valence of sound",
+      "authors": [
+        "Alessandro Braga",
+        "Charlotte Bigras",
+        "Victoria Duda",
+        "Sylvie Hébert",
+        "Rachel E. Bouserhal"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-11-23",
+      "publication_date_precision": "day",
+      "doi": "10.1016/j.heares.2026.109876",
+      "url": "https://doi.org/10.1016/j.heares.2026.109876",
+      "abstract": "The subjective experience of sound has distinct intensity and valence dimensions, yet behavioral measures that dissociate them are lacking, which limits the characterization of loudness disorders such as hyperacusis. This study used automated facial analysis to test whether the two dimensions are reflected in distinct facial motor patterns. We analyzed Facial Action Units (AUs) from 79 young adults using a two-part hurdle GAMM framework, modeling the probability and amplitude of AU responses as a function of stimulus-level and self-reported sound properties, with random effects for participant and sound item. Upper-face \"defensive\" patterns, notably the orbital-region composite (AU6+7), showed a high-threshold association with sound intensity: higher intensity was associated with both the probability of a detectable response and, among responding trials, its amplitude. The mid-face \"demonstrative\" composite (AU9+10) was associated with both intensity and affective valence, its amplitude being lower for the most pleasant and higher for the most unpleasant ratings. More broadly, sound intensity was associated with both the occurrence and the amplitude of facial responses, whereas affective valence was associated primarily with the amplitude of those responses that occurred. These results characterize group-level associations between facial motor output and the perceived properties of sound in a non-clinical cohort. That different facial patterns relate differently to intensity and valence suggests that automated facial analysis could help characterize auditory processing, and provides a hypothesis for future clinical testing.",
+      "last_author_affiliation": "Department of Electrical Engineering, École de technologie supérieure, Montréal, Québec, H3C 1K3, Canada; Centre for Interdisciplinary Research in Music Media and Technology, Montréal, Québec, H3A 1E3, Canada. Electronic address: rachel.bouserhal@etsmtl.ca.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Action units",
+        "Facial expression",
+        "GAMM",
+        "Hyperacusis",
+        "Sound intensity",
+        "Valence"
+      ],
+      "tags": [
+        "clinical audiology",
+        "psychoacoustics"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-23",
+      "first_seen_at": "2026-11-23T10:53:19Z"
     },
     {
       "title": "Mechanisms and gene therapy of GJB2 related deafness.",
@@ -1348,7 +1878,11 @@
         "title"
       ],
       "needs_review": false,
-      "first_seen_at": "2026-11-24T12:35:51Z"
+      "first_seen_at": "2026-11-24T12:35:51Z",
+      "key_image_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793598/bin/43856_2026_1996_Fig1_HTML.webp",
+      "key_image_alt": "Fig. 1 Multilevel effects of GJB2 mutations from genetic alterations to auditory phenotypes.a Topological distribution of deafness-associated mutations in Cx26. Cx26 consists of four transmembrane domains, two extracellular loops, one intracellular loop, and intracellular N- and C-terminal regions. Deafness-associated mutations (color-coded) are distributed throughout the Cx26 sequence. b Molecular and cellular defects caused by GJB2 mutations, including impaired gene expression, protein synthesis and membrane trafficking, gap junction (GJ) channel assembly, and channel function. c Cochlear pathological changes resulting from GJB2 mutations, including developmental abnormalities, hair cell and spiral ganglion neuron degeneration, and other structural and functional alterations. d Auditory phenotypes associated with GJB2 mutations, ranging from profound congenital deafness to mild or moderate, progressive, and late-onset hearing loss.",
+      "media_checked_at": "2026-12-01T19:30:11Z",
+      "pubmed_full_text_image_checked_at": "2026-12-01T19:30:11Z"
     },
     {
       "title": "Spectral resolution of the target drives listening effort in dichotic listening for older adults",
@@ -1534,6 +2068,44 @@
       "first_seen_at": "2026-11-22T09:53:16Z"
     },
     {
+      "title": "Evaluating the Musi-CI musical listening training program: a mixed methods observational cohort study on music enjoyment in cochlear implant users",
+      "authors": [
+        "Joke Veltman",
+        "Marjo J.M. Maas",
+        "Alexander E. Hoetink",
+        "Huib Versnel",
+        "Philip J. van der Wees",
+        "Wendy J. Huinck"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-11-21",
+      "publication_date_precision": "day",
+      "doi": "10.1016/j.heares.2026.109883",
+      "url": "https://doi.org/10.1016/j.heares.2026.109883",
+      "abstract": "A cochlear implant restores speech understanding in people with severe hearing loss. Conversely, music enjoyment often remains challenging, due to the simplified auditory signal, with potential consequences for quality of life and social participation. The Musi-CI training program was developed to support musical rehabilitation, including exchange of experiences and an online training tool for pitch discrimination. In this mixed-methods observational cohort study we investigated Musi-CI training program outcomes and experiences in 32 adult CI users. Pre-set personal goals on musical domains and music enjoyment were assessed pre- and post-training, using a questionnaire with a scale of 1-10. Significant improvements by approximately 2 points (range 1.7-3.0) were found across four self-reported musical domains: perception of beat, instrument timbres, pitch/melody, and song lyrics understanding. Music enjoyment significantly increased by approximately 3 points. Pitch discrimination performance was evaluated using two tests. Mean scores in Test A (two-tone same/different pitch discrimination) increased significantly by 5.3 (SD 5.8) percentage points (95% CI 3.0-7.6), mean scores in Test B (two-tone equal/higher/lower pitch direction identification) increased by 6.1 (SD 6.8) percentage points (95% CI 3.4-8.8). Participants' training experiences were explored through focus group interviews. Interview analysis yielded 5 themes, clarifying participants' experiences with CI-mediated music listening and perceived gains from training. Associations between self-reported outcomes and the test outcomes were not statistically significant and were considered inconclusive given the limited statistical power. Beyond improvements in measured outcomes, participants reported renewed engagement with music in everyday life, including perceived benefits related to quality of life and social participation. These findings support a multidimensional approach to musical rehabilitation.",
+      "last_author_affiliation": "Department of Otorhinolaryngology and Head and Neck Surgery, Radboud university medical center, Nijmegen, the Netherlands; Donders Institute for Brain, Cognition and Behaviour, Radboudumc, Nijmegen, the Netherlands.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "CI rehabilitation",
+        "Cochlear implantation",
+        "Music enjoyment",
+        "Musical listening training program",
+        "Online training-tool",
+        "Pitch discrimination",
+        "Pre-set personal goals"
+      ],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "cochlear implant",
+        "psychoacoustics"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-21",
+      "first_seen_at": "2026-11-21T09:56:02Z"
+    },
+    {
       "title": "A Switching Mechanism for Selecting Environment-Adaptive Personalized Gains in Hearing Aids",
       "authors": [
         "Nafisa Zarrin Tasnim",
@@ -1627,7 +2199,11 @@
         "mesh"
       ],
       "needs_review": true,
-      "first_seen_at": "2026-11-19T10:28:25Z"
+      "first_seen_at": "2026-11-19T10:28:25Z",
+      "key_image_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781090/bin/sciadv.aed8025-f1.webp",
+      "key_image_alt": "Fig. 1. STM features predict perceptual categorization: spectral modulations for music and temporal modulations for speech.(A) Online behavioral task. Participants (n = 19) judged whether music and/or speech were present during the time course of the audio track. The right panel illustrates judgement vectors obtained for speech and music categorization from one subject. Two judgement vectors were obtained for each participant. (B) Analysis pipeline. The audio track was decomposed into the STM space using a 1.5-s sliding window, generating a STM matrix for each time sample. For each category (speech/music), binary logistic regression models were trained on the audio track in the STM space to classify whether the corresponding category was present or absent along the time course of the audio track. We chose to show an example model evaluation of the speech vector but note that independent logistic regressions for each category were performed to ensure that the feature contributions are fully interpretable and not influenced by joint optimization. The feature weights of the model were then extracted and transformed into interpretable feature patterns using the Haufe transformation (47). (C) Results. Averaged feature patterns across participants in the STM space for each categorical judgement. Threshold-based contours highlight regions of high feature patterns amplitude: The 90th percentile of the distribution is outlined with a dotted line, and the 99th percentile is outlined with a solid line. cyc, cycles.",
+      "media_checked_at": "2026-12-01T19:30:14Z",
+      "pubmed_full_text_image_checked_at": "2026-12-01T19:30:14Z"
     },
     {
       "title": "Difference frequencies produced by interaction between vocal folds and ventricular folds",
@@ -1807,6 +2383,38 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-11-19",
       "first_seen_at": "2026-11-20T10:07:46Z"
+    },
+    {
+      "title": "Auditory processing differences in autism spectrum disorder: insights into neural mechanisms",
+      "authors": [
+        "Kefeng Li",
+        "Wenhao Zong",
+        "Guijun Dong"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-11-19",
+      "publication_date_precision": "day",
+      "doi": "10.1016/j.heares.2026.109881",
+      "url": "https://doi.org/10.1016/j.heares.2026.109881",
+      "abstract": "Atypical auditory processing is common in individuals with autism spectrum disorder (ASD), frequently presenting as auditory hypersensitivity, difficulty recognizing speech in noise, impaired auditory habituation, and deficits in multisensory integration. This multifaceted condition may influence language acquisition, social communication, and adaptive functioning in daily life. The structural integrity and functional coordination of the auditory pathway provide the core foundation for normal auditory perception, language processing, and social cognition. Developmental anomalies and functional dysregulation at any segment of the pathway may result in varying degrees of auditory processing impairment. This paper provides a narrative review of atypical encoding and transmission of auditory signals at the brainstem level, atypical auditory cortical response patterns, and alterations in cortical functional connectivity and network integration, as well as the hypothesized neuronal excitation and inhibition imbalance in ASD. The affected segments of the auditory pathway, severity of alteration, and cortical connectivity patterns may differ across autistic individuals. Therefore, a pathway-based understanding of the neural basis of auditory processing may clarify auditory heterogeneity among individuals with ASD and guide future screening, diagnosis, and intervention strategies.",
+      "last_author_affiliation": "Department of Sports, Quzhou University, Quzhou, China. Electronic address: dongguijun@qzc.edu.cn.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "ASD",
+        "Auditory brainstem response",
+        "Auditory processing",
+        "Brain function",
+        "Brainstem"
+      ],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-20",
+      "first_seen_at": "2026-11-20T10:07:48Z"
     },
     {
       "title": "Deep-learning-based underwater target recognition: A multi-cycle range–bearing image fusion approach",
@@ -5716,22 +6324,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047228",
-      "url": "https://doi.org/10.1121/10.0047228",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:40Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -5744,6 +6336,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:50Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047228",
+      "url": "https://doi.org/10.1121/10.0047228",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -5862,14 +6470,6 @@
       "doi": "10.1121/10.0047189",
       "url": "https://doi.org/10.1121/10.0047189",
       "abstract": "Accurate upsampling of head-related transfer functions (HRTFs) from sparse measurements is crucial for personalized spatial audio rendering. Traditional interpolation methods, such as kernel-based weighting or basis function expansions, rely on measurements from a single subject and are limited by the spatial sampling theorem, resulting in significant performance degradation under sparse sampling. Recent learning-based methods alleviate this limitation by leveraging cross-subject information, yet most existing neural architectures primarily focus on modeling spatial relationships across directions, whereas spectral dependencies along the frequency dimension are often modeled implicitly or treated independently. However, HRTF magnitude responses exhibit strong local continuity and long-range structure in the frequency domain, which are not fully exploited. This work investigates frequency-domain feature modeling by examining how different architectural choices—ranging from per-frequency multilayer perceptrons to convolutional, dilated convolutional, and attention-based models—affect performance under varying sparsity levels, showing that explicit spectral modeling consistently improves reconstruction accuracy, particularly under severe sparsity. Motivated by this observation, a frequency-domain Conformer-based architecture is adopted to jointly capture local spectral continuity and long-range frequency correlations. Experimental results on the SONICOM and HUTUBS datasets demonstrate that the proposed method achieves state-of-the-art performance in terms of interaural level difference and log-spectral distortion.",
-      "first_author_affiliation": "Centre for Audio, Acoustics and Vibration, Faculty of Engineering and Information Technology, University of Technology Sydney 1 , Ultimo, New South Wales 2007,",
-      "last_author_affiliation": "Faculty of Information Technology, Monash University 2 , Clayton, Victoria 3800,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:40Z",
       "ai_analysis": {
         "scientific_question": "在稀疏测量条件下，如何通过显式建模频率域特征来提升头相关传递函数（HRTF）幅度谱的上采样精度？",
         "key_highlight": "摘要报告，显式频谱建模在不同稀疏程度下均能一致提升重建精度，尤其在严重稀疏时更为明显，并据此采用了频率域Conformer架构。",
@@ -5885,7 +6485,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "bd04f05031c23ef7",
         "updated_at": "2026-11-30T11:53:55Z"
-      }
+      },
+      "first_author_affiliation": "Centre for Audio, Acoustics and Vibration, Faculty of Engineering and Information Technology, University of Technology Sydney 1 , Ultimo, New South Wales 2007,",
+      "last_author_affiliation": "Faculty of Information Technology, Monash University 2 , Clayton, Victoria 3800,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
       "title": "Exploring the Relationships Between Auditory Processing, Language, Cognitive, and Speech-in-Noise Abilities in School-Aged Children",
@@ -6221,26 +6829,6 @@
       "first_seen_at": "2026-08-21T03:18:19Z"
     },
     {
-      "title": "A multi-view AI-driven behavioral analysis system for quantifying vestibular deficits across diverse mouse models",
-      "authors": [
-        "Dinglu Peng",
-        "Xiaojun Zhang",
-        "Han Chen",
-        "Fangyi Chen"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2026-11-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109873",
-      "url": "https://doi.org/10.1016/j.heares.2026.109873",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-11-15T09:33:55Z"
-    },
-    {
       "title": "Acoustic and Attentional Challenges Shape the Balance Between Attended and Competing Speech Tracking Differently",
       "authors": [
         "Johanna Wilroth",
@@ -6436,25 +7024,6 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-09-09",
       "first_seen_at": "2026-09-10T07:21:38Z"
-    },
-    {
-      "title": "Auditory Processing Differences in Autism Spectrum Disorder: Insights into Neural Mechanisms",
-      "authors": [
-        "Kefeng Li",
-        "Wenhao Zong",
-        "Guijun Dong"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2026-11-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109881",
-      "url": "https://doi.org/10.1016/j.heares.2026.109881",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-11-20T10:07:48Z"
     },
     {
       "title": "Auditory brainstem responses reveal persistent temporal processing deficits after noise-induced temporary threshold shift in macaques",
@@ -6675,27 +7244,6 @@
       "first_seen_at": "2026-09-04T07:17:01Z"
     },
     {
-      "title": "Distinct facial encoding of the intensity and affective valence of sound",
-      "authors": [
-        "Alessandro Braga",
-        "Charlotte Bigras",
-        "Victoria Duda",
-        "Sylvie Hébert",
-        "Rachel Bouserhal"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2026-11-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109876",
-      "url": "https://doi.org/10.1016/j.heares.2026.109876",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-11-23T10:53:19Z"
-    },
-    {
       "title": "Domain-specific deficits in categorical perception unveil the neural architecture of auditory agnosia in dementia",
       "authors": [
         "Xiaotian Gao",
@@ -6887,31 +7435,6 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-08-18",
       "first_seen_at": "2026-08-28T14:24:28Z"
-    },
-    {
-      "title": "Evaluating the Musi-CI musical listening training program: a Mixed Methods Observational Cohort Study on Music Enjoyment in Cochlear Implant Users",
-      "authors": [
-        "Joke Veltman",
-        "Marjo J.M. Maas",
-        "Alexander E. Hoetink",
-        "Huib Versnel",
-        "Philip J. van der Wees",
-        "Wendy J. Huinck"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2026-11-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109883",
-      "url": "https://doi.org/10.1016/j.heares.2026.109883",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "auditory physiology",
-        "cochlear implant"
-      ],
-      "source": "crossref",
-      "first_seen_at": "2026-11-21T09:56:02Z"
     },
     {
       "title": "Formant-frequency encoding in the inferior colliculus of awake rabbit: Physiological and model responses",
@@ -7321,6 +7844,53 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-08-14",
       "first_seen_at": "2026-08-15T03:07:29Z"
+    },
+    {
+      "title": "Rev-erbα Attenuates Noise-induced Cochlear Hair Cell Injury via the Nrf2/HO-1 Axis",
+      "authors": [
+        "Tianyuan Zou",
+        "Yilin Shen",
+        "Junji Yao",
+        "Weiyi Huang",
+        "Quan Wang",
+        "Yi Pan",
+        "Yuenan Liu",
+        "Mingliang Xiang",
+        "Bin Ye",
+        "Haixia Hu"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109892",
+      "url": "https://doi.org/10.1016/j.heares.2026.109892",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "auditory physiology"
+      ],
+      "source": "crossref",
+      "first_seen_at": "2026-12-01T19:29:12Z"
+    },
+    {
+      "title": "Rhythmic Auditory Cues and Vestibulo-Ocular Reflex Gain Adaptation: A Randomized Crossover Study",
+      "authors": [
+        "Ofir Nesichi",
+        "Amit Wolfovitz",
+        "Yoav Gimmon"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-11-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109893",
+      "url": "https://doi.org/10.1016/j.heares.2026.109893",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-12-01T19:29:12Z"
     },
     {
       "title": "RorβCreERT2 targets inner hair cells in the mature cochlea and causes hearing loss in females",
@@ -13798,21 +14368,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -13825,6 +14380,21 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -16672,22 +17242,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046571",
-      "url": "https://doi.org/10.1121/10.0046571",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:59Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -16700,6 +17254,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:56Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046571",
+      "url": "https://doi.org/10.1121/10.0046571",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:59Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -26729,22 +27299,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044504",
-      "url": "https://doi.org/10.1121/10.0044504",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:37Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -26757,6 +27311,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:36Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044504",
+      "url": "https://doi.org/10.1121/10.0044504",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:37Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -55628,17 +56198,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Editorial Board",
@@ -55659,18 +56230,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -64650,22 +65220,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043829",
-      "url": "https://doi.org/10.1121/10.0043829",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:27Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -64678,6 +65232,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:34Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043829",
+      "url": "https://doi.org/10.1121/10.0043829",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:27Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -71780,23 +72350,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043227",
-      "url": "https://doi.org/10.1121/10.0043227",
-      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:38Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -71810,6 +72363,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:42Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043227",
+      "url": "https://doi.org/10.1121/10.0043227",
+      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:38Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -75361,8 +75931,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -75376,8 +75946,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -81256,8 +81826,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -81271,8 +81841,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
