@@ -1,12 +1,16 @@
 {
-  "checked_at": "2026-12-04T03:24:53Z",
+  "checked_at": "2026-12-05T10:55:08Z",
   "provider": "deepseek",
   "model": "deepseek-flash",
-  "pending": 2803,
+  "pending": 2807,
   "attempted": 6,
-  "updated": 5,
-  "failed": 1,
+  "updated": 4,
+  "failed": 2,
   "failures": [
+    {
+      "doi": "10.1121/10.0047628",
+      "reason": "Evidence is not an exact abstract quote"
+    },
     {
       "doi": "10.1121/10.0047562",
       "reason": "Evidence is not an exact abstract quote"
