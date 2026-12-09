@@ -1,6 +1,240 @@
 {
-  "generated_at": "2026-12-08T13:25:55Z",
+  "generated_at": "2026-12-09T15:03:11Z",
   "papers": [
+    {
+      "title": "Robust direction-of-arrival estimation for distributed acoustic sensing arrays via adaptive graph-regularized Bayesian learning",
+      "authors": [
+        "Changxin Fa",
+        "Jie Wu",
+        "Siyuan Cang",
+        "Ran Cao",
+        "Ounan Zhao",
+        "Chao Li",
+        "Huayong Yang"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047616",
+      "url": "https://doi.org/10.1121/10.0047616",
+      "abstract": "Robust direction-of-arrival (DOA) estimation is essential for reliable source localization in underwater acoustic monitoring and surveillance. Although amplitude-phase mismatches, receiver-position errors, and spatially nonuniform noise are not unique to distributed acoustic sensing (DAS), these nonideal effects can degrade DOA estimation performance in underwater DAS arrays. Most existing DOA estimation methods are developed under idealized array and noise assumptions and may therefore suffer substantial performance degradation under such conditions. To address this problem, we propose an adaptive graph-regularized sparse Bayesian learning (AG-SBL) algorithm for robust DOA estimation in nonideal acoustic arrays, with particular emphasis on underwater DAS applications. AG-SBL incorporates a graph Laplacian regularizer into a variational Bayesian framework to exploit the spatial relationships imposed by the DAS array geometry, while an adaptive tuning mechanism automatically adjusts the regularization strength without manual intervention. The proposed method is evaluated through Monte Carlo simulations and further validated using lake-trial data acquired with an underwater DAS array. Across the evaluated scenarios, AG-SBL consistently achieves higher estimation accuracy and stronger noise suppression than conventional beamforming, subspace-based, and sparse Bayesian methods, demonstrating its robustness under combined array-model errors and spatially nonuniform noise.",
+      "first_author_affiliation": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou) 1 , Guangzhou 511458,",
+      "last_author_affiliation": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou) 1 , Guangzhou 511458,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-09",
+      "first_seen_at": "2026-12-09T15:00:46Z"
+    },
+    {
+      "title": "SSAH-Net: Spectral structure-aware heterogeneous network via dynamic sparse attention for underwater acoustic target recognition",
+      "authors": [
+        "Rongyao Zhao",
+        "Jiaru Chen",
+        "Jing Xu",
+        "Feng Liu",
+        "Lyufang Zhao",
+        "Jian Hu",
+        "Yufeng Zhai",
+        "Kun Yu",
+        "Lu Chen"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047614",
+      "url": "https://doi.org/10.1121/10.0047614",
+      "abstract": "Underwater acoustic target recognition (UATR) is challenging due to complex spectral structures, strong background interference, and non-stationary temporal dynamics. This paper proposes the spectral structure-aware heterogeneous network (SSAH-Net) for UATR. SSAH-Net incorporates a learnable spectral structure decomposition front-end that organizes the input log-Mel amplitude spectrogram into complementary frequency-smoothed and soft-thresholded residual views. To effectively process these structural views, a backbone composed of heterogeneous inductive bias blocks (HIBBs) was designed to jointly model frequency-local structures, temporal modulation dynamics, and global contexts. Crucially, to efficiently capture long-range dependencies within the HIBB, dynamic energy-guided sparse attention was developed, which enables adaptive sparse global modeling based on energy statistics and frequency priors. Extensive experiments on the public DeepShip and ShipsEar datasets demonstrate that SSAH-Net achieves superior recognition performance and robustness compared to various representative baseline models.",
+      "first_author_affiliation": "Ocean College, Zhejiang University 1 , Zhoushan 316021,",
+      "last_author_affiliation": "School of Computer Science, Shanghai Jiao Tong University 4 , Shanghai 200240,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-09",
+      "first_seen_at": "2026-12-09T15:00:46Z",
+      "ai_analysis": {
+        "scientific_question": "如何针对水下声目标识别中复杂的频谱结构、强背景干扰和非平稳时间动态，构建能同时建模频率局部结构、时间调制动态与全局上下文的网络？",
+        "key_highlight": "论文提出SSAH-Net，包含可学习的频谱结构分解前端、由异构归纳偏置模块组成的骨干网络，以及基于能量统计与频率先验的动态能量引导稀疏注意力。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "摘要报告在DeepShip和ShipsEar公开数据集上优于多种代表性基线模型，提示该结构感知与稀疏注意力设计可能有助于提升水下声目标识别的性能与鲁棒性，但需独立验证。",
+        "evidence": [
+          "SSAH-Net incorporates a learnable spectral structure decomposition front-end that organizes the input log-Mel amplitude spectrogram into complementary frequency-smoothed and soft-thresholded residual views.",
+          "Extensive experiments on the public DeepShip and ShipsEar datasets demonstrate that SSAH-Net achieves superior recognition performance and robustness compared to various representative baseline models."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "ef8e99e4fed6d13f",
+        "updated_at": "2026-12-09T15:05:33Z"
+      }
+    },
+    {
+      "title": "Voicing across morae in Tokyo, Tohoku, and Osaka Japanese: A dynamic account of laryngeal coordination",
+      "authors": [
+        "Ai Mizoguchi",
+        "Chuyu Huang",
+        "Naoya Watabe",
+        "Jason A. Shaw"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047632",
+      "url": "https://doi.org/10.1121/10.0047632",
+      "abstract": "This study investigates dialectal variation in voicing realization across morae in Tokyo, Tohoku, and Osaka Japanese, focusing on vowel devoicing. Production data were collected from 50 speakers using four words differing in first-vowel height and following-consonant voicing. Voicing realization was quantified as voiceless proportion, defined as the proportion of locally unvoiced frames within each mora. In Tokyo Japanese, first-mora voiceless proportion was positively related to second-mora voiceless proportion when the following consonant was lexically voiceless, indicating that variation in laryngeal realization can extend across the moraic sequence. In the second mora, Tohoku speakers were less likely than Tokyo and Osaka speakers to exhibit locally unvoiced frames when the consonant was lexically voiceless, suggesting a different pattern of C2 voicing realization in Tohoku. Osaka, by contrast, did not differ from Tokyo in second-mora voicing realization but showed no significant covariation between first- and second-mora voiceless proportions. Dynamic neural field simulations generated the observed range of voiceless proportions by varying the amplitude of spread-glottis input while holding moraic organization, gesture activation durations, and relative timing constant. The results support an account in which dialectal variation arises through differences in the strength and persistence of laryngeal activation within a shared dynamical organization.",
+      "first_author_affiliation": "Department of Liberal Arts and Sciences, Maebashi Institute of Technology 1 , Maebashi, Gunma 371-0816,",
+      "last_author_affiliation": "Department of Linguistics, Yale University 5 , New Haven, Connecticut, 06511,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047632",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "speech perception"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-09",
+      "first_seen_at": "2026-12-09T15:00:46Z",
+      "full_text_url": "https://pubs.aip.org/jasa/article/160/6/4717/3410018/Voicing-across-morae-in-Tokyo-Tohoku-and-Osaka",
+      "media_checked_at": "2026-12-09T15:03:20Z",
+      "open_access_image_checked_at": "2026-12-09T15:03:20Z",
+      "ai_analysis": {
+        "scientific_question": "东京、东北和大阪日语中，元音清化等发声实现如何跨莫拉变化，以及这些方言差异能否用共享动态组织中的喉部激活差异来解释？",
+        "key_highlight": "东京日语中第一莫拉与第二莫拉的清音比例在后续辅音为清音时正相关，而东北与大阪在第二莫拉发声实现上呈现不同模式。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示方言差异可能源于共享动态组织内喉部激活强度与持续性的不同，但摘要中的模拟仅为生成性解释，尚不能确立因果机制。",
+        "evidence": [
+          "In Tokyo Japanese, first-mora voiceless proportion was positively related to second-mora voiceless proportion when the following consonant was lexically voiceless",
+          "The results support an account in which dialectal variation arises through differences in the strength and persistence of laryngeal activation within a shared dynamical organization."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "4efe2f296acbde04",
+        "updated_at": "2026-12-09T15:05:34Z"
+      }
+    },
+    {
+      "title": "A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing",
+      "authors": [
+        "Kashif Ali",
+        "Garima Verma",
+        "Géza Németh",
+        "Paul Oomen"
+      ],
+      "journal": "arXiv",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.12977v1",
+      "abstract": "Cochlear implants (CIs) restore hearing in severe-to-profound sensorineural hearing loss by converting acoustic input into patterns of electrical stimulation delivered to the auditory nerve. Modern CI sound processors increasingly include an automatic scene classification (ASC) system that steers downstream signal-processing modules according to the acoustic environment, integrating over multi-second windows for stability. These ASC systems can benefit from a frame-level voice activity detection (VAD), which supplies a per-frame speech/non-speech decision. The CI sound processor on which a VAD must run imposes severe constraints, typically a few kilobytes (KB) of weight memory and well under one million multiply-accumulate operations per second (MMACs/s). We present a 1,309-parameter causal VAD that operates directly on the per-channel envelope signals already produced inside the CI processor, requiring no auxiliary feature extraction. The model has a weight footprint of 1.28 KB at 8-bit integer (INT8) precision and a compute cost of 0.12 MMACs/s, comparable to the per-module budget documented for hearing digital signal processing (DSP)-class processors. Trained by knowledge distillation from a 27 times larger teacher network, it recovers teacher-class accuracy and substantially outperforms two widely-used industry baselines, with the gap widening at adverse signal-to-noise ratios. These results show that frame-level VAD is feasible within a single per-module memory and compute budget, as documented for DSP-class sound processors, alongside the other running modules.",
+      "publication_stage": "preprint",
+      "section": null,
+      "keywords": [
+        "eess.AS"
+      ],
+      "tags": [],
+      "source": "arxiv",
+      "available_online_date": "2026-12-08",
+      "source_group": "preprint_filtered",
+      "source_group_label": "Preprints (arXiv)",
+      "actual_journal": "arXiv",
+      "match_level": "topic_filtered_hearing_speech",
+      "matched_keywords": [
+        "cochlear implant",
+        "cochlear implants",
+        "hearing loss",
+        "sensorineural hearing loss"
+      ],
+      "match_fields": [
+        "abstract",
+        "title"
+      ],
+      "needs_review": true,
+      "first_seen_at": "2026-12-09T15:03:11Z"
+    },
+    {
+      "title": "A multi-sensor feature fusion framework for neural codec of bone-conducted and air-conducted speech",
+      "authors": [
+        "Xiaolong Hu",
+        "Zhe Chen",
+        "Fuliang Yin"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047615",
+      "url": "https://doi.org/10.1121/10.0047615",
+      "abstract": "The existing speech codecs rely on a single sensor, either an air-conducted microphone (ACM) or a bone-conducted microphone (BCM). ACM captures rich speech details but is sensitive to noise, whereas BCM provides stronger noise robustness but lacks high-frequency information. Consequently, current codecs fail to exploit the complementary information provided by both sensors. To address this limitation, a multi-sensor feature fusion framework for neural speech coding of air-conducted and bone-conducted speech is proposed, which integrates features from ACM and BCM signals. The framework adopts an encoder–decoder architecture based on densely connected convolutional recurrent network modules and a high-fidelity generative adversarial network vocoder. In addition, a noise-optimized residual vector quantizer is designed to reduce quantization errors and compression-induced distortion. To further exploit multi-sensor complementarity, a cross-sensor multi-head attention mechanism is introduced to extract high-level shared representations. Moreover, a triple attention module is employed to effectively remove noise components from noisy ACM speech by selectively transmitting salient features to subsequent layers. The proposed method enables joint speech encoding and enhancement under varying signal-to-noise ratio conditions using a single network while supporting different bitrate encoding without architectural modifications or retraining. Simulation results demonstrate the effectiveness of the proposed approach.",
+      "first_author_affiliation": "Department of Information and Communication Engineering, Dalian University of Technology 1 , Dalian, , 116023",
+      "last_author_affiliation": "Department of Information and Communication Engineering, Dalian University of Technology 1 , Dalian, , 116023",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "cochlear implant"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-08",
+      "first_seen_at": "2026-12-09T15:00:46Z",
+      "ai_analysis": {
+        "scientific_question": "能否通过融合气导麦克风与骨导麦克风的特征，构建一个在多信噪比条件下联合进行语音编码与增强的神经编解码框架？",
+        "key_highlight": "该框架采用密集连接卷积循环网络编解码器、高保真生成对抗网络声码器、噪声优化残差矢量量化器、跨传感器多头注意力与三重注意力模块，实现单一网络下的联合编码与增强，并支持不同码率而无需改动结构或重新训练。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "摘要仅称仿真结果证明了方法的有效性，其实际性能优势与适用边界尚需具体结果支持，不能据此推断因果结论或与助听设备的关联。",
+        "evidence": [
+          "ACM captures rich speech details but is sensitive to noise, whereas BCM provides stronger noise robustness but lacks high-frequency information.",
+          "Simulation results demonstrate the effectiveness of the proposed approach."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "d24296ade3587bc1",
+        "updated_at": "2026-12-09T15:05:36Z"
+      }
+    },
+    {
+      "title": "Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction",
+      "authors": [
+        "Haoshen Wang",
+        "Shuai Wang",
+        "Nizhuan Wang",
+        "Wai Ting Siok"
+      ],
+      "journal": "arXiv",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.12745v1",
+      "abstract": "Dysarthria is a motor speech disorder that impairs speech intelligibility through imprecise articulation and atypical timing. Dysarthric speech reconstruction (DSR) aims to restore intelligibility so that listeners can recover the speaker's intended message. However, recognition--synthesis cascades can propagate transcription errors, while direct speech-to-speech systems face the joint challenge of recovering the intended words from impaired speech and rendering them with clear articulation, appropriate duration, and natural prosody. To address this, we propose Continuous-Prefix Dysarthric Speech Reconstruction (CP-DSR), a modular framework that uses linguistic alignment to guide pre-trained text-to-speech (TTS) models while retaining acoustic cues from the source speech. Specifically, using connectionist temporal classification (CTC) alignment, we discard blank-aligned frames and pool the encoder features within each run of identical non-blank labels into one vector, reducing the influence of prolonged sounds. A speech adaptor maps these vectors to a continuous prefix, allowing each TTS backbone to generate speech with its learned timing and prosody. We further refine the generator with group relative policy optimization (GRPO), rewarding reconstructions whose ASR transcripts more closely match the intended words. We evaluate CP-DSR with four pre-trained TTS backbones on TORGO. All four variants outperform the strongest baseline, fine-tuned ASR--TTS, with the best variant achieving 30.43\\% word error rate (WER) versus 40.51\\% for the baseline. This variant also outperforms the strongest published comparator on UASpeech isolated-word reconstruction (57.38\\% vs.\\ 62.19\\% WER) and achieves the lowest overall character error rate (41.88\\%) among the reconstruction systems compared on Mandarin CDSD.",
+      "publication_stage": "preprint",
+      "section": null,
+      "keywords": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SD"
+      ],
+      "tags": [],
+      "source": "arxiv",
+      "available_online_date": "2026-12-08",
+      "source_group": "preprint_filtered",
+      "source_group_label": "Preprints (arXiv)",
+      "actual_journal": "arXiv",
+      "match_level": "topic_filtered_hearing_speech",
+      "matched_keywords": [
+        "speech intelligibility"
+      ],
+      "match_fields": [
+        "abstract"
+      ],
+      "needs_review": true,
+      "first_seen_at": "2026-12-09T15:03:11Z"
+    },
     {
       "title": "Clinical Evaluation of the Audible Contrast Threshold Test Across Age and Hearing Sensitivity",
       "authors": [
@@ -23,24 +257,8 @@
       "publication_date_precision": "day",
       "doi": "10.1177/23312165261515556",
       "url": "https://doi.org/10.1177/23312165261515556",
-      "abstract": "This cross-sectional study explored the potential clinical role of the Audible Contrast Threshold (ACT) test as a brief, non-speech measure of auditory contrast sensitivity that could complement pure-tone audiometry. The sample comprised 106 native Mandarin-speaking adults: 35 young adults with normal hearing and 71 adults with varied hearing sensitivity. Participants completed audiometry, ACT, the Portable Automated Rapid Testing (PART) spectrotemporal modulation (STM) task, digits-in-noise (DIN), co-located and spatially separated Hearing in Noise Test conditions (HINT-C and HINT-S), and a Reading Span Test (RST). In the 18–25-year reference subset ( n = 34), the three-run ACT average was −1.21 dB normalized Contrast Level ( SD = 1.89). Rank-order consistency was moderate over three young-adult runs and good for Runs 1 and 2 overall; adults improved by 1.67 dB nCL on Run 2, consistent with familiarization. After adjustment for age and better-ear four-frequency pure-tone average, ACT remained associated with PART STM, DIN, and HINT-C, but not HINT-S or RST. Adjusted ACT associations with DIN and HINT-C were modest and weakened in sensitivity analyses. Re-referencing HINT-S SNR to the combined masker level yielded a protocol-specific spatial contrast of 2.09 dB. These findings support further clinical evaluation of ACT alongside audiometry, while its interpretation remains conditioned by age, hearing sensitivity, familiarization, and comparator protocol.",
-      "first_author_affiliation": "Jiangsu Province Engineering Research center of Artificial Auditory",
-      "last_author_affiliation": "The University of Hong Kong",
-      "open_access": true,
-      "open_access_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261515556",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [],
-      "tags": [
-        "clinical audiology"
-      ],
-      "source": "crossref",
-      "available_online_date": "2026-12-08",
-      "first_seen_at": "2026-12-08T13:23:33Z",
       "full_text_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261515556",
-      "media_checked_at": "2026-12-08T13:26:04Z",
-      "open_access_image_checked_at": "2026-12-08T13:26:04Z",
+      "abstract": "This cross-sectional study explored the potential clinical role of the Audible Contrast Threshold (ACT) test as a brief, non-speech measure of auditory contrast sensitivity that could complement pure-tone audiometry. The sample comprised 106 native Mandarin-speaking adults: 35 young adults with normal hearing and 71 adults with varied hearing sensitivity. Participants completed audiometry, ACT, the Portable Automated Rapid Testing (PART) spectrotemporal modulation (STM) task, digits-in-noise (DIN), co-located and spatially separated Hearing in Noise Test conditions (HINT-C and HINT-S), and a Reading Span Test (RST). In the 18–25-year reference subset ( n = 34), the three-run ACT average was −1.21 dB normalized Contrast Level ( SD = 1.89). Rank-order consistency was moderate over three young-adult runs and good for Runs 1 and 2 overall; adults improved by 1.67 dB nCL on Run 2, consistent with familiarization. After adjustment for age and better-ear four-frequency pure-tone average, ACT remained associated with PART STM, DIN, and HINT-C, but not HINT-S or RST. Adjusted ACT associations with DIN and HINT-C were modest and weakened in sensitivity analyses. Re-referencing HINT-S SNR to the combined masker level yielded a protocol-specific spatial contrast of 2.09 dB. These findings support further clinical evaluation of ACT alongside audiometry, while its interpretation remains conditioned by age, hearing sensitivity, familiarization, and comparator protocol.",
       "ai_analysis": {
         "scientific_question": "该研究探讨可听对比阈值（ACT）测试在纯音测听之外作为简短非言语听觉对比敏感度测量工具的潜在临床作用。",
         "key_highlight": "在调整年龄和较优耳四频率纯音平均听阈后，ACT仍与PART STM、DIN和HINT-C相关，但与HINT-S和RST不相关。",
@@ -56,6 +274,77 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "f8af32488d4bffbf",
         "updated_at": "2026-12-08T13:29:14Z"
+      },
+      "first_author_affiliation": "Jiangsu Province Engineering Research center of Artificial Auditory",
+      "last_author_affiliation": "The University of Hong Kong",
+      "open_access": true,
+      "open_access_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261515556",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-08T13:26:04Z",
+      "media_checked_at": "2026-12-08T13:26:04Z",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Audible Contrast Threshold",
+        "Mandarin",
+        "clinical audiology",
+        "spectrotemporal modulation",
+        "speech in noise"
+      ],
+      "tags": [
+        "clinical audiology",
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-08",
+      "first_seen_at": "2026-12-08T13:23:33Z"
+    },
+    {
+      "title": "The array invariant for bistatic active sonar in shallow water using a horizontal line array",
+      "authors": [
+        "Yiming Gu",
+        "Zaixiao Gong",
+        "Haiqiang Niu",
+        "Yu Wang",
+        "Jixing Qin",
+        "Jun Wang"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047620",
+      "url": "https://doi.org/10.1121/10.0047620",
+      "abstract": "The array invariant is extended to bistatic active sonar to characterize the beam–time migration of target echoes received by a horizontal line array in shallow water. A normal-mode scattering formulation separates the echo into responses excited by individual incident modes, each containing coupled outgoing modes. An ideal-waveguide reference model yields migration curves with incident-mode-dependent time offsets and a common array invariant determined by the target-to-receiver range and bearing. The delayed incident-mode responses overlap to form a broadened migration band, with coherent interference shaping its internal intensity distribution. A Hough-transform-based estimator combines envelope maxima selected at successive delays to estimate the array invariant. Controlled Pekeris-waveguide simulations show that increasing the source-to-target range separates incident-mode responses in delay, increasing the target-to-receiver range extends the outgoing-mode delay spread, and approaching broadside compresses migration in beam coordinates. Measurements from a bistatic active sonar experiment in the South China Sea exhibit migration-band orientations and extents qualitatively consistent with simulations using the measured sound-speed profile across four distinct bistatic geometries.",
+      "first_author_affiliation": "State Key Laboratory of Acoustics and Marine Information, Institute of Acoustics, Chinese Academy of Sciences , Beijing 100190,",
+      "last_author_affiliation": "State Key Laboratory of Acoustics and Marine Information, Institute of Acoustics, Chinese Academy of Sciences , Beijing 100190,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047620",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-08",
+      "first_seen_at": "2026-12-09T15:00:46Z",
+      "full_text_url": "https://pubs.aip.org/jasa/article/160/6/4666/3409938/The-array-invariant-for-bistatic-active-sonar-in",
+      "media_checked_at": "2026-12-09T15:03:20Z",
+      "open_access_image_checked_at": "2026-12-09T15:03:20Z",
+      "ai_analysis": {
+        "scientific_question": "如何将阵列不变量方法扩展到浅海双基地主动声呐中，以利用水平线阵刻画目标回波的波束—时间迁移？",
+        "key_highlight": "摘要提出基于简正波散射的表述，将回波分解为各入射模态激发的响应，并用理想波导参考模型给出随入射模态偏移的迁移曲线与由目标—接收器距离和方位决定的共同阵列不变量。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "Pekeris波导仿真与南海实验在四种双基地几何下迁移带取向和范围定性一致，提示该方法在实测声速剖面条件下具有可行性，但摘要未报告定量误差或因果结论。",
+        "evidence": [
+          "The array invariant is extended to bistatic active sonar to characterize the beam–time migration of target echoes received by a horizontal line array in shallow water.",
+          "Measurements from a bistatic active sonar experiment in the South China Sea exhibit migration-band orientations and extents qualitatively consistent with simulations using the measured sound-speed profile across four distinct bistatic geometries."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "200b44f5ea24055a",
+        "updated_at": "2026-12-09T15:05:38Z"
       }
     },
     {
@@ -68,22 +357,8 @@
       "publication_date_precision": "day",
       "doi": "10.1121/10.0047621",
       "url": "https://doi.org/10.1121/10.0047621",
-      "abstract": "It is proposed to adopt the term “calibration factor,” defined in ISO 7605:2025 standard, to express calibration data for autonomous underwater sound digital recorders as a whole, instead of using representations based on analogue hydrophone sensitivity and terms related to internal components. Main advantages are simplicity of calculating and reporting results, and the possibility to relate values to maximum measurable pressure. This approach is valid for configuration, settings, and digital output representation used during calibration and applies well to recorders with integrated hydrophones. Additional steps may be required to obtain an overall calibration factor for recorders with exchangeable cabled hydrophones.",
-      "first_author_affiliation": "Institute of Marine Engineering, Italian National Research Council , Roma 00128,",
-      "last_author_affiliation": "Institute of Marine Engineering, Italian National Research Council , Roma 00128,",
-      "open_access": true,
-      "open_access_url": "https://doi.org/10.1121/10.0047621",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-12-07",
-      "first_seen_at": "2026-12-08T13:23:25Z",
       "full_text_url": "https://pubs.aip.org/jel/article/6/12/126003/3409806/Calibration-factor-as-a-term-to-express-results-of",
-      "media_checked_at": "2026-12-08T13:26:04Z",
-      "open_access_image_checked_at": "2026-12-08T13:26:04Z",
+      "abstract": "It is proposed to adopt the term “calibration factor,” defined in ISO 7605:2025 standard, to express calibration data for autonomous underwater sound digital recorders as a whole, instead of using representations based on analogue hydrophone sensitivity and terms related to internal components. Main advantages are simplicity of calculating and reporting results, and the possibility to relate values to maximum measurable pressure. This approach is valid for configuration, settings, and digital output representation used during calibration and applies well to recorders with integrated hydrophones. Additional steps may be required to obtain an overall calibration factor for recorders with exchangeable cabled hydrophones.",
       "ai_analysis": {
         "scientific_question": "该文探讨如何用ISO 7605:2025标准中的“校准因子”这一术语，整体表达自主水声数字记录器的校准数据，而非基于模拟水听器灵敏度及内部组件相关术语的表示方式。",
         "key_highlight": "采用“校准因子”可简化结果的计算与报告，并可将数值与最大可测压力相关联。",
@@ -99,7 +374,21 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "88cd1e2814a6da11",
         "updated_at": "2026-12-08T13:29:15Z"
-      }
+      },
+      "first_author_affiliation": "Institute of Marine Engineering, Italian National Research Council , Roma 00128,",
+      "last_author_affiliation": "Institute of Marine Engineering, Italian National Research Council , Roma 00128,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047621",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-08T13:26:04Z",
+      "media_checked_at": "2026-12-08T13:26:04Z",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-07",
+      "first_seen_at": "2026-12-08T13:23:25Z"
     },
     {
       "title": "Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect",
@@ -112,7 +401,7 @@
       "publication_date": "2026-12-07",
       "publication_date_precision": "day",
       "doi": null,
-      "url": "https://arxiv.org/abs/2612.11353v1",
+      "url": "https://arxiv.org/abs/2612.11353v2",
       "abstract": "Text-to-speech (TTS) technology has increasingly been used and investigated in speech research. Here we pursue and evaluate a novel application of TTS: the generation of phonetic continua for speech perception research by interpolation through a TTS embedding space. This process creates continua between /p/ and /b/ (for example) by interpolating the internal TTS representation for those phones, without manual manipulation or resynthesis. Focusing on word-initial cues to stop voicing, we assess the acoustic result of TTS interpolation, finding high-variability but generally-expected variation in three measured cues to word-initial stop voicing: voice onset time (VOT), post-release F0, and following vowel duration. To examine how these continua are perceived, we carry out a conceptual replication of a classic Ganong effect study. We find similar response patterns for the TTS interpolations to a highly-controlled and more-traditional manipulation of VOT. Despite variability in the acoustics of TTS interpolations, listeners evidence a similar influence of lexical information to the controlled comparison case (which used TTS outputs as base files for manipulation). Listeners also exhibit expected cue weighting for the three measured cues to voicing. We conclude by considering the benefits, drawbacks, and use cases for this novel application of TTS in speech research.",
       "publication_stage": "preprint",
       "section": null,
@@ -207,24 +496,8 @@
       "publication_date_precision": "day",
       "doi": "10.1121/10.0047635",
       "url": "https://doi.org/10.1121/10.0047635",
-      "abstract": "Acoustic simulations were performed to determine whether burst-wave lithotripsy (BWL) creates shock waves in water similar to other shock-wave lithotripters. While shock wave lithotripsy (SWL) relies on sequences of single acoustic pulses, often with shock fronts, BWL uses focused tone bursts at nominally 350 kHz to fragment urinary stones for natural passage. Given lower pressures and shorter focal lengths of BWL compared to SWL, combined with relatively low frequencies of BWL bursts, we investigated whether shock fronts form in BWL waveforms at the focus. To address this question, the “HIFU beam” software package was used to simulate nonlinear focusing of bursts generated in water by two distinct transducers characteristic of a clinical BWL system: the first one with a smaller aperture and longer focal length, and the second one with a larger aperture and shorter focal length. It was shown that shock fronts in water of up to 40 MPa can form at the focus of a BWL field while maintaining a peak negative pressure below 10 MPa, which represents the current upper limit for clinical BWL pulses as typically calibrated in laboratory measurements.",
-      "first_author_affiliation": "Physics Faculty, Moscow State University 1 , 119991 Moscow,",
-      "last_author_affiliation": "Physics Faculty, Moscow State University 1 , 119991 Moscow,",
-      "open_access": true,
-      "open_access_url": "https://doi.org/10.1121/10.0047635",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "clinical audiology"
-      ],
-      "source": "crossref",
-      "available_online_date": "2026-12-07",
-      "first_seen_at": "2026-12-08T13:23:25Z",
       "full_text_url": "https://pubs.aip.org/jel/article/6/12/124001/3409805/Numerical-evaluation-of-the-potential-for-shock",
-      "media_checked_at": "2026-12-08T13:26:31Z",
-      "open_access_image_checked_at": "2026-12-08T13:26:31Z",
+      "abstract": "Acoustic simulations were performed to determine whether burst-wave lithotripsy (BWL) creates shock waves in water similar to other shock-wave lithotripters. While shock wave lithotripsy (SWL) relies on sequences of single acoustic pulses, often with shock fronts, BWL uses focused tone bursts at nominally 350 kHz to fragment urinary stones for natural passage. Given lower pressures and shorter focal lengths of BWL compared to SWL, combined with relatively low frequencies of BWL bursts, we investigated whether shock fronts form in BWL waveforms at the focus. To address this question, the “HIFU beam” software package was used to simulate nonlinear focusing of bursts generated in water by two distinct transducers characteristic of a clinical BWL system: the first one with a smaller aperture and longer focal length, and the second one with a larger aperture and shorter focal length. It was shown that shock fronts in water of up to 40 MPa can form at the focus of a BWL field while maintaining a peak negative pressure below 10 MPa, which represents the current upper limit for clinical BWL pulses as typically calibrated in laboratory measurements.",
       "ai_analysis": {
         "scientific_question": "在突发波碎石术（BWL）中，焦点处的波形是否会形成类似其他冲击波碎石机的冲击波前？",
         "key_highlight": "声学模拟显示，在两种典型临床BWL系统换能器的焦点处，水中可形成高达40 MPa的冲击波前，同时峰值负压保持在10 MPa以下。",
@@ -240,7 +513,23 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "b71f6f6593e2e1fe",
         "updated_at": "2026-12-08T13:29:17Z"
-      }
+      },
+      "first_author_affiliation": "Physics Faculty, Moscow State University 1 , 119991 Moscow,",
+      "last_author_affiliation": "Physics Faculty, Moscow State University 1 , 119991 Moscow,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047635",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "open_access_image_checked_at": "2026-12-08T13:26:31Z",
+      "media_checked_at": "2026-12-08T13:26:31Z",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "clinical audiology"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-07",
+      "first_seen_at": "2026-12-08T13:23:25Z"
     },
     {
       "title": "Short-term annoyance due to wind turbine noise: Contribution of acoustic and non-acoustic factors in multilevel modeling",
@@ -254,17 +543,6 @@
       "doi": "10.1121/10.0047619",
       "url": "https://doi.org/10.1121/10.0047619",
       "abstract": "The present study investigated short-term annoyance induced by wind turbine noise under controlled laboratory conditions, with the objective of identifying relevant acoustic characteristics and evaluating the contribution of some non-acoustic factors. Forty-five participants were exposed to stimuli derived from in situ recordings collected around a wind farm. Annoyance ratings, noise sensitivity, and attitude toward wind turbines were assessed. Acoustic indices related to overall level, amplitude modulation, and low-frequency content were calculated. Multilevel regression modeling was used to integrate both stimulus-level and individual-level variables. Results showed that the A-weighted equivalent sound pressure level LAeq was the primary acoustic predictor of annoyance. Indices characterizing amplitude variations, particularly roughness and the temporal derivative of loudness, contributed significantly to annoyance beyond overall level, whereas the contribution of a metric derived from the Institute of Acoustics amplitude modulation method was limited. Low-frequency content, quantified by specific loudness integrated from 2 to 4 Barks, showed a moderate but significant association with annoyance. No significant effect of infrasound was observed. At the individual level, the attitude toward wind turbines and noise sensitivity, measured with a questionnaire and a single-item rating, contributed to annoyance equally or even more than acoustic factors other than LAeq.",
-      "first_author_affiliation": "École de l'Aménagement Durable des Territoires, Ecole Centrale de Lyon, CNRS, Laboratoire de Tribologie et Dynamique des Systèmes, Unité Mixte de Recherche 5513 , 69518 Vaulx-en-Velin,",
-      "last_author_affiliation": "École de l'Aménagement Durable des Territoires, Ecole Centrale de Lyon, CNRS, Laboratoire de Tribologie et Dynamique des Systèmes, Unité Mixte de Recherche 5513 , 69518 Vaulx-en-Velin,",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [],
-      "tags": [
-        "priority section",
-        "psychoacoustics"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-07",
-      "first_seen_at": "2026-12-08T13:23:14Z",
       "ai_analysis": {
         "scientific_question": "在受控实验室条件下，风电机组噪声诱发的短期烦恼主要与哪些声学特征相关，以及态度和噪声敏感性等非声学因素起多大作用？",
         "key_highlight": "A计权等效声压级LAeq是烦恼的主要声学预测因子，粗糙度和响度时间导数等幅度变化指标在总体声级之外仍有显著贡献，而个体层面的态度与噪声敏感性贡献不亚于LAeq以外的声学因素。",
@@ -280,7 +558,18 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "48e744ee88ed2515",
         "updated_at": "2026-12-08T13:29:18Z"
-      }
+      },
+      "first_author_affiliation": "École de l'Aménagement Durable des Territoires, Ecole Centrale de Lyon, CNRS, Laboratoire de Tribologie et Dynamique des Systèmes, Unité Mixte de Recherche 5513 , 69518 Vaulx-en-Velin,",
+      "last_author_affiliation": "École de l'Aménagement Durable des Territoires, Ecole Centrale de Lyon, CNRS, Laboratoire de Tribologie et Dynamique des Systèmes, Unité Mixte de Recherche 5513 , 69518 Vaulx-en-Velin,",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [
+        "priority section",
+        "psychoacoustics"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-07",
+      "first_seen_at": "2026-12-08T13:23:14Z"
     },
     {
       "title": "Subjective Listening Effort and Listening-Related Fatigue in Adults: A Scoping Review of Available Measurement Tools",
@@ -295,6 +584,7 @@
       "publication_date_precision": "day",
       "doi": "10.1177/23312165261511878",
       "url": "https://doi.org/10.1177/23312165261511878",
+      "full_text_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261511878",
       "abstract": "This scoping review synthesizes the range of subjective assessment tools used to evaluate listening effort and listening-related fatigue in adults. The review followed the JBI methodology and included studies identified through systematic searches of MEDLINE (via the PubMed interface), Embase (via the Embase.com interface), CENTRAL, Web of Science, and Scopus. In total, 355 articles were included. Approximately five times more studies have focused on listening effort in comparison with listening-related fatigue. Most listening effort studies have examined effort within structured listening tasks conducted in laboratory or clinic settings, whereas research on listening-related fatigue predominantly focused on individuals’ experiences in daily life. Across studies, substantial variability was observed in response scale formats and in the description and reporting of measurement tools. Overall, this review highlights both commonalities and considerable heterogeneity in subjective measures of listening effort and listening-related fatigue. Four considerations for future research are proposed: (C1) clearly defining the underlying theoretical framework, (C2) taking into account the psychometric properties of the instrument, (C3) considering the participant perspective, and (C4) transparently reporting measurement methods and analyses.",
       "ai_analysis": {
         "scientific_question": "该范围综述旨在综合评估成人主观听力努力与听力相关疲劳所用主观测量工具的范围与特征。",
@@ -318,6 +608,8 @@
       "open_access_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261511878",
       "open_access_source": "crossref_license",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-08T13:26:31Z",
+      "media_checked_at": "2026-12-08T13:26:31Z",
       "section": null,
       "keywords": [
         "fatigue",
@@ -331,10 +623,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-07",
-      "first_seen_at": "2026-12-07T11:45:50Z",
-      "full_text_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261511878",
-      "media_checked_at": "2026-12-08T13:26:31Z",
-      "open_access_image_checked_at": "2026-12-08T13:26:31Z"
+      "first_seen_at": "2026-12-07T11:45:50Z"
     },
     {
       "title": "Corrigendum to “Uncovering cellular senescence as a therapeutic target in NF2-related vestibular schwannoma” [Hearing Research 2025, Jan;455:109165. doi: 10.1016/j.heares.2024.109165. Epub 2024 Dec 4. PMID: 39647233]",
@@ -803,6 +1092,22 @@
       "doi": "10.1016/j.heares.2026.109887",
       "url": "https://doi.org/10.1016/j.heares.2026.109887",
       "abstract": "Hearing aids can introduce distortions to the acoustic cues that support binaural hearing, but the contribution of these distortions to perceived music quality remains unclear. Using simulated hearing aids, this work examines the impact of binaural cue distortions on music quality in listeners without hearing loss. Monaural spectral distortion accounts for the majority of explained variance in quality ratings, while interaural cross-correlation distortion makes a statistically significant additional contribution. Further analysis addresses whether subjective music quality ratings can be more accurately modelled by explicitly incorporating binaural features. An intrusive neural network combining monaural and binaural representations achieves the strongest predictive performance on unseen ratings (r=0.96), with model ablations confirming that integrating monaural and binaural information improves prediction relative to either representation alone. Binaural cue fidelity represents a secondary but measurable component of music quality in simulated hearing aids, improving predictive accuracy over existing approaches.",
+      "ai_analysis": {
+        "scientific_question": "在模拟助听器中，双耳线索失真对无听力损失听者的音乐质量感知有何影响？",
+        "key_highlight": "单耳频谱失真解释了质量评分的大部分已解释方差，而耳间互相关失真具有统计学显著的额外贡献。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果表明双耳线索保真度是模拟助听器中音乐质量的一个次要但可测量的组成部分，并提示显式纳入双耳特征可提升质量评分的预测准确性。",
+        "evidence": [
+          "Monaural spectral distortion accounts for the majority of explained variance in quality ratings, while interaural cross-correlation distortion makes a statistically significant additional contribution.",
+          "Binaural cue fidelity represents a secondary but measurable component of music quality in simulated hearing aids, improving predictive accuracy over existing approaches."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "64968daf66f870d2",
+        "updated_at": "2026-12-08T13:29:25Z"
+      },
       "last_author_affiliation": "Dyson School of Design Engineering, Imperial College London, Exhibition Rd, South Kensington, London, SW7 2AZ, United Kingdom.",
       "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
@@ -822,23 +1127,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-02",
-      "first_seen_at": "2026-12-03T00:37:52Z",
-      "ai_analysis": {
-        "scientific_question": "在模拟助听器中，双耳线索失真对无听力损失听者的音乐质量感知有何影响？",
-        "key_highlight": "单耳频谱失真解释了质量评分的大部分已解释方差，而耳间互相关失真具有统计学显著的额外贡献。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "结果表明双耳线索保真度是模拟助听器中音乐质量的一个次要但可测量的组成部分，并提示显式纳入双耳特征可提升质量评分的预测准确性。",
-        "evidence": [
-          "Monaural spectral distortion accounts for the majority of explained variance in quality ratings, while interaural cross-correlation distortion makes a statistically significant additional contribution.",
-          "Binaural cue fidelity represents a secondary but measurable component of music quality in simulated hearing aids, improving predictive accuracy over existing approaches."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "64968daf66f870d2",
-        "updated_at": "2026-12-08T13:29:25Z"
-      }
+      "first_seen_at": "2026-12-03T00:37:52Z"
     },
     {
       "title": "Optical theorem for measuring the acoustic extinction cross section of Helmholtz resonators",
@@ -1935,6 +2224,25 @@
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
     {
+      "title": "Characterization of single-fiber auditory-nerve responses in the budgerigar",
+      "authors": [
+        "Leslie Gonzales",
+        "Margaret Youngman",
+        "Kenneth S. Henry"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109897",
+      "url": "https://doi.org/10.1016/j.heares.2026.109897",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-12-09T15:02:06Z"
+    },
+    {
       "title": "Concentration-dependent effects of dimethyl sulfoxide on cochlear efferent function and outer hair cell motility",
       "authors": [
         "Choongheon Lee",
@@ -2554,6 +2862,28 @@
       "source": "crossref",
       "available_online_date": "2026-12-01",
       "first_seen_at": "2026-12-01T19:28:55Z"
+    },
+    {
+      "title": "Speech-in-Noise Perception, Cognitive Performance, and Auditory P300 Responses in Normal Hearing Young Adults With and Without Chronic Tinnitus",
+      "authors": [
+        "Büşra Türkoğlu",
+        "Ayça Çiprut",
+        "Ali Cemal Yumuşakhuylu"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109898",
+      "url": "https://doi.org/10.1016/j.heares.2026.109898",
+      "abstract": null,
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [
+        "clinical audiology",
+        "speech perception"
+      ],
+      "source": "crossref",
+      "first_seen_at": "2026-12-09T15:02:06Z"
     },
     {
       "title": "Structure-guided mapping of ototoxicity-related proteins: drug entry, damage amplification, cell death execution, and endogenous otoprotection",
@@ -7893,22 +8223,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047229",
-      "url": "https://doi.org/10.1121/10.0047229",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:50Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -7921,6 +8235,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:40Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047229",
+      "url": "https://doi.org/10.1121/10.0047229",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:50Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -15690,6 +16020,21 @@
     {
       "title": "Editorial Board",
       "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -15702,21 +16047,6 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -18564,22 +18894,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046572",
-      "url": "https://doi.org/10.1121/10.0046572",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:56Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -18592,6 +18906,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:59Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046572",
+      "url": "https://doi.org/10.1121/10.0046572",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:56Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -28621,22 +28951,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044503",
-      "url": "https://doi.org/10.1121/10.0044503",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:36Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -28649,6 +28963,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:37Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044503",
+      "url": "https://doi.org/10.1121/10.0044503",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:36Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -57520,18 +57850,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Editorial Board",
@@ -57552,17 +57881,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -66542,22 +66872,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043828",
-      "url": "https://doi.org/10.1121/10.0043828",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:34Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -66570,6 +66884,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:27Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043828",
+      "url": "https://doi.org/10.1121/10.0043828",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:34Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -73672,23 +74002,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043228",
-      "url": "https://doi.org/10.1121/10.0043228",
-      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:42Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -73702,6 +74015,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:38Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043228",
+      "url": "https://doi.org/10.1121/10.0043228",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:42Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -77253,8 +77583,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -77268,8 +77598,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -83201,8 +83531,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -83216,8 +83546,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
