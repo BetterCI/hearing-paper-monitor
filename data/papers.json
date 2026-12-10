@@ -1,6 +1,187 @@
 {
-  "generated_at": "2026-12-09T15:03:11Z",
+  "generated_at": "2026-12-10T16:57:59Z",
   "papers": [
+    {
+      "title": "Effects of cholesterol modulation on cisplatin-induced hearing loss.",
+      "authors": [
+        "John Lee",
+        "Marcello Peppi",
+        "Megan Guidry",
+        "Katharine Fernandez",
+        "Franz Fredric Gareza",
+        "Abu S Chowdhury",
+        "Lizhen Wang",
+        "Lisa L Cunningham"
+      ],
+      "journal": "High-impact Journals",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "doi": "10.1126/sciadv.aeh5764",
+      "url": "https://doi.org/10.1126/sciadv.aeh5764",
+      "abstract": "Cisplatin is a widely used and effective anticancer drug. However, it causes permanent sensorineural hearing loss in more than 50% of treated patients. There are no US Food and Drug Administration-approved therapies to prevent cisplatin-induced hearing loss (CIHL) in adults, highlighting a critical unmet clinical need. Previous studies suggest that statins, commonly prescribed cholesterol-lowering drugs, are associated with reduced incidence and severity of CIHL. Statins are primarily used to lower cholesterol, but they also exert several pleiotropic effects, making the mechanism(s) underlying this protection unclear. Here, we examine whether reduced plasma cholesterol confers protection against CIHL independent of statin treatment. We used mice lacking serine protease proprotein convertase subtilisin/kexin type 9 [Pcsk9 knockout (KO) mice] as a genetic model of reduced plasma cholesterol. We find that Pcsk9 KO mice are protected against CIHL, as reflected by significantly lower auditory brainstem response and distortion product otoacoustic emission threshold shifts relative to wild-type (WT) mice following treatment. Histological analyses confirmed preservation of cochlear outer hair cells (OHCs) in Pcsk9 KO mice treated with cisplatin, whereas WT mice showed significant OHC loss in the high-frequency cochlear regions. Last, hearing loss positively correlated with baseline plasma cholesterol levels. Together, our data demonstrate that systemic cholesterol reduction provides significant protection against CIHL, and they suggest that the protective effect of statins against CIHL is mediated by cholesterol reduction.",
+      "first_author_affiliation": "Laboratory of Hearing Biology and Therapeutics, National Institute on Deafness and Other Communication Disorders, NIH, Bethesda, MD 20892, USA.",
+      "last_author_affiliation": "Laboratory of Hearing Biology and Therapeutics, National Institute on Deafness and Other Communication Disorders, NIH, Bethesda, MD 20892, USA.",
+      "publication_stage": "early_access",
+      "section": null,
+      "keywords": [
+        "Animals",
+        "Antineoplastic Agents",
+        "Cholesterol",
+        "Cisplatin",
+        "Cochlea",
+        "Disease Models, Animal",
+        "Evoked Potentials, Auditory, Brain Stem",
+        "Hearing Loss",
+        "Hydroxymethylglutaryl-CoA Reductase Inhibitors",
+        "Mice",
+        "Mice, Knockout",
+        "Proprotein Convertase 9",
+        "adverse effects",
+        "blood",
+        "chemically induced",
+        "deficiency",
+        "drug effects",
+        "genetics",
+        "metabolism",
+        "pharmacology"
+      ],
+      "tags": [],
+      "source": "pubmed",
+      "available_online_date": "2026-12-09",
+      "source_group": "high_impact",
+      "source_group_label": "High-impact Journals",
+      "actual_journal": "Science advances",
+      "match_level": "level_2_hearing_specific",
+      "matched_keywords": [
+        "hearing loss"
+      ],
+      "match_fields": [
+        "mesh",
+        "title"
+      ],
+      "needs_review": false,
+      "first_seen_at": "2026-12-10T16:57:38Z"
+    },
+    {
+      "title": "Efficient prediction of half-power beam width for circularly constrained acoustic arrays and its application to design acceleration",
+      "authors": [
+        "Moby Edwards",
+        "Daniel Brown",
+        "Brian Salmon",
+        "Damien Holloway",
+        "Tim Finnigan"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047606",
+      "url": "https://doi.org/10.1121/10.0047606",
+      "abstract": "Acoustic array synthesis commonly requires a large number of computationally expensive beampattern evaluations during optimization. This work investigates the geometric factors governing half-power beam width (HPBW) in circularly constrained, rotationally symmetric acoustic arrays and evaluates several geometry-only descriptors as predictors of HPBW. Analysis of 36 000 array geometries evaluated over multiple frequencies shows that average element pairwise spacing provides a substantially more accurate predictor of HPBW than conventional aperture- and radius-based descriptors, achieving a mean absolute percentage error of 0.4%, compared with 7.1% for projected aperture and 1.7% for element radius. Building upon this relationship, a geometry-only HPBW estimation method is developed and incorporated into geometry-prescreened brute-force search and particle swarm optimization (PSO) procedures. For the designs considered, the proposed brute-force bypassed 83.93% of full beampattern evaluations at the modal target HPBW, the least favorable case. Across 10 000 paired PSO trials, geometry prescreening reduced the mean number of full beampattern evaluations by 25.61% and the mean optimization time by 27.96%, while producing comparable mean HPBW and maximum sidelobe level values to the conventional PSO. These results demonstrate that geometry-based HPBW prediction can reduce the computational cost of acoustic array synthesis without affecting the resulting design performance.",
+      "first_author_affiliation": "School of Engineering, University of Tasmania , Hobart 7001,",
+      "last_author_affiliation": "School of Engineering, University of Tasmania , Hobart 7001,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-10",
+      "first_seen_at": "2026-12-10T16:57:11Z",
+      "ai_analysis": {
+        "scientific_question": "在圆约束、旋转对称的声阵列中，哪些几何因素决定半功率波束宽度（HPBW），以及仅基于几何的描述量能否有效预测HPBW？",
+        "key_highlight": "平均阵元两两间距作为仅基于几何的描述量，对HPBW的预测显著优于传统孔径和半径描述量，平均绝对百分比误差为0.4%。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "基于几何的HPBW预测可减少声阵列综合中的计算成本，且在所考虑的设计中未影响所得设计性能。",
+        "evidence": [
+          "average element pairwise spacing provides a substantially more accurate predictor of HPBW than conventional aperture- and radius-based descriptors, achieving a mean absolute percentage error of 0.4%",
+          "geometry prescreening reduced the mean number of full beampattern evaluations by 25.61% and the mean optimization time by 27.96%"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "1159a424b75a2b66",
+        "updated_at": "2026-12-10T17:01:27Z"
+      }
+    },
+    {
+      "title": "Predictions of relative tuning variations for recorders",
+      "authors": [
+        "Corto Bastien",
+        "Augustin Ernoult",
+        "Claudia Fritz"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047506",
+      "url": "https://doi.org/10.1121/10.0047506",
+      "abstract": "Small geometrical adjustments are often introduced during the tuning of wind instruments, and predicting their effect on playing frequency remains difficult because sound production in flute-like instruments results from a coupled aeroacoustic mechanism. Existing physical models generally aim at predicting absolute playing frequency, a task requiring accurate knowledge of parameters that are often uncertain in practice. In contrast, instrument makers are interested in relative intonation variations induced by localized geometrical modifications. This study investigates whether such relative tuning variations can be predicted using a method combining acoustic admittance calculations and linear stability analysis. A set of intentionally detuned three-dimensional-printed recorder bodies was designed by introducing controlled modifications of a single tone hole. Playing frequencies and admittances were measured experimentally using an artificial mouth and impedance measurements of the recorder body and head. The results show that absolute playing frequency predictions remain highly sensitive to model parameters such as the convection coefficient, defined as the ratio of the perturbation convection velocity to the jet velocity, and window acoustic mass. However, relative tuning variations exhibit a much lower sensitivity to model parameters and show good agreement between predictions and measurements across the investigated geometries. These findings suggest that simplified linear models, and even purely impedance-based approaches, may provide efficient predictive tools for instrument tuning applications.",
+      "first_author_affiliation": "Sorbonne Université and INRIA Paris, Institut Jean le Rond d'Alembert 1 , Paris,",
+      "last_author_affiliation": "Sorbonne Université and CNRS, Institut Jean le Rond d'Alembert 2 , Paris,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-10",
+      "first_seen_at": "2026-12-10T16:57:11Z",
+      "ai_analysis": {
+        "scientific_question": "能否用结合声学导纳计算与线性稳定性分析的方法，预测局部几何改动引起的竖笛相对音准变化？",
+        "key_highlight": "绝对演奏频率预测对对流系数和窗口声质量等模型参数高度敏感，而相对音准变化对模型参数敏感度低，且预测与测量在所研究几何上吻合良好。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "研究提示简化线性模型乃至纯阻抗方法或可作为乐器调音的有效预测工具，但该应用价值尚属作者提出的可能含义，而非已证实的结论。",
+        "evidence": [
+          "However, relative tuning variations exhibit a much lower sensitivity to model parameters and show good agreement between predictions and measurements across the investigated geometries.",
+          "These findings suggest that simplified linear models, and even purely impedance-based approaches, may provide efficient predictive tools for instrument tuning applications."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "e9ca0cd766daf712",
+        "updated_at": "2026-12-10T17:01:30Z"
+      }
+    },
+    {
+      "title": "Estimating sound power of thin unbaffled flat plates using the vibration-based sound power method",
+      "authors": [
+        "Ian C. Bacon",
+        "Micah R. Shepherd",
+        "Scott D. Sommerfeldt"
+      ],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047666",
+      "url": "https://doi.org/10.1121/10.0047666",
+      "abstract": "While the vibration-based sound power method has been applied to structures of various geometries, it has not yet been developed for unbaffled structures. This work investigates using baffled elemental radiators to estimate the acoustic radiation of unbaffled structures. Above the limit ka = 2, baffled elemental radiators approximate the radiation resistance of an unbaffled circular piston within 10%. Vibration-based sound power is then applied to a thin, unbaffled 0.416 m square plate, where half its length as the radius places this limit near 525 Hz. From 630 Hz, the first one-third octave band fully above the limit, the results agree with ISO 3741 within 3 dB.",
+      "first_author_affiliation": "Department of Physics and Astronomy, Brigham Young University , Provo, Utah 84602,",
+      "last_author_affiliation": "Department of Physics and Astronomy, Brigham Young University , Provo, Utah 84602,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047666",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-09",
+      "first_seen_at": "2026-12-10T16:57:16Z",
+      "ai_analysis": {
+        "scientific_question": "能否用带障板的基本辐射单元来估算无障板薄平板结构的声功率？",
+        "key_highlight": "在ka=2以上，带障板基本辐射单元对无障板圆形活塞辐射阻的近似误差在10%以内；对0.416 m方形薄板，从630 Hz起结果与ISO 3741相差在3 dB以内。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "该结果表明振动基声功率方法或可扩展至无障板结构，但适用性受ka下限约束，需在更多结构与条件下验证。",
+        "evidence": [
+          "Above the limit ka = 2, baffled elemental radiators approximate the radiation resistance of an unbaffled circular piston within 10%.",
+          "From 630 Hz, the first one-third octave band fully above the limit, the results agree with ISO 3741 within 3 dB."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "646d3e77bda940b2",
+        "updated_at": "2026-12-10T17:01:32Z"
+      }
+    },
     {
       "title": "Robust direction-of-arrival estimation for distributed acoustic sensing arrays via adaptive graph-regularized Bayesian learning",
       "authors": [
@@ -23,9 +204,25 @@
       "section": null,
       "keywords": [],
       "tags": [],
-      "source": "crossref",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-12-09",
-      "first_seen_at": "2026-12-09T15:00:46Z"
+      "first_seen_at": "2026-12-09T15:00:46Z",
+      "ai_analysis": {
+        "scientific_question": "在存在幅相失配、阵元位置误差和空间非均匀噪声的非理想水下分布式声学传感（DAS）阵列条件下，如何实现稳健的波达方向（DOA）估计？",
+        "key_highlight": "提出自适应图正则化稀疏贝叶斯学习（AG-SBL）算法，将图拉普拉斯正则项引入变分贝叶斯框架以利用DAS阵列几何的空间关系，并自动调节正则化强度。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "蒙特卡洛仿真与湖试数据表明AG-SBL在评估场景中估计精度更高、噪声抑制更强，提示其可能适用于非理想阵列条件下的DOA估计，但摘要未报告具体数值或因果机制。",
+        "evidence": [
+          "AG-SBL incorporates a graph Laplacian regularizer into a variational Bayesian framework to exploit the spatial relationships imposed by the DAS array geometry",
+          "Across the evaluated scenarios, AG-SBL consistently achieves higher estimation accuracy and stronger noise suppression than conventional beamforming, subspace-based, and sparse Bayesian methods"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "2a80700b8b60da71",
+        "updated_at": "2026-12-10T17:01:39Z"
+      }
     },
     {
       "title": "SSAH-Net: Spectral structure-aware heterogeneous network via dynamic sparse attention for underwater acoustic target recognition",
@@ -46,14 +243,6 @@
       "doi": "10.1121/10.0047614",
       "url": "https://doi.org/10.1121/10.0047614",
       "abstract": "Underwater acoustic target recognition (UATR) is challenging due to complex spectral structures, strong background interference, and non-stationary temporal dynamics. This paper proposes the spectral structure-aware heterogeneous network (SSAH-Net) for UATR. SSAH-Net incorporates a learnable spectral structure decomposition front-end that organizes the input log-Mel amplitude spectrogram into complementary frequency-smoothed and soft-thresholded residual views. To effectively process these structural views, a backbone composed of heterogeneous inductive bias blocks (HIBBs) was designed to jointly model frequency-local structures, temporal modulation dynamics, and global contexts. Crucially, to efficiently capture long-range dependencies within the HIBB, dynamic energy-guided sparse attention was developed, which enables adaptive sparse global modeling based on energy statistics and frequency priors. Extensive experiments on the public DeepShip and ShipsEar datasets demonstrate that SSAH-Net achieves superior recognition performance and robustness compared to various representative baseline models.",
-      "first_author_affiliation": "Ocean College, Zhejiang University 1 , Zhoushan 316021,",
-      "last_author_affiliation": "School of Computer Science, Shanghai Jiao Tong University 4 , Shanghai 200240,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-12-09",
-      "first_seen_at": "2026-12-09T15:00:46Z",
       "ai_analysis": {
         "scientific_question": "如何针对水下声目标识别中复杂的频谱结构、强背景干扰和非平稳时间动态，构建能同时建模频率局部结构、时间调制动态与全局上下文的网络？",
         "key_highlight": "论文提出SSAH-Net，包含可学习的频谱结构分解前端、由异构归纳偏置模块组成的骨干网络，以及基于能量统计与频率先验的动态能量引导稀疏注意力。",
@@ -69,7 +258,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "ef8e99e4fed6d13f",
         "updated_at": "2026-12-09T15:05:33Z"
-      }
+      },
+      "first_author_affiliation": "Ocean College, Zhejiang University 1 , Zhoushan 316021,",
+      "last_author_affiliation": "School of Computer Science, Shanghai Jiao Tong University 4 , Shanghai 200240,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-09",
+      "first_seen_at": "2026-12-09T15:00:46Z"
     },
     {
       "title": "Voicing across morae in Tokyo, Tohoku, and Osaka Japanese: A dynamic account of laryngeal coordination",
@@ -84,24 +281,8 @@
       "publication_date_precision": "day",
       "doi": "10.1121/10.0047632",
       "url": "https://doi.org/10.1121/10.0047632",
-      "abstract": "This study investigates dialectal variation in voicing realization across morae in Tokyo, Tohoku, and Osaka Japanese, focusing on vowel devoicing. Production data were collected from 50 speakers using four words differing in first-vowel height and following-consonant voicing. Voicing realization was quantified as voiceless proportion, defined as the proportion of locally unvoiced frames within each mora. In Tokyo Japanese, first-mora voiceless proportion was positively related to second-mora voiceless proportion when the following consonant was lexically voiceless, indicating that variation in laryngeal realization can extend across the moraic sequence. In the second mora, Tohoku speakers were less likely than Tokyo and Osaka speakers to exhibit locally unvoiced frames when the consonant was lexically voiceless, suggesting a different pattern of C2 voicing realization in Tohoku. Osaka, by contrast, did not differ from Tokyo in second-mora voicing realization but showed no significant covariation between first- and second-mora voiceless proportions. Dynamic neural field simulations generated the observed range of voiceless proportions by varying the amplitude of spread-glottis input while holding moraic organization, gesture activation durations, and relative timing constant. The results support an account in which dialectal variation arises through differences in the strength and persistence of laryngeal activation within a shared dynamical organization.",
-      "first_author_affiliation": "Department of Liberal Arts and Sciences, Maebashi Institute of Technology 1 , Maebashi, Gunma 371-0816,",
-      "last_author_affiliation": "Department of Linguistics, Yale University 5 , New Haven, Connecticut, 06511,",
-      "open_access": true,
-      "open_access_url": "https://doi.org/10.1121/10.0047632",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "speech perception"
-      ],
-      "source": "crossref",
-      "available_online_date": "2026-12-09",
-      "first_seen_at": "2026-12-09T15:00:46Z",
       "full_text_url": "https://pubs.aip.org/jasa/article/160/6/4717/3410018/Voicing-across-morae-in-Tokyo-Tohoku-and-Osaka",
-      "media_checked_at": "2026-12-09T15:03:20Z",
-      "open_access_image_checked_at": "2026-12-09T15:03:20Z",
+      "abstract": "This study investigates dialectal variation in voicing realization across morae in Tokyo, Tohoku, and Osaka Japanese, focusing on vowel devoicing. Production data were collected from 50 speakers using four words differing in first-vowel height and following-consonant voicing. Voicing realization was quantified as voiceless proportion, defined as the proportion of locally unvoiced frames within each mora. In Tokyo Japanese, first-mora voiceless proportion was positively related to second-mora voiceless proportion when the following consonant was lexically voiceless, indicating that variation in laryngeal realization can extend across the moraic sequence. In the second mora, Tohoku speakers were less likely than Tokyo and Osaka speakers to exhibit locally unvoiced frames when the consonant was lexically voiceless, suggesting a different pattern of C2 voicing realization in Tohoku. Osaka, by contrast, did not differ from Tokyo in second-mora voicing realization but showed no significant covariation between first- and second-mora voiceless proportions. Dynamic neural field simulations generated the observed range of voiceless proportions by varying the amplitude of spread-glottis input while holding moraic organization, gesture activation durations, and relative timing constant. The results support an account in which dialectal variation arises through differences in the strength and persistence of laryngeal activation within a shared dynamical organization.",
       "ai_analysis": {
         "scientific_question": "东京、东北和大阪日语中，元音清化等发声实现如何跨莫拉变化，以及这些方言差异能否用共享动态组织中的喉部激活差异来解释？",
         "key_highlight": "东京日语中第一莫拉与第二莫拉的清音比例在后续辅音为清音时正相关，而东北与大阪在第二莫拉发声实现上呈现不同模式。",
@@ -117,7 +298,23 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "4efe2f296acbde04",
         "updated_at": "2026-12-09T15:05:34Z"
-      }
+      },
+      "first_author_affiliation": "Department of Liberal Arts and Sciences, Maebashi Institute of Technology 1 , Maebashi, Gunma 371-0816,",
+      "last_author_affiliation": "Department of Linguistics, Yale University 5 , New Haven, Connecticut, 06511,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047632",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-09T15:03:20Z",
+      "media_checked_at": "2026-12-09T15:03:20Z",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-09",
+      "first_seen_at": "2026-12-09T15:00:46Z"
     },
     {
       "title": "A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing",
@@ -159,6 +356,43 @@
       "first_seen_at": "2026-12-09T15:03:11Z"
     },
     {
+      "title": "A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels",
+      "authors": [
+        "Elias Naske",
+        "Ling Sun",
+        "Ben Glidden",
+        "Shuju Shi"
+      ],
+      "journal": "arXiv",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.13859v1",
+      "abstract": "Automatic speech recognition (ASR) has achieved remarkable accuracy on typical speech. However, performance degrades substantially for speakers with motor speech disorders. This performance gap directly limits the assistive and downstream applications where ASR is needed most. In this work, we present a systematic study of ASR for dysarthric speech using the Speech Accessibility Project dataset, which contains speech from five etiologies: amyotrophic lateral sclerosis (ALS), cerebral palsy, Down syndrome, Parkinson's disease, and stroke. We evaluate two architectures, Token-and-Duration Transducers (TDT) and RNN-Transducers (RNNT), under both low-rank adaptation and full fine-tuning, augmented with multi-task learning over etiology and predicted severity labels to capture different populations alongside speech intelligibility and naturalness. Our best system achieves a word error rate (WER) of 15.54%, representing a 31.8% relative reduction from the 22.78% pre-trained baseline. Beyond benchmark performance, we conduct a detailed error analysis across disorder etiologies and severity levels, examining WER with and without disfluencies, frequent confusion pairs, insertion and deletion errors, as well as performance degradation on typical speech. These analyses provide diagnostic insight into how different approaches generalize across speaker populations, illuminating practical directions for future work on accessible ASR.",
+      "publication_stage": "preprint",
+      "section": null,
+      "keywords": [
+        "cs.CL",
+        "cs.LG",
+        "eess.AS"
+      ],
+      "tags": [],
+      "source": "arxiv",
+      "available_online_date": "2026-12-08",
+      "source_group": "preprint_filtered",
+      "source_group_label": "Preprints (arXiv)",
+      "actual_journal": "arXiv",
+      "match_level": "topic_filtered_hearing_speech",
+      "matched_keywords": [
+        "speech intelligibility"
+      ],
+      "match_fields": [
+        "abstract"
+      ],
+      "needs_review": true,
+      "first_seen_at": "2026-12-10T16:57:59Z"
+    },
+    {
       "title": "A multi-sensor feature fusion framework for neural codec of bone-conducted and air-conducted speech",
       "authors": [
         "Xiaolong Hu",
@@ -171,16 +405,6 @@
       "doi": "10.1121/10.0047615",
       "url": "https://doi.org/10.1121/10.0047615",
       "abstract": "The existing speech codecs rely on a single sensor, either an air-conducted microphone (ACM) or a bone-conducted microphone (BCM). ACM captures rich speech details but is sensitive to noise, whereas BCM provides stronger noise robustness but lacks high-frequency information. Consequently, current codecs fail to exploit the complementary information provided by both sensors. To address this limitation, a multi-sensor feature fusion framework for neural speech coding of air-conducted and bone-conducted speech is proposed, which integrates features from ACM and BCM signals. The framework adopts an encoder–decoder architecture based on densely connected convolutional recurrent network modules and a high-fidelity generative adversarial network vocoder. In addition, a noise-optimized residual vector quantizer is designed to reduce quantization errors and compression-induced distortion. To further exploit multi-sensor complementarity, a cross-sensor multi-head attention mechanism is introduced to extract high-level shared representations. Moreover, a triple attention module is employed to effectively remove noise components from noisy ACM speech by selectively transmitting salient features to subsequent layers. The proposed method enables joint speech encoding and enhancement under varying signal-to-noise ratio conditions using a single network while supporting different bitrate encoding without architectural modifications or retraining. Simulation results demonstrate the effectiveness of the proposed approach.",
-      "first_author_affiliation": "Department of Information and Communication Engineering, Dalian University of Technology 1 , Dalian, , 116023",
-      "last_author_affiliation": "Department of Information and Communication Engineering, Dalian University of Technology 1 , Dalian, , 116023",
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "cochlear implant"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-08",
-      "first_seen_at": "2026-12-09T15:00:46Z",
       "ai_analysis": {
         "scientific_question": "能否通过融合气导麦克风与骨导麦克风的特征，构建一个在多信噪比条件下联合进行语音编码与增强的神经编解码框架？",
         "key_highlight": "该框架采用密集连接卷积循环网络编解码器、高保真生成对抗网络声码器、噪声优化残差矢量量化器、跨传感器多头注意力与三重注意力模块，实现单一网络下的联合编码与增强，并支持不同码率而无需改动结构或重新训练。",
@@ -196,7 +420,17 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "d24296ade3587bc1",
         "updated_at": "2026-12-09T15:05:36Z"
-      }
+      },
+      "first_author_affiliation": "Department of Information and Communication Engineering, Dalian University of Technology 1 , Dalian, , 116023",
+      "last_author_affiliation": "Department of Information and Communication Engineering, Dalian University of Technology 1 , Dalian, , 116023",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "cochlear implant"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-08",
+      "first_seen_at": "2026-12-09T15:00:46Z"
     },
     {
       "title": "Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction",
@@ -314,22 +548,8 @@
       "publication_date_precision": "day",
       "doi": "10.1121/10.0047620",
       "url": "https://doi.org/10.1121/10.0047620",
-      "abstract": "The array invariant is extended to bistatic active sonar to characterize the beam–time migration of target echoes received by a horizontal line array in shallow water. A normal-mode scattering formulation separates the echo into responses excited by individual incident modes, each containing coupled outgoing modes. An ideal-waveguide reference model yields migration curves with incident-mode-dependent time offsets and a common array invariant determined by the target-to-receiver range and bearing. The delayed incident-mode responses overlap to form a broadened migration band, with coherent interference shaping its internal intensity distribution. A Hough-transform-based estimator combines envelope maxima selected at successive delays to estimate the array invariant. Controlled Pekeris-waveguide simulations show that increasing the source-to-target range separates incident-mode responses in delay, increasing the target-to-receiver range extends the outgoing-mode delay spread, and approaching broadside compresses migration in beam coordinates. Measurements from a bistatic active sonar experiment in the South China Sea exhibit migration-band orientations and extents qualitatively consistent with simulations using the measured sound-speed profile across four distinct bistatic geometries.",
-      "first_author_affiliation": "State Key Laboratory of Acoustics and Marine Information, Institute of Acoustics, Chinese Academy of Sciences , Beijing 100190,",
-      "last_author_affiliation": "State Key Laboratory of Acoustics and Marine Information, Institute of Acoustics, Chinese Academy of Sciences , Beijing 100190,",
-      "open_access": true,
-      "open_access_url": "https://doi.org/10.1121/10.0047620",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-08",
-      "first_seen_at": "2026-12-09T15:00:46Z",
       "full_text_url": "https://pubs.aip.org/jasa/article/160/6/4666/3409938/The-array-invariant-for-bistatic-active-sonar-in",
-      "media_checked_at": "2026-12-09T15:03:20Z",
-      "open_access_image_checked_at": "2026-12-09T15:03:20Z",
+      "abstract": "The array invariant is extended to bistatic active sonar to characterize the beam–time migration of target echoes received by a horizontal line array in shallow water. A normal-mode scattering formulation separates the echo into responses excited by individual incident modes, each containing coupled outgoing modes. An ideal-waveguide reference model yields migration curves with incident-mode-dependent time offsets and a common array invariant determined by the target-to-receiver range and bearing. The delayed incident-mode responses overlap to form a broadened migration band, with coherent interference shaping its internal intensity distribution. A Hough-transform-based estimator combines envelope maxima selected at successive delays to estimate the array invariant. Controlled Pekeris-waveguide simulations show that increasing the source-to-target range separates incident-mode responses in delay, increasing the target-to-receiver range extends the outgoing-mode delay spread, and approaching broadside compresses migration in beam coordinates. Measurements from a bistatic active sonar experiment in the South China Sea exhibit migration-band orientations and extents qualitatively consistent with simulations using the measured sound-speed profile across four distinct bistatic geometries.",
       "ai_analysis": {
         "scientific_question": "如何将阵列不变量方法扩展到浅海双基地主动声呐中，以利用水平线阵刻画目标回波的波束—时间迁移？",
         "key_highlight": "摘要提出基于简正波散射的表述，将回波分解为各入射模态激发的响应，并用理想波导参考模型给出随入射模态偏移的迁移曲线与由目标—接收器距离和方位决定的共同阵列不变量。",
@@ -345,7 +565,21 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "200b44f5ea24055a",
         "updated_at": "2026-12-09T15:05:38Z"
-      }
+      },
+      "first_author_affiliation": "State Key Laboratory of Acoustics and Marine Information, Institute of Acoustics, Chinese Academy of Sciences , Beijing 100190,",
+      "last_author_affiliation": "State Key Laboratory of Acoustics and Marine Information, Institute of Acoustics, Chinese Academy of Sciences , Beijing 100190,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047620",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-09T15:03:20Z",
+      "media_checked_at": "2026-12-09T15:03:20Z",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-08",
+      "first_seen_at": "2026-12-09T15:00:46Z"
     },
     {
       "title": "Calibration factor as a term to express results of underwater acoustic recorder calibration",
@@ -2390,6 +2624,29 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-09-19",
       "first_seen_at": "2026-10-01T09:02:42Z"
+    },
+    {
+      "title": "Estimating Intracranial Pressure by Middle Ear Acoustic Transfer Function via Wideband Tympanometry in Neurosurgical Intensive Care Unit",
+      "authors": [
+        "Florian Nourrisson",
+        "Franck Marzani",
+        "Leixin Nie",
+        "Tuan Le Van",
+        "Muhammad Umer",
+        "Morgane Corda",
+        "Alexis Bozorg Grayeli"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109900",
+      "url": "https://doi.org/10.1016/j.heares.2026.109900",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-12-10T16:57:37Z"
     },
     {
       "title": "Expanding the genetic landscape of MYO15A: Discovery of a novel splice-region variant in an Iranian family and insights into splicing variants",
@@ -8223,22 +8480,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047228",
-      "url": "https://doi.org/10.1121/10.0047228",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:40Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -8251,6 +8492,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:50Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047228",
+      "url": "https://doi.org/10.1121/10.0047228",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -16020,21 +16277,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -16047,6 +16289,21 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -18894,22 +19151,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046571",
-      "url": "https://doi.org/10.1121/10.0046571",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:59Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -18922,6 +19163,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:56Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046571",
+      "url": "https://doi.org/10.1121/10.0046571",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:59Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -28951,22 +29208,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044504",
-      "url": "https://doi.org/10.1121/10.0044504",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:37Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -28979,6 +29220,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:36Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044504",
+      "url": "https://doi.org/10.1121/10.0044504",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:37Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -57850,17 +58107,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Editorial Board",
@@ -57881,18 +58139,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -66872,22 +67129,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043829",
-      "url": "https://doi.org/10.1121/10.0043829",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:27Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -66900,6 +67141,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:34Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043829",
+      "url": "https://doi.org/10.1121/10.0043829",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:27Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -74002,23 +74259,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043227",
-      "url": "https://doi.org/10.1121/10.0043227",
-      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:38Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -74032,6 +74272,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:42Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043227",
+      "url": "https://doi.org/10.1121/10.0043227",
+      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:38Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -77583,8 +77840,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -77598,8 +77855,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -83531,8 +83788,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -83546,8 +83803,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
