@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-11T18:23:28Z",
+  "checked_at": "2026-12-12T17:02:04Z",
   "provider": "deepseek",
   "model": "deepseek-flash",
   "pending": 2810,
   "attempted": 6,
-  "updated": 4,
-  "failed": 2,
+  "updated": 3,
+  "failed": 3,
   "failures": [
     {
       "doi": "10.1121/10.0047628",
@@ -13,6 +13,10 @@
     },
     {
       "doi": "10.1121/10.0047562",
+      "reason": "Evidence is not an exact abstract quote"
+    },
+    {
+      "doi": "10.1016/j.heares.2026.109884",
       "reason": "Evidence is not an exact abstract quote"
     }
   ],
