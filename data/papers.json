@@ -1,6 +1,245 @@
 {
-  "generated_at": "2026-12-13T16:08:53Z",
+  "generated_at": "2026-12-14T17:37:51Z",
   "papers": [
+    {
+      "title": "Differential cortical activation patterns underlie speech-in-noise deficits in children with cochlear implants",
+      "authors": [
+        "Xiaoqing Zhou",
+        "Shuyi Jiang",
+        "Zhiji Chen",
+        "Menglong Feng",
+        "Rui Luo",
+        "Jing Ke",
+        "Mingrong Leng",
+        "Yan Zhuo",
+        "Hao Liu",
+        "Wei Yuan"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109896",
+      "url": "https://doi.org/10.1016/j.heares.2026.109896",
+      "abstract": null,
+      "publication_stage": "early_access",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "auditory physiology",
+        "cochlear implant",
+        "speech perception"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-01",
+      "first_seen_at": "2026-12-01T19:29:12Z"
+    },
+    {
+      "title": "Beyond phonetic transcription: Quantifying acoustic distance in children's speech productions using wav2vec 2.0 and mel-frequency cepstral coefficient features",
+      "authors": [
+        "Yaoxuan Luan",
+        "Cheryl Seals",
+        "Marisha Speights"
+      ],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047640",
+      "url": "https://doi.org/10.1121/10.0047640",
+      "abstract": "Children with speech sound disorders (SSDs) can produce the same target word with varying degrees of pronunciation deviation. We tested whether a standardized wav2vec 2.0 (W2V2) aggregate score showed stronger within-word criterion association with transcription-defined deviation than mel-frequency cepstral coefficient-dynamic time warping (MFCC-DTW). Transcription deviation was quantified using the Automated Phonetic Transcription Comparison Tool. The dataset comprised 789 productions from 20 children: nine SSD present and 11 SSD not present; 769 productions across 45 target words had an eligible reference. Mean within-word Spearman correlations were 0.492 for W2V2 and 0.260 for MFCC-DTW, yielding a mean paired difference of 0.232 (conditional child-cluster bootstrap 95% confidence interval: 0.111–0.360); 38 of 45 words favored W2V2. The standardized W2V2 aggregate score therefore showed higher mean within-word association with transcription-defined pronunciation deviation than MFCC-DTW.",
+      "first_author_affiliation": "Department of Computer Science and Software Engineering, Auburn University 1 , Auburn, Alabama 36849,",
+      "last_author_affiliation": "Department of Communication Sciences and Disorders, Northwestern University 2 , Evanston, Illinois 60208,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047640",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-14",
+      "first_seen_at": "2026-12-14T17:37:03Z",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/12/125205/3410315/Beyond-phonetic-transcription-Quantifying-acoustic",
+      "media_checked_at": "2026-12-14T17:38:00Z",
+      "open_access_image_checked_at": "2026-12-14T17:38:00Z",
+      "ai_analysis": {
+        "scientific_question": "在儿童语音产出中，标准化的 wav2vec 2.0 聚合分数与基于转录定义的发音偏差之间的词内关联，是否强于 MFCC-DTW 特征？",
+        "key_highlight": "在 45 个目标词中，W2V2 的平均词内 Spearman 相关为 0.492，高于 MFCC-DTW 的 0.260，平均配对差为 0.232，且 38 个词更支持 W2V2。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "该结果提示 W2V2 聚合分数可能比 MFCC-DTW 更贴近转录定义的发音偏差，但摘要未说明其临床或诊断用途。",
+        "evidence": [
+          "Mean within-word Spearman correlations were 0.492 for W2V2 and 0.260 for MFCC-DTW, yielding a mean paired difference of 0.232 (conditional child-cluster bootstrap 95% confidence interval: 0.111–0.360); 38 of 45 words favored W2V2.",
+          "The standardized W2V2 aggregate score therefore showed higher mean within-word association with transcription-defined pronunciation deviation than MFCC-DTW."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "372299cc7892fbdc",
+        "updated_at": "2026-12-14T17:40:56Z"
+      }
+    },
+    {
+      "title": "Circulating Endocannabinoid Levels Association With Tinnitus",
+      "authors": [
+        "Sagit Stern Shavit",
+        "Fatima Azhraa Haddad",
+        "Vladislav Nesterenko",
+        "Alina Nemirovski",
+        "Liad Hinden",
+        "Joseph Tam"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "doi": "10.1097/aud.0000000000001931",
+      "url": "https://doi.org/10.1097/aud.0000000000001931",
+      "abstract": "Objectives: Subjective tinnitus is common, burdensome, and lacks objective biomarkers. Preclinical data implicate the involvement of the endocannabinoid system (ECS) in the pathophysiology of tinnitus, but human evidence remains scarce. We investigated whether circulating ECS-related lipids are associated with the presence and severity of tinnitus. Design: In a cross-sectional, 1:1 matched case-control study, 44 adults with chronic, bothersome subjective tinnitus and 44 age-, sex-, and hearing- matched controls without tinnitus were recruited from an otology clinic. Groups were stringently matched on audiometry and screened to exclude major otologic, neurologic, and psychiatric comorbidities, obesity, and recent cannabis use. Participants completed the Tinnitus Handicap Inventory and the Depression Anxiety Stress Scales-21. Fasting serum 2-arachidonoylglycerol (2-AG), anandamide (AEA), N-palmitoylethanolamine (PEA), N-oleoylethanolamine, and arachidonic acid (AA) were quantified by liquid chromatography with tandem mass spectrometry. Paired comparisons, conditional logistic regression, and linear regression were applied. Results: After the exclusion of two outlier pairs, 2-AG was significantly higher among participants with tinnitus than controls (mean difference, 3.20 pmol/mL; 95% confidence interval [CI]: 0.18 to 6.22; p = 0.038); AEA, PEA, oleoylethanolamine, and AA did not differ significantly between groups. In conditional logistic regression, both 2-AG (odds ratio: 1.224 per pmol/mL; 95% CI: 1.027 to 1.459; p = 0.024) and anxiety score (odds ratio: 2.302 per point; 95% CI: 1.167 to 4.542; p = 0.016) independently predicted tinnitus status. Within the tinnitus group, higher AEA and AA levels were associated with higher Tinnitus Handicap Inventory scores, with AA remaining an independent predictor after adjustment. Conclusions: Circulating ECS-related markers differed between patients with tinnitus and matched controls, with 2-AG associated with the presence of tinnitus and AA and, to a lesser extent, AEA associated with tinnitus severity. These preliminary findings support further longitudinal studies to clarify the mechanistic and biomarker roles of the ECS in tinnitus.",
+      "first_author_affiliation": "Head & Neck Surgery and the Faculty of Medicine, Department of Otolaryngology, Hebrew University of Jerusalem, Jerusalem, Israel",
+      "last_author_affiliation": "Obesity and Metabolism Laboratory, Faculty of Medicine, The Institute for Drug Research, School of Pharmacy, The Hebrew University of Jerusalem, Jerusalem, Israel.",
+      "open_access": true,
+      "open_access_url": "https://www.ovid.com/10.1097/AUD.0000000000001931",
+      "open_access_source": "crossref_license",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "2-Arachidonoylglycerol",
+        "Anandamide",
+        "Arachidonic acid",
+        "Blood biomarkers",
+        "Endocannabinoids",
+        "Tinnitus"
+      ],
+      "tags": [
+        "clinical audiology"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-14",
+      "first_seen_at": "2026-12-14T17:37:21Z",
+      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001931~circulating-endocannabinoid-levels-association-with-tinnitus",
+      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
+      "media_checked_at": "2026-12-14T17:38:01Z",
+      "open_access_image_checked_at": "2026-12-14T17:38:00Z",
+      "ai_analysis": {
+        "scientific_question": "循环内源性大麻素系统相关脂质水平是否与主观性耳鸣的存在及严重程度相关？",
+        "key_highlight": "在严格匹配的病例对照样本中，2-AG水平在耳鸣组较高并与耳鸣状态独立相关，而AA（以及程度较轻的AEA）与耳鸣严重程度相关。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "这些初步发现提示需开展进一步纵向研究，以厘清内源性大麻素系统在耳鸣中的机制与生物标志物作用。",
+        "evidence": [
+          "2-AG was significantly higher among participants with tinnitus than controls (mean difference, 3.20 pmol/mL; 95% confidence interval [CI]: 0.18 to 6.22; p = 0.038)",
+          "Within the tinnitus group, higher AEA and AA levels were associated with higher Tinnitus Handicap Inventory scores, with AA remaining an independent predictor after adjustment."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "c966d893387c1742",
+        "updated_at": "2026-12-14T17:40:52Z"
+      }
+    },
+    {
+      "title": "Musical Context Influences the Perceptual Benefits of Vocal Boost Manipulations in Cochlear Implant Users",
+      "authors": [
+        "Stephanie Younan",
+        "Arjun Kurup",
+        "Patpong Jiradejvong",
+        "Jonathan Mo",
+        "Charles J. Limb",
+        "Nicole T. Jiam"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "doi": "10.1097/aud.0000000000001921",
+      "url": "https://doi.org/10.1097/aud.0000000000001921",
+      "abstract": "Objectives: Music enjoyment remains a persistent challenge for postlingually deafened adults with cochlear implants (CIs), largely due to the degraded spectral cues essential for music perception. Vocal boosting (enhancing vocal levels relative to background accompaniment) has been proposed as a means of improving music enjoyment in this population. Yet, whether the benefit of vocal boosting derives from greater access to lyrical content within a co-aligned musical scene (in which vocal and accompaniment share a common tonal center, tempo, and temporal structure) rather than from increased audibility over a competing masker remains unclear. This study investigated whether the magnitude of vocal boost benefit varies with the acoustic character of the background accompaniment. Design: Nineteen adult CI users with direct-connect audio capabilities participated in this prospective cohort study. Participants rated overall perceived sound quality using the cochlear implant MUltiple Stimulus with Hidden Reference and Anchor scale (0 to 100). Vocals from 10 Billboard number-one songs (1975–2020) were extracted and paired with 3 background types: in-tune music, off-key music (+4 semitones, i.e., accompaniment pitch-shifted so that it no longer shared a tonal center with the vocal), and babble. Each vocal-background combination was normalized to equal vocal-to-background broadband signal to noise ratio (SNR), forming the 0 dB reference condition. Stimuli were then manipulated to create +9 dB (boosted) and −9 dB (attenuated) conditions. A background arrangement identification task was also completed to assess the participant’s ability to identify the in-tune arrangement from the three background types. Results: Background type exerted a dominant influence on sound quality ratings (partial eta-squared [partial η 2 ] = 0.93), exceeding the vocal level effect (partial η 2 = 0.74). CI users rated in-tune music (M = 49.3) and off-key music (M = 48.9) backgrounds virtually identically ( p = 0.708, d = 0.09), while both musical conditions were rated approximately 30.6 points higher than babble ( p < 0.001, d = 3.91). Vocal boost (+9 dB) increased ratings by 9.4 points relative to reference ( p < 0.001), while attenuation (−9 dB) produced a more pronounced decline of 18.2 points ( p < 0.001). A significant interaction emerged between background type and vocal level [ F (4, 72) = 5.50, p = 0.001, partial η 2 = 0.234]: vocal boost provided the largest benefit for babble backgrounds (+17.6 points, p < 0.001), with smaller effects for in-tune music (+7.3 points, p = 0.010) and off-key music (+3.3 points, p = 0.309) backgrounds. Slope decomposition showed that the interaction was concentrated in the upper (0 → +9 dB) half of the vocal level range; the lower (−9 → 0 dB) half showed smaller, though still detectable, background differences. Overall background arrangement identification accuracy was 48.6%, exceeding chance (33.3%); accuracy was paradoxically highest at −9 dB (54.7%) compared with +9 dB (45.6%, p = 0.003). An acoustic characterization of the stimuli demonstrated that the vocal-background spectral overlap and effective in-band SNR differed markedly across backgrounds (mean overlap = 0.18 for music, 0.44 for babble; effective in-band SNR at nominal 0 dB broadband = +8.5 dB for music, +1.4 dB for babble), quantitatively explaining the greater vocal-boost benefit in the babble condition. Musical training showed no significant effect on ratings or identification performance in either categorical or continuous-predictor analyses; given the small sample and near-even split, these null results are treated as nondiagnostic. Conclusions: Vocal boosting provides benefit across all background types, but the largest improvements occur when vocals compete with nonmusical backgrounds; a pattern well explained by the greater vocal-background spectral overlap and reduced effective in-band SNR in the babble condition. Because the acoustically indistinguishable in-tune and off-key music backgrounds nonetheless produced different boost benefits, a distinct musical-context contribution operates on the pitch-coherence axis independent of acoustic masking. Under the specific conditions of this task, CI users did not show a quality preference for correctly tuned over pitch-distorted arrangements, consistent with known spectral limitations of CI-mediated hearing but not equivalent to a demonstrated inability to discriminate pitch accuracy in more sensitive tasks. These findings support the development of context-aware CI signal-processing strategies that preserve musical structure while applying adaptive vocal enhancement matched to the acoustic environment.",
+      "first_author_affiliation": "Department of Otolaryngology—Head and Neck Surgery, University of California, San Francisco, San Francisco, California, USA",
+      "last_author_affiliation": "Department of Otolaryngology—Head and Neck Surgery, University of California, San Francisco, San Francisco, California, USA",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "CI-MUSHRA",
+        "Cochlear Implant",
+        "Music Perception",
+        "Pitch Perception",
+        "Sound Quality",
+        "Vocal Boost"
+      ],
+      "tags": [
+        "auditory physiology",
+        "cochlear implant",
+        "psychoacoustics"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-14",
+      "first_seen_at": "2026-12-14T17:37:21Z",
+      "ai_analysis": {
+        "scientific_question": "在人工耳蜗使用者中，人声增强带来的音质收益是否随背景伴奏的声学特征而变化，以及这种收益是源于对歌词内容的可及性还是源于在掩蔽背景下的可听度提升。",
+        "key_highlight": "人声增强在所有背景类型下均带来收益，但在非音乐性背景（babble）下收益最大，且音调一致的背景与音调不一致的背景虽在声学上难以区分却产生了不同的人声增强收益，提示存在独立于声学掩蔽的音乐语境效应。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "这些结果支持开发能保留音乐结构、并根据声学环境自适应调整人声增强的语境感知型人工耳蜗信号处理策略；但摘要同时指出，未发现对正确调音与音调失真编排的音质偏好，并不等同于在更敏感任务中证明无法辨别音高准确性。",
+        "evidence": [
+          "Background type exerted a dominant influence on sound quality ratings (partial eta-squared [partial η 2 ] = 0.93), exceeding the vocal level effect (partial η 2 = 0.74).",
+          "Because the acoustically indistinguishable in-tune and off-key music backgrounds nonetheless produced different boost benefits, a distinct musical-context contribution operates on the pitch-coherence axis independent of acoustic masking."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "7a9029bb08088401",
+        "updated_at": "2026-12-14T17:40:53Z"
+      }
+    },
+    {
+      "title": "Speechreading Is Improved by Audio-To-Tactile Sensory Substitution With a Compact Low-Cost Wristband",
+      "authors": [
+        "Mark D. Fletcher",
+        "Carl A. Verschuur",
+        "Esma Akis"
+      ],
+      "journal": "Trends in Hearing",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "doi": "10.1177/23312165261510705",
+      "url": "https://doi.org/10.1177/23312165261510705",
+      "abstract": "Hundreds of millions of people with disabling hearing loss lack access to effective assistive technologies, particularly in low- and middle-income countries where cochlear implant provision is limited. Audio-to-tactile sensory substitution could offer a low-cost, non-invasive means to support this population. In this proof-of-concept study, we developed and evaluated a low-cost haptic wristband (the Mosaic 2) designed to supplement speechreading. Its tactile vocoding strategy encodes low-frequency voicing cues to aid sonorant phoneme perception and high-frequency spectral cues to aid obstruent phoneme perception. Ten participants with no known hearing loss completed ∼7 hours of training (within-subjects, counterbalanced with and without vibrotactile stimulation) using a newly developed everyday English word corpus. To simulate profound deafness, no audio was provided. Following training, syllable recognition for novel recordings of trained words was significantly higher with the Mosaic 2. A beta-binomial mixed-effects model estimated a 5.8-percentage-point improvement with vibrotactile stimulation (95% CI [1.9, 9.7], p = .004; OR = 1.55, 95% CI [1.32, 1.81], p < .001). During training, speechreading performance improved with progressively diminishing gains, while the relative haptic benefit increased across sessions. A secondary analysis tested whether haptic benefit was greater for words containing the phonetic structures targeted by the tactile vocoding strategy. Haptic benefit increased systematically with predicted benefit. These findings provide preliminary evidence that a compact wrist-worn device can enhance speechreading following brief training. By providing salient cues for visually ambiguous phonemes in a wearable form, the Mosaic 2 shows promise as a scalable assistive technology for individuals with profound hearing loss.",
+      "first_author_affiliation": "University of Southampton",
+      "last_author_affiliation": "University of Southern Denmark",
+      "open_access": true,
+      "open_access_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261510705",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "cochlear implant",
+        "speech perception"
+      ],
+      "source": "crossref",
+      "available_online_date": "2026-12-14",
+      "first_seen_at": "2026-12-14T17:37:08Z",
+      "full_text_url": "https://journals.sagepub.com/doi/pdf/10.1177/23312165261510705",
+      "media_checked_at": "2026-12-14T17:38:02Z",
+      "open_access_image_checked_at": "2026-12-14T17:38:02Z",
+      "ai_analysis": {
+        "scientific_question": "一款低成本紧凑型腕带式音频-触觉感觉替代装置能否在无音频条件下提升言语读唇（speechreading）表现？",
+        "key_highlight": "在这项概念验证研究中，10名无已知听力损失的参与者经约7小时训练后，使用Mosaic 2振动触觉刺激时，对训练词新录音的音节识别显著提高，模型估计提升5.8个百分点。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "这些初步证据提示，紧凑型腕戴装置在简短训练后可能增强言语读唇，并可能作为重度听力损失者的可扩展辅助技术，但摘要仅报告了模拟重度耳聋条件下的初步结果。",
+        "evidence": [
+          "Following training, syllable recognition for novel recordings of trained words was significantly higher with the Mosaic 2.",
+          "A beta-binomial mixed-effects model estimated a 5.8-percentage-point improvement with vibrotactile stimulation (95% CI [1.9, 9.7], p = .004; OR = 1.55, 95% CI [1.32, 1.81], p < .001)."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "68b852d9c7a7deef",
+        "updated_at": "2026-12-14T17:40:55Z"
+      }
+    },
     {
       "title": "Effects of cholesterol modulation on cisplatin-induced hearing loss.",
       "authors": [
@@ -666,6 +905,22 @@
       "doi": "10.1016/j.heares.2026.109897",
       "url": "https://doi.org/10.1016/j.heares.2026.109897",
       "abstract": "The budgerigar is a parakeet species that has been widely used in previous studies of auditory perception. Budgerigars are sensitive to lower frequencies that humans rely on for speech comprehension, demonstrate comparable performance to humans on many complex auditory discrimination tasks, and have the capacity to mimic speech. Budgerigars therefore hold promise to provide insight into neural mechanisms for complex-sound perception. However, neurophysiological investigations are limited, with inadequate prior studies of auditory-nerve-fiber (ANF) response properties. The present study characterized classical ANF response properties in budgerigars including frequency tuning curves, spontaneous activity, phase-locking and adaptation of characteristic-frequency (CF) tone responses, and rate-level functions (RLFs) of CF-tone responses. Single-unit ANF activity was recorded using a dorsolateral approach through the flocculus of the cerebellum. ANF tuning curves were V-shaped with CFs ranging from 256 Hz to 5.8 kHz, within the frequency range of the budgerigar's behavioral sensitivity. Sharpness of tuning increased monotonically with CF and was higher than in most other nonhuman species. ANF spontaneous rate ranged from 3 to 169 spikes/sec. CF-tone responses showed a strong onset peak followed by adaptation, and phase locking up to frequencies of 4-5 kHz with greatest synchronization below 1 kHz. RLFs increased monotonically with sound level and showed varying degrees of saturation at high sound levels. Most budgerigar ANF response characteristics, except for sharper-than-average frequency tuning, were similar to those of other avian and mammalian species. These results provide an empirical foundation for models to explain behavioral complex-sound discrimination abilities in this species.",
+      "ai_analysis": {
+        "scientific_question": "本研究旨在刻画虎皮鹦鹉听神经纤维的经典反应特性，包括频率调谐、自发放电、相位锁定、适应及率-声级函数。",
+        "key_highlight": "虎皮鹦鹉听神经纤维的调谐曲线呈V形，特征频率为256 Hz至5.8 kHz，调谐锐度随特征频率单调增加且高于多数其他非人物种。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "这些结果可为解释该物种复杂声音辨别行为的模型提供经验基础，但摘要未报告行为与神经反应之间的因果联系。",
+        "evidence": [
+          "ANF tuning curves were V-shaped with CFs ranging from 256 Hz to 5.8 kHz, within the frequency range of the budgerigar's behavioral sensitivity.",
+          "Most budgerigar ANF response characteristics, except for sharper-than-average frequency tuning, were similar to those of other avian and mammalian species."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "cdc02c5c4e156eeb",
+        "updated_at": "2026-12-13T16:12:19Z"
+      },
       "last_author_affiliation": "Department of Neuroscience, University of Rochester, Rochester, United States; Department of Otolaryngology, University of Rochester, Rochester, United States; Department of Biomedical Engineering, University of Rochester, Rochester, United States. Electronic address: kenneth_henry@urmc.rochester.edu.",
       "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
@@ -682,23 +937,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-08",
-      "first_seen_at": "2026-12-09T15:02:06Z",
-      "ai_analysis": {
-        "scientific_question": "本研究旨在刻画虎皮鹦鹉听神经纤维的经典反应特性，包括频率调谐、自发放电、相位锁定、适应及率-声级函数。",
-        "key_highlight": "虎皮鹦鹉听神经纤维的调谐曲线呈V形，特征频率为256 Hz至5.8 kHz，调谐锐度随特征频率单调增加且高于多数其他非人物种。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "这些结果可为解释该物种复杂声音辨别行为的模型提供经验基础，但摘要未报告行为与神经反应之间的因果联系。",
-        "evidence": [
-          "ANF tuning curves were V-shaped with CFs ranging from 256 Hz to 5.8 kHz, within the frequency range of the budgerigar's behavioral sensitivity.",
-          "Most budgerigar ANF response characteristics, except for sharper-than-average frequency tuning, were similar to those of other avian and mammalian species."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "cdc02c5c4e156eeb",
-        "updated_at": "2026-12-13T16:12:19Z"
-      }
+      "first_seen_at": "2026-12-09T15:02:06Z"
     },
     {
       "title": "Clinical Evaluation of the Audible Contrast Threshold Test Across Age and Hearing Sensitivity",
@@ -1125,6 +1364,9 @@
       "open_access_source": "crossref_license",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "open_access_image_checked_at": "2026-12-08T13:26:31Z",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863591/",
+      "pubmed_full_text_source": "pmc",
       "media_checked_at": "2026-12-08T13:26:31Z",
       "section": null,
       "keywords": [
@@ -1477,6 +1719,12 @@
         "updated_at": "2026-12-06T10:36:23Z"
       },
       "last_author_affiliation": "Department of Speech, Language and Hearing Sciences, Indiana University, Bloomington, IN, USA; Program in Neuroscience, Indiana University, Bloomington, IN, USA; Cognitive Science Program, Indiana University, Bloomington, IN, USA. Electronic address: gbidel@iu.edu.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863799/",
+      "open_access_source": "pubmed_pmc",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863799/",
+      "pubmed_full_text_source": "pmc",
       "publication_stage": "early_access",
       "section": "Speech Communication",
       "keywords": [
@@ -2789,36 +3037,6 @@
       "first_seen_at": "2026-10-03T08:14:20Z"
     },
     {
-      "title": "Differential Cortical Activation Patterns Underlie Speech-in-Noise Deficits in Children with Cochlear Implants",
-      "authors": [
-        "Xiaoqing Zhou",
-        "Shuyi Jiang",
-        "Zhiji Chen",
-        "Menglong Feng",
-        "Rui Luo",
-        "Jing Ke",
-        "Mingrong Leng",
-        "Yan Zhuo",
-        "Hao Liu",
-        "Wei Yuan"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2026-12-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109896",
-      "url": "https://doi.org/10.1016/j.heares.2026.109896",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "auditory physiology",
-        "cochlear implant",
-        "speech perception"
-      ],
-      "source": "crossref",
-      "first_seen_at": "2026-12-01T19:29:12Z"
-    },
-    {
       "title": "Editorial Board",
       "authors": [],
       "journal": "Hearing Research",
@@ -3924,6 +4142,22 @@
       "doi": "10.1016/j.heares.2026.109888",
       "url": "https://doi.org/10.1016/j.heares.2026.109888",
       "abstract": "Speech-in-noise (SiN) perception remains a major challenge for hearing aid (HA) users and auditory training (AT) has been proposed as an adjunctive to amplification. Previous neuroimaging studies have shown that frontal regions supporting attention and cognitive control, including the cingulate and opercular cortices, are increasingly engaged as listening becomes more difficult. Whether AT after HA fitting changes this engagement is unclear. Using fMRI with a SiN task at individually adjusted difficulty levels, we examined fifteen first-time HA users with bilateral hearing loss, assigned to HA only (n = 8) or HA plus AT (HA+AT, n = 7), before and three months after fitting. In fifteen normal-hearing controls, activity in the paracingulate cortex and bilateral frontal operculum scaled with SiN difficulty; these regions were used as independent regions of interest. In-scanner SiN performance improved over time across patients; in exploratory within-group analyses, improvement was significant only in the HA+AT group. At baseline, neither patient group showed a difficulty-dependent paracingulate response. After training, compared with the HA group, the HA+AT group showed greater increases in the response slope across difficulty levels in the paracingulate cortex and bilateral frontal operculum defined in the controls and in the medial and lateral prefrontal regions at the whole-brain level, whereas condition-averaged activity did not differ between groups. These findings suggest that AT after HA fitting may increase the difficulty-dependent recruitment of cognitive control regions during SiN listening, supporting the inclusion of cognitively engaging training in hearing rehabilitation.",
+      "ai_analysis": {
+        "scientific_question": "在助听器验配后进行听觉训练，是否会改变听障者在噪声中言语加工时对难度敏感的扣带-岛盖及前额叶反应？",
+        "key_highlight": "探索性组内分析显示，仅助听器加听觉训练组的扫描内噪声中言语表现随时间显著改善，且该组在旁扣带皮层和双侧额岛盖的难度相关反应斜率增幅大于仅助听器组。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示助听器验配后的听觉训练可能增强噪声中言语聆听时对认知控制区域的难度依赖性招募，但样本量小且部分分析为探索性，尚需进一步验证。",
+        "evidence": [
+          "in exploratory within-group analyses, improvement was significant only in the HA+AT group",
+          "the HA+AT group showed greater increases in the response slope across difficulty levels in the paracingulate cortex and bilateral frontal operculum"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "55e7000276adf336",
+        "updated_at": "2026-12-13T16:12:36Z"
+      },
       "last_author_affiliation": "Department of Otorhinolaryngology-Head and Neck Surgery, Hallym University College of Medicine, Chuncheon, South Korea.",
       "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
@@ -3941,23 +4175,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-11-26",
-      "first_seen_at": "2026-11-27T10:58:56Z",
-      "ai_analysis": {
-        "scientific_question": "在助听器验配后进行听觉训练，是否会改变听障者在噪声中言语加工时对难度敏感的扣带-岛盖及前额叶反应？",
-        "key_highlight": "探索性组内分析显示，仅助听器加听觉训练组的扫描内噪声中言语表现随时间显著改善，且该组在旁扣带皮层和双侧额岛盖的难度相关反应斜率增幅大于仅助听器组。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "结果提示助听器验配后的听觉训练可能增强噪声中言语聆听时对认知控制区域的难度依赖性招募，但样本量小且部分分析为探索性，尚需进一步验证。",
-        "evidence": [
-          "in exploratory within-group analyses, improvement was significant only in the HA+AT group",
-          "the HA+AT group showed greater increases in the response slope across difficulty levels in the paracingulate cortex and bilateral frontal operculum"
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "55e7000276adf336",
-        "updated_at": "2026-12-13T16:12:36Z"
-      }
+      "first_seen_at": "2026-11-27T10:58:56Z"
     },
     {
       "title": "TRMU modulates mitochondrial oxidative injury in a D-galactose-induced model of cochlear aging",
@@ -4027,22 +4245,6 @@
       "doi": "10.1016/j.heares.2026.109885",
       "url": "https://doi.org/10.1016/j.heares.2026.109885",
       "abstract": "Rorβ encodes RAR-related orphan receptor beta (RORβ), a nuclear receptor transcription factor expressed in the cochlea, retina, spinal cord, and brain. Two isoforms - Rorβ1 and Rorβ2 - are transcribed from distinct first exons and have different expression profiles across tissues and developmental stages. Previous reports described reporters that marked expression of all isoforms of Rorβ and showed broad Rorβ expression across cochlear hair cells and supporting cells from embryonic ages and adulthood, but the identities of isoforms expressed in specific cochlear cell types are currently unknown. Here we characterize the expression pattern of the RorβCreERT2 knock-in/Rorβ knockout line, in which CreERT2 replaces the first coding ATG in Rorβ exon 1a, corresponding to the Rorβ1 isoform. We paired RorβCreERT2 with the Rosa26tdTomato reporter and induced recombination at birth, 3 weeks, or 6 weeks of age. Induction of CreERT2 recombination at 3 or 6 weeks targeted ∼46% of inner hair cells and only 3% of supporting cells. Induction at birth produced sparse recombination in all cochlear cell types, while CreERT2 targeting was absent from outer hair cells and vestibular cells at all ages investigated. Combined with previous work, our data suggest that Rorβ1 expression in inner hair cells is acquired postnatally. Homozygous knockout of Rorβ1 in RorβCreERT2/CreERT2 animals caused significantly elevated auditory brainstem response thresholds without inner hair cell loss. The threshold deficit was more pronounced in females, indicating sex-dependent modulation of the auditory phenotype. These findings demonstrate that RorβCreERT2 is a selective tool for targeting mature inner hair cells and provide the first evidence for an isoform-specific expression and function of Rorβ in the inner ear.",
-      "last_author_affiliation": "Pittsburgh Hearing Research Center, Department of Otolaryngology, University of Pittsburgh, Pittsburgh, PA, United States of America; Department of Neurobiology, University of Pittsburgh, Pittsburgh, PA, United States of America. Electronic address: mcgoverm@pitt.edu.",
-      "publication_stage": "early_access",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [
-        "Cochlea",
-        "CreER",
-        "Hearing",
-        "Rorβ"
-      ],
-      "tags": [
-        "auditory physiology",
-        "clinical audiology"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-11-24",
-      "first_seen_at": "2026-11-25T11:26:39Z",
       "ai_analysis": {
         "scientific_question": "Rorβ1亚型在成熟耳蜗中表达于哪些细胞类型，其敲除对听功能有何影响？",
         "key_highlight": "在3周或6周龄诱导时，RorβCreERT2主要靶向约46%的内毛细胞而几乎不靶向支持细胞，且Rorβ1纯合敲除导致听性脑干反应阈值升高而无内毛细胞丢失。",
@@ -4058,7 +4260,23 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "86a73d784e4f5d1e",
         "updated_at": "2026-12-13T16:12:37Z"
-      }
+      },
+      "last_author_affiliation": "Pittsburgh Hearing Research Center, Department of Otolaryngology, University of Pittsburgh, Pittsburgh, PA, United States of America; Department of Neurobiology, University of Pittsburgh, Pittsburgh, PA, United States of America. Electronic address: mcgoverm@pitt.edu.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Cochlea",
+        "CreER",
+        "Hearing",
+        "Rorβ"
+      ],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-11-24",
+      "first_seen_at": "2026-11-25T11:26:39Z"
     },
     {
       "title": "The transition to auditory threshold in the auditory brainstem response: An interpretable approach to automated estimation",
@@ -8815,22 +9033,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047228",
-      "url": "https://doi.org/10.1121/10.0047228",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:40Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -8843,6 +9045,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:50Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047228",
+      "url": "https://doi.org/10.1121/10.0047228",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -13934,66 +14152,6 @@
       "first_seen_at": "2026-10-15T07:32:02Z"
     },
     {
-      "title": "An Item Response Theory-Based Validation of the Vanderbilt Classroom Listening Assessment Short Survey for Children With Unilateral Hearing Loss",
-      "authors": [
-        "Amy Liang",
-        "Haiping Huang",
-        "Sonya K. Sterba",
-        "Erin M. Picou"
-      ],
-      "journal": "Ear and Hearing",
-      "publication_date": "2026-10-14",
-      "publication_date_precision": "day",
-      "doi": "10.1097/aud.0000000000001897",
-      "url": "https://doi.org/10.1097/aud.0000000000001897",
-      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001897~an-item-response-theory-based-validation-of-the-vanderbilt",
-      "abstract": "Objectives: The Vanderbilt Classroom Listening Assessment Short Survey (VCLASS) was previously developed as a tool to monitor listening difficulties experienced by school-aged children in classrooms. However, the previous statistical approach used in the initial validation did not fully evaluate the questionnaire’s psychometric properties, did not take into account the ordinal nature of responses, and did not contrast hearing-aided versus hearing-unaided conditions. The present study aimed to evaluate the psychometric properties of the 15‑item VCLASS using item response theory (IRT) in both hearing-aided and unaided conditions. More specifically, we aimed to (1) assess the latent structure for each listening condition (unaided and aided); (2) determine appropriate IRT-based models to estimate item discrimination and threshold parameters for each listening condition; (3) assess reliability from the IRT-based model; and (4) evaluate both uniform and nonuniform age-related differential item functioning (DIF) under each listening condition. Design: We applied IRT-based analyses to analyze responses previously collected from children aged 9 to 17 years with unilateral hearing loss. All children (n = 1148) completed the VCLASS imagining they were not using a device (unaided); most children (n = 897) also completed the VCLASS imagining they were using their personal listening device (aided). For each listening condition (unaided, aided), dimensionality of VCLASS items was assessed taking into account the ordinal nature of responses. Next, the best-fitting models were used to estimate item discrimination ( â ) and threshold parameters ( β̂ 1 to β̂ 4 ), to evaluate item and person fit, and to examine reliability. Last, age-related uniform and nonuniform DIF were assessed for each listening condition. Results: Parallel analysis based on polychoric correlations supported a two-factor structure for both the hearing-unaided and hearing-aided conditions. In both conditions, response patterns were largely captured by a dominant, general school-related listening-difficulty factor; additionally, one item (when unaided) or four (when aided) items loaded on a specific/minor factor representing school-related close-proximity listening difficulty. The two-factor graded response model provided better model fit relative to the two-factor generalized partial credit model. All items showed good fit and high discrimination. IRT-based marginal reliability for factor score estimates was strong (unaided: 0.88 and 0.89; aided: 0.86 and 0.85 for factors 1 and 2, respectively). Test information curves indicated greatest measurement precision where there were the most sample respondents—which included low, middle, and high, but not extreme, levels of listening difficulty—with comparable profiles across listening conditions. Age-related DIF effects on item responses were negligible, supporting age-invariant measurement. Conclusions: The IRT-based validation confirms that the VCLASS provides a reliable and consistent measure of classroom listening difficulty across unaided and aided listening conditions in children with unilateral hearing loss. By considering the ordinal nature of the data in both modeling and missing data imputation, current results support a two-factor structure across unaided and aided conditions. We also demonstrated that the VCLASS has strong item functioning and trivial age‑related bias. The VCLASS provides listening difficulty scores on an interval‑level continuum for classroom listening difficulties, supporting its use in clinical and research settings for children with unilateral hearing loss.",
-      "ai_analysis": {
-        "scientific_question": "使用项目反应理论（IRT）评估15项VCLASS问卷在单侧听力损失儿童助听与非助听条件下的心理测量学特性如何？",
-        "key_highlight": "平行分析支持非助听与助听条件下均为两因子结构，两因子分级反应模型拟合更优，所有条目拟合良好且区分度高，IRT边际信度较强（非助听0.88和0.89；助听0.86和0.85），年龄相关DIF效应可忽略。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "作者认为VCLASS可提供区间水平的课堂聆听困难评分，支持其在单侧听力损失儿童的临床与研究场景中使用；这属于作者的结论性主张，而非本研究直接验证的临床效用。",
-        "evidence": [
-          "The IRT-based validation confirms that the VCLASS provides a reliable and consistent measure of classroom listening difficulty across unaided and aided listening conditions in children with unilateral hearing loss.",
-          "Age-related DIF effects on item responses were negligible, supporting age-invariant measurement."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "dabd1e534a7a2748",
-        "updated_at": "2026-10-15T07:33:10Z"
-      },
-      "first_author_affiliation": "Quantitative Methods and Data Analytics, Vanderbilt University, Nashville, Tennessee, USA",
-      "last_author_affiliation": "Department of Hearing and Speech Sciences, Vanderbilt University Medical Center, Nashville, Tennessee, USA.",
-      "open_access": true,
-      "open_access_url": "https://www.ovid.com/10.1097/AUD.0000000000001897",
-      "open_access_source": "crossref_license",
-      "license_url": "http://creativecommons.org/licenses/by/4.0/",
-      "open_access_image_checked_at": "2026-10-15T07:32:52Z",
-      "pubmed_full_text_available": true,
-      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712651/",
-      "pubmed_full_text_source": "pmc",
-      "media_checked_at": "2026-10-15T07:32:52Z",
-      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [
-        "Children",
-        "Hearing loss",
-        "Item response theory",
-        "Listening difficulties",
-        "Psychometric",
-        "Validation"
-      ],
-      "tags": [
-        "clinical audiology",
-        "hearing aid"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-10-14",
-      "first_seen_at": "2026-10-15T07:32:20Z"
-    },
-    {
       "title": "On the mechanism of accordion pitch bending",
       "authors": [
         "Seiji Adachi",
@@ -16322,21 +16480,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -16349,6 +16492,21 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -19196,22 +19354,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046571",
-      "url": "https://doi.org/10.1121/10.0046571",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:59Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -19224,6 +19366,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:56Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046571",
+      "url": "https://doi.org/10.1121/10.0046571",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:59Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -29253,22 +29411,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044504",
-      "url": "https://doi.org/10.1121/10.0044504",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:37Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -29281,6 +29423,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:36Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044504",
+      "url": "https://doi.org/10.1121/10.0044504",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:37Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -58152,17 +58310,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Editorial Board",
@@ -58183,18 +58342,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -67174,22 +67332,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043829",
-      "url": "https://doi.org/10.1121/10.0043829",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:27Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -67202,6 +67344,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:34Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043829",
+      "url": "https://doi.org/10.1121/10.0043829",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:27Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -74304,23 +74462,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043227",
-      "url": "https://doi.org/10.1121/10.0043227",
-      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:38Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -74334,6 +74475,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:42Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043227",
+      "url": "https://doi.org/10.1121/10.0043227",
+      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:38Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -77885,8 +78043,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -77900,8 +78058,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -82153,6 +82311,66 @@
       "first_seen_at": "2026-05-22T06:29:43Z"
     },
     {
+      "title": "An Item Response Theory-Based Validation of the Vanderbilt Classroom Listening Assessment Short Survey for Children With Unilateral Hearing Loss.",
+      "authors": [
+        "Amy Liang",
+        "Haiping Huang",
+        "Sonya K Sterba",
+        "Erin M Picou"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
+      "doi": "10.1097/aud.0000000000001897",
+      "url": "https://doi.org/10.1097/aud.0000000000001897",
+      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001897~an-item-response-theory-based-validation-of-the-vanderbilt",
+      "abstract": "The Vanderbilt Classroom Listening Assessment Short Survey (VCLASS) was previously developed as a tool to monitor listening difficulties experienced by school-aged children in classrooms. However, the previous statistical approach used in the initial validation did not fully evaluate the questionnaire's psychometric properties, did not take into account the ordinal nature of responses, and did not contrast hearing-aided versus hearing-unaided conditions. The present study aimed to evaluate the psychometric properties of the 15‑item VCLASS using item response theory (IRT) in both hearing-aided and unaided conditions. More specifically, we aimed to (1) assess the latent structure for each listening condition (unaided and aided); (2) determine appropriate IRT-based models to estimate item discrimination and threshold parameters for each listening condition; (3) assess reliability from the IRT-based model; and (4) evaluate both uniform and nonuniform age-related differential item functioning (DIF) under each listening condition. We applied IRT-based analyses to analyze responses previously collected from children aged 9 to 17 years with unilateral hearing loss. All children (n = 1148) completed the VCLASS imagining they were not using a device (unaided); most children (n = 897) also completed the VCLASS imagining they were using their personal listening device (aided). For each listening condition (unaided, aided), dimensionality of VCLASS items was assessed taking into account the ordinal nature of responses. Next, the best-fitting models were used to estimate item discrimination ( â ) and threshold parameters ( β̂1 to β̂4 ), to evaluate item and person fit, and to examine reliability. Last, age-related uniform and nonuniform DIF were assessed for each listening condition. Parallel analysis based on polychoric correlations supported a two-factor structure for both the hearing-unaided and hearing-aided conditions. In both conditions, response patterns were largely captured by a dominant, general school-related listening-difficulty factor; additionally, one item (when unaided) or four (when aided) items loaded on a specific/minor factor representing school-related close-proximity listening difficulty. The two-factor graded response model provided better model fit relative to the two-factor generalized partial credit model. All items showed good fit and high discrimination. IRT-based marginal reliability for factor score estimates was strong (unaided: 0.88 and 0.89; aided: 0.86 and 0.85 for factors 1 and 2, respectively). Test information curves indicated greatest measurement precision where there were the most sample respondents-which included low, middle, and high, but not extreme, levels of listening difficulty-with comparable profiles across listening conditions. Age-related DIF effects on item responses were negligible, supporting age-invariant measurement. The IRT-based validation confirms that the VCLASS provides a reliable and consistent measure of classroom listening difficulty across unaided and aided listening conditions in children with unilateral hearing loss. By considering the ordinal nature of the data in both modeling and missing data imputation, current results support a two-factor structure across unaided and aided conditions. We also demonstrated that the VCLASS has strong item functioning and trivial age‑related bias. The VCLASS provides listening difficulty scores on an interval‑level continuum for classroom listening difficulties, supporting its use in clinical and research settings for children with unilateral hearing loss.",
+      "ai_analysis": {
+        "scientific_question": "使用项目反应理论（IRT）评估15项VCLASS问卷在单侧听力损失儿童助听与非助听条件下的心理测量学特性如何？",
+        "key_highlight": "平行分析支持非助听与助听条件下均为两因子结构，两因子分级反应模型拟合更优，所有条目拟合良好且区分度高，IRT边际信度较强（非助听0.88和0.89；助听0.86和0.85），年龄相关DIF效应可忽略。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "作者认为VCLASS可提供区间水平的课堂聆听困难评分，支持其在单侧听力损失儿童的临床与研究场景中使用；这属于作者的结论性主张，而非本研究直接验证的临床效用。",
+        "evidence": [
+          "The IRT-based validation confirms that the VCLASS provides a reliable and consistent measure of classroom listening difficulty across unaided and aided listening conditions in children with unilateral hearing loss.",
+          "Age-related DIF effects on item responses were negligible, supporting age-invariant measurement."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "dabd1e534a7a2748",
+        "updated_at": "2026-10-15T07:33:10Z"
+      },
+      "first_author_affiliation": "Quantitative Methods and Data Analytics, Vanderbilt University, Nashville, Tennessee, USA.",
+      "last_author_affiliation": "Department of Hearing and Speech Sciences, Vanderbilt University Medical Center, Nashville, Tennessee, USA.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712651/",
+      "open_access_source": "pubmed_pmc",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-10-15T07:32:52Z",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712651/",
+      "pubmed_full_text_source": "pmc",
+      "media_checked_at": "2026-10-15T07:32:52Z",
+      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Children",
+        "Hearing loss",
+        "Item response theory",
+        "Listening difficulties",
+        "Psychometric",
+        "Validation"
+      ],
+      "tags": [
+        "clinical audiology",
+        "hearing aid"
+      ],
+      "source": "pubmed",
+      "available_online_date": "2026-10-14",
+      "first_seen_at": "2026-10-15T07:32:20Z"
+    },
+    {
       "title": "Analysis of Adjusted Exposure Levels Based on Different Kurtosis Adjustment Algorithms and Their Performance Comparison in Evaluating Noise-Induced Hearing Loss.",
       "authors": [
         "Hengjiang Liu",
@@ -83930,8 +84148,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -83945,8 +84163,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
