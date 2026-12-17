@@ -1,75 +1,75 @@
 {
-  "checked_at": "2026-12-16T13:36:58Z",
+  "checked_at": "2026-12-17T08:39:34Z",
   "journals": [
     {
       "key": "jasa",
       "journal": "The Journal of the Acoustical Society of America",
-      "checked_at": "2026-12-16T13:33:32Z",
-      "last_success_at": "2026-12-16T13:33:32Z",
+      "checked_at": "2026-12-17T08:33:50Z",
+      "last_success_at": "2026-12-17T08:33:50Z",
       "state": "ok",
       "lookback_days": 60,
-      "newly_added": 0,
-      "fetched": 121,
-      "latest_publication_date": "2026-12-15",
+      "newly_added": 5,
+      "fetched": 126,
+      "latest_publication_date": "2026-12-16",
       "sources": [
         {
           "name": "Crossref",
           "state": "ok",
-          "records": 121
+          "records": 126
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 118
+          "records": 122
         }
       ]
     },
     {
       "key": "jasael",
       "journal": "JASA Express Letters",
-      "checked_at": "2026-12-16T13:33:49Z",
-      "last_success_at": "2026-12-16T13:33:49Z",
+      "checked_at": "2026-12-17T08:34:11Z",
+      "last_success_at": "2026-12-17T08:34:11Z",
       "state": "ok",
       "lookback_days": 60,
-      "newly_added": 0,
-      "fetched": 30,
-      "latest_publication_date": "2026-12-15",
+      "newly_added": 2,
+      "fetched": 32,
+      "latest_publication_date": "2026-12-16",
       "sources": [
         {
           "name": "Crossref",
           "state": "ok",
-          "records": 30
+          "records": 32
         }
       ]
     },
     {
       "key": "trends-hearing",
       "journal": "Trends in Hearing",
-      "checked_at": "2026-12-16T13:34:10Z",
-      "last_success_at": "2026-12-16T13:34:10Z",
+      "checked_at": "2026-12-17T08:34:40Z",
+      "last_success_at": "2026-12-17T08:34:40Z",
       "state": "ok",
       "lookback_days": 60,
-      "newly_added": 1,
-      "fetched": 13,
+      "newly_added": 3,
+      "fetched": 16,
       "latest_publication_date": "2026-12-16",
       "sources": [
         {
           "name": "Crossref",
           "state": "ok",
-          "records": 13
+          "records": 16
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 12
+          "records": 16
         }
       ]
     },
     {
       "key": "jaro",
       "journal": "Journal of the Association for Research in Otolaryngology",
-      "checked_at": "2026-12-16T13:34:35Z",
-      "last_success_at": "2026-12-16T13:34:35Z",
+      "checked_at": "2026-12-17T08:35:21Z",
+      "last_success_at": "2026-12-17T08:35:21Z",
       "state": "ok",
       "lookback_days": 60,
       "newly_added": 0,
@@ -91,11 +91,11 @@
     {
       "key": "ear-hearing",
       "journal": "Ear and Hearing",
-      "checked_at": "2026-12-16T13:35:13Z",
+      "checked_at": "2026-12-17T08:36:30Z",
       "last_success_at": "2026-12-15T21:47:45Z",
       "state": "partial",
       "lookback_days": 60,
-      "newly_added": 1,
+      "newly_added": 0,
       "fetched": 45,
       "latest_publication_date": "2026-12-14",
       "sources": [
@@ -107,30 +107,30 @@
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 44
+          "records": 45
         }
       ]
     },
     {
       "key": "hearing-research",
       "journal": "Hearing Research",
-      "checked_at": "2026-12-16T13:35:33Z",
-      "last_success_at": "2026-12-16T13:35:33Z",
+      "checked_at": "2026-12-17T08:36:56Z",
+      "last_success_at": "2026-12-17T08:36:56Z",
       "state": "ok",
       "lookback_days": 60,
-      "newly_added": 0,
-      "fetched": 108,
-      "latest_publication_date": "2027-01-01",
+      "newly_added": 1,
+      "fetched": 109,
+      "latest_publication_date": "2026-12-14",
       "sources": [
         {
           "name": "Crossref",
           "state": "ok",
-          "records": 105
+          "records": 106
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 104
+          "records": 105
         }
       ]
     }
