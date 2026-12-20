@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:02:47Z",
+  "generated_at": "2026-12-20T08:21:02Z",
   "papers": [
     {
       "title": "A modern empirical model for predicting rocket launch noise",
@@ -15,14 +15,6 @@
       "doi": "10.1121/10.0047637",
       "url": "https://doi.org/10.1121/10.0047637",
       "abstract": "Rocket launches generate intense, sustained noise with potential impacts on payloads, infrastructure, environments, and nearby communities. Accurate launch noise models are essential for predicting acoustic impacts and informing engineering design and environmental assessments. Legacy models like NASA SP-8072 rely on mid-20th-century data and propagation modeling, while other modern tools are closed-source. This paper introduces the Scientific Acoustic Tool for Understanding Rocket Noise (SATURN), a modular, open-research model that enhances the SP-8072 framework. SATURN integrates high-fidelity parameters derived from recent Atlas V 401 launch measurements and incorporates an empirical approach to model propagation losses in rocket noise spectra. Validation against acoustic data from small-lift Firefly Alpha and super-heavy lift SpaceX Starship rocket launches includes 34 measurement points spanning from 140 m to 37 km from the launch sites. SATURN accurately predicts unweighted and A-weighted sound levels and spectra near peak noise radiation, significantly outperforming SP-8072. Within 20 km, SATURN achieves a root mean square error of approximately 1 dB for maximum unweighted levels, a factor of 2 or more improvement in acoustic pressure accuracy over SP-8072. These results demonstrate SATURN's potential as a modular, accurate tool for rocket noise prediction, providing a foundation for ongoing research and validation across diverse vehicles and launch scenarios.",
-      "first_author_affiliation": "Department of Physics and Astronomy, Brigham Young University 1 , Provo, Utah 94602,",
-      "last_author_affiliation": "BAE Systems 3 , Fairborn, Ohio 45324,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-18",
-      "first_seen_at": "2026-12-19T08:01:26Z",
       "ai_analysis": {
         "scientific_question": "如何构建一个模块化、开源的火箭发射噪声经验模型，以改进NASA SP-8072等依赖过时数据的传统模型并准确预测发射噪声？",
         "key_highlight": "SATURN整合了近期Atlas V 401发射测量的高保真参数和经验传播损失方法，在Firefly Alpha与SpaceX Starship发射数据验证中，于峰值噪声辐射附近准确预测未加权与A加权声级及频谱，并显著优于SP-8072。",
@@ -38,7 +30,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "1ace2480d4f2403f",
         "updated_at": "2026-12-19T08:03:36Z"
-      }
+      },
+      "first_author_affiliation": "Department of Physics and Astronomy, Brigham Young University 1 , Provo, Utah 94602,",
+      "last_author_affiliation": "BAE Systems 3 , Fairborn, Ohio 45324,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-18",
+      "first_seen_at": "2026-12-19T08:01:26Z"
     },
     {
       "title": "A multiplexed-phase acoustic metasurface for flexible shaping of ultrasonic focal regions",
@@ -56,14 +56,6 @@
       "doi": "10.1121/10.0047706",
       "url": "https://doi.org/10.1121/10.0047706",
       "abstract": "Focused ultrasound requires controlled acoustic pressure distributions for applications such as high-intensity focused ultrasound (HIFU), biomedical imaging, neuromodulation, and acoustic manipulation. Conventional phased-array and holographic approaches for extended or customized focal regions may require multichannel electronic control or extensive iterative computations. Here, we propose a single-layer polydimethylsiloxane acoustic metasurface employing a multiplexed-phase design strategy to passively transform an incident plane wave into prescribed ultrasonic focal patterns. By spatially distributing phase elements associated with different focal points across the metasurface aperture and optimizing their relative phase relationships, this approach enables line-shaped, rectangular, and H-shaped focal regions without active beam steering. Angular-spectrum calculations and k-Wave simulations predict the resulting acoustic fields, which are further evaluated through hydrophone measurements. The line-shaped focal region exhibited an axial length of approximately 27λ and a lateral width of approximately 1.3λ, with an experimentally measured focal pressure gain of approximately 18 dB. Preliminary HIFU experiments in transparent hydrogel phantoms and porcine muscle demonstrated the formation of elongated thermal lesions using the designed acoustic field. These results demonstrate the feasibility of using passive multiplexed-phase acoustic metasurfaces to generate tailored ultrasonic focal regions and provide a basis for further investigation of their potential applications in ultrasound-mediated thermal treatments.",
-      "first_author_affiliation": "Microsystems Technology Research Center, School of Mechanical Science and Engineering, Huazhong University of Science and Technology , Wuhan 430074,",
-      "last_author_affiliation": "Microsystems Technology Research Center, School of Mechanical Science and Engineering, Huazhong University of Science and Technology , Wuhan 430074,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-18",
-      "first_seen_at": "2026-12-19T08:01:26Z",
       "ai_analysis": {
         "scientific_question": "能否用单层被动式复用相位声学超表面，将入射平面波转换为预设的超声聚焦图案（如线形、矩形和H形焦域），而无需主动波束控制？",
         "key_highlight": "该研究提出一种单层聚二甲基硅氧烷复用相位超表面，通过空间分布不同焦点的相位单元并优化其相对相位关系，被动生成线形、矩形和H形焦域；线形焦域轴向长度约27λ、横向宽度约1.3λ，实验测得焦点声压增益约18 dB。",
@@ -79,7 +71,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "e24dfa469f8c44aa",
         "updated_at": "2026-12-19T08:03:41Z"
-      }
+      },
+      "first_author_affiliation": "Microsystems Technology Research Center, School of Mechanical Science and Engineering, Huazhong University of Science and Technology , Wuhan 430074,",
+      "last_author_affiliation": "Microsystems Technology Research Center, School of Mechanical Science and Engineering, Huazhong University of Science and Technology , Wuhan 430074,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-18",
+      "first_seen_at": "2026-12-19T08:01:26Z"
     },
     {
       "title": "Erratum: “Indoor discomfort from ground transportation traffic vibration and noise—Comparison between Vietnamese and Japanese young participants” [J. Acoust. Soc. Am. 159 (6), 4832–4842 (2026)]",
@@ -153,22 +153,8 @@
       "publication_date_precision": "day",
       "doi": "10.1121/10.0047642",
       "url": "https://doi.org/10.1121/10.0047642",
-      "abstract": "The transition from cetacean porpoise detectors (C-PODs) to full waveform capture porpoise detectors (F-PODs) raises challenges for maintaining consistency in long-term monitoring studies of harbor porpoises (Phocoena phocoena) due to detection capacity differences. C-PODs and F-PODs were simultaneously deployed at three sites (Scotsman's Bay, Mid Burford, and North Burford) in Dublin Bay within the Rockabill to Dalkey Island special area of conservation from July 2022 to August 2023. This study (1) compared spatiotemporal occurrence patterns at daily and hourly scales using generalized additive mixed models and (2) evaluated whether random forests (RFs) and hierarchical generalized additive models (HGAMs) could translate detections between devices and account for inconsistent detection differences. F-PODs recorded higher detection rates than C-PODs, with 2.3 times more detection positive minutes across all locations. Both devices captured similar seasonal (spring and autumn peaks) and diel (higher nighttime occurrence) patterns. However, F-POD models excluded location as a predictor. RF translation models outperformed HGAMs when tested on new data and when omitting the C-POD/F-POD unit pairings predictor. This makes RFs better suited for translating detections from deployments collected with pod units not included in the training data, providing an approach to integrate disparate data into one dataset.",
-      "first_author_affiliation": "Marine and Freshwater Research Centre (MFRC), Atlantic Technological University 1 , Old Dublin Road, Galway, H91 DY9Y,",
-      "last_author_affiliation": "Marine and Freshwater Research Centre (MFRC), Atlantic Technological University 1 , Old Dublin Road, Galway, H91 DY9Y,",
-      "open_access": true,
-      "open_access_url": "https://doi.org/10.1121/10.0047642",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-18",
-      "first_seen_at": "2026-12-19T08:01:26Z",
       "full_text_url": "https://pubs.aip.org/jasa/article/160/6/4946/3410700/Lost-in-translation-Comparing-cetacean-porpoise",
-      "media_checked_at": "2026-12-19T08:02:55Z",
-      "open_access_image_checked_at": "2026-12-19T08:02:55Z",
+      "abstract": "The transition from cetacean porpoise detectors (C-PODs) to full waveform capture porpoise detectors (F-PODs) raises challenges for maintaining consistency in long-term monitoring studies of harbor porpoises (Phocoena phocoena) due to detection capacity differences. C-PODs and F-PODs were simultaneously deployed at three sites (Scotsman's Bay, Mid Burford, and North Burford) in Dublin Bay within the Rockabill to Dalkey Island special area of conservation from July 2022 to August 2023. This study (1) compared spatiotemporal occurrence patterns at daily and hourly scales using generalized additive mixed models and (2) evaluated whether random forests (RFs) and hierarchical generalized additive models (HGAMs) could translate detections between devices and account for inconsistent detection differences. F-PODs recorded higher detection rates than C-PODs, with 2.3 times more detection positive minutes across all locations. Both devices captured similar seasonal (spring and autumn peaks) and diel (higher nighttime occurrence) patterns. However, F-POD models excluded location as a predictor. RF translation models outperformed HGAMs when tested on new data and when omitting the C-POD/F-POD unit pairings predictor. This makes RFs better suited for translating detections from deployments collected with pod units not included in the training data, providing an approach to integrate disparate data into one dataset.",
       "ai_analysis": {
         "scientific_question": "在长期监测中，C-POD与F-POD对港湾鼠海豚的探测能力差异如何影响时空出现模式的比较，以及能否通过模型在两种设备间转换探测数据？",
         "key_highlight": "F-POD的探测阳性分钟数约为C-POD的2.3倍，但两种设备捕捉到相似的季节性和昼夜出现模式；随机森林转换模型在新数据上优于分层广义加性模型。",
@@ -184,7 +170,21 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "d52d63bbd40a785d",
         "updated_at": "2026-12-19T08:03:43Z"
-      }
+      },
+      "first_author_affiliation": "Marine and Freshwater Research Centre (MFRC), Atlantic Technological University 1 , Old Dublin Road, Galway, H91 DY9Y,",
+      "last_author_affiliation": "Marine and Freshwater Research Centre (MFRC), Atlantic Technological University 1 , Old Dublin Road, Galway, H91 DY9Y,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047642",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-19T08:02:55Z",
+      "media_checked_at": "2026-12-19T08:02:55Z",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-18",
+      "first_seen_at": "2026-12-19T08:01:26Z"
     },
     {
       "title": "Rainfall-related spectral changes relative to a wind-driven ambient-noise background: Evidence from a South China Sea field experiment",
@@ -219,22 +219,8 @@
       "publication_date_precision": "day",
       "doi": "10.1121/10.0047657",
       "url": "https://doi.org/10.1121/10.0047657",
-      "abstract": "This package implements target-locus scaling (TLS) models of coarticulation, as well as locus equations, which are a special case where the formant frequency trajectory is limited to two points (typically vowel onset/offset and midpoint). Alongside running each model and generating the necessary statistics, this package provides helper functions for model visualization and inspection. With this release, it is hoped that TLS models will be more accessible to researchers and therefore will be more widely used and tested.",
-      "first_author_affiliation": "School of Language, Literature, and Media, University of Essex , Colchester,",
-      "last_author_affiliation": "School of Language, Literature, and Media, University of Essex , Colchester,",
-      "open_access": true,
-      "open_access_url": "https://doi.org/10.1121/10.0047657",
-      "open_access_source": "crossref_license",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-12-18",
-      "first_seen_at": "2026-12-19T08:01:27Z",
       "full_text_url": "https://pubs.aip.org/jel/article/6/12/125208/3410671/tlscale-An-R-package-implementing-target-locus",
-      "media_checked_at": "2026-12-19T08:02:55Z",
-      "open_access_image_checked_at": "2026-12-19T08:02:55Z",
+      "abstract": "This package implements target-locus scaling (TLS) models of coarticulation, as well as locus equations, which are a special case where the formant frequency trajectory is limited to two points (typically vowel onset/offset and midpoint). Alongside running each model and generating the necessary statistics, this package provides helper functions for model visualization and inspection. With this release, it is hoped that TLS models will be more accessible to researchers and therefore will be more widely used and tested.",
       "ai_analysis": {
         "scientific_question": "该软件包如何实现并支持对协同发音的目标-轨迹缩放（TLS）模型及轨迹方程的运行、统计与可视化？",
         "key_highlight": "该R包实现了TLS协同发音模型及作为其特例的轨迹方程，并提供模型运行、统计生成以及可视化与检查的辅助函数。",
@@ -250,7 +236,21 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "d23ebd8a341d2bab",
         "updated_at": "2026-12-19T08:03:35Z"
-      }
+      },
+      "first_author_affiliation": "School of Language, Literature, and Media, University of Essex , Colchester,",
+      "last_author_affiliation": "School of Language, Literature, and Media, University of Essex , Colchester,",
+      "open_access": true,
+      "open_access_url": "https://doi.org/10.1121/10.0047657",
+      "open_access_source": "crossref_license",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-12-19T08:02:55Z",
+      "media_checked_at": "2026-12-19T08:02:55Z",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-12-18",
+      "first_seen_at": "2026-12-19T08:01:27Z"
     },
     {
       "title": "Discriminating mechanisms of heart–voice coupling",
@@ -691,7 +691,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-16",
-      "first_seen_at": "2026-12-17T08:33:50Z"
+      "first_seen_at": "2026-12-17T08:33:50Z",
+      "ai_analysis": {
+        "scientific_question": "在可靠标注目标稀缺的主动声纳潜水员识别任务中，能否用受生物启发的可塑性调度学习策略替代基于反向传播的特征提取，以缓解小样本条件下的过拟合与泛化不足？",
+        "key_highlight": "PS-BIL以分阶段组合的局部可塑性规则训练浅层特征提取器，仅需一个紧凑的监督读出层即可完成分类，并在粗粒度与细粒度设置下报告了最先进性能、更小的泛化差距和更稳定的识别表现。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "该框架提示，在标注稀缺的主动声纳目标识别中，用分阶段局部可塑性规则替代反向传播特征提取可能是一种可行路径；但其实际适用性仍需在更多数据与条件下检验。",
+        "evidence": [
+          "Active sonar diver target recognition is severely constrained by the scarcity of reliably annotated targets, which makes end-to-end backpropagation training prone to overfitting and poor generalization in small-sample regimens.",
+          "The experiments show that PS-BIL achieves state-of-the-art performance with only 3.93 K learnable parameters while exhibiting a smaller generalization gap and more stable recognition performance under evaluated synthetic perturbations."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "5d402cd2adf52b55",
+        "updated_at": "2026-12-20T08:22:15Z"
+      }
     },
     {
       "title": "Pharmacological restoration of cochlear function after noise damage",
@@ -792,7 +808,23 @@
       "tags": [],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-16",
-      "first_seen_at": "2026-12-17T08:33:50Z"
+      "first_seen_at": "2026-12-17T08:33:50Z",
+      "ai_analysis": {
+        "scientific_question": "如何自动提取语音信号中类脉冲激励区域，并据此获取声门闭合时刻（GCI）？",
+        "key_highlight": "该方法利用单频滤波（SFF）分析得到增益轮廓，从局部高信噪比区域提取类脉冲激励区域，并由增益轮廓峰值斜率位置获得近似GCI，无需声门逆滤波，也不假设GCI准周期性。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "摘要指出，自动选取局部高信噪比语音段可能有助于从退化信号中提取谐波与共振峰特征，但这属于作者提出的可能用途，而非已报告的验证结果。",
+        "evidence": [
+          "This paper presents an approach for automatically extracting the regions of impulse-like excitation in speech signals.",
+          "The extracted regions correspond to local high signal-to-noise ratio (SNR) portions of the speech signal."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "73222c22477805af",
+        "updated_at": "2026-12-20T08:22:16Z"
+      }
     },
     {
       "title": "Speech Recognition in Complex Listening Situations of Bimodal and Single-Sided Deaf Cochlear-Implant Recipients",
@@ -10399,22 +10431,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047228",
-      "url": "https://doi.org/10.1121/10.0047228",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:40Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -10427,6 +10443,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:50Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047228",
+      "url": "https://doi.org/10.1121/10.0047228",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -14556,11 +14588,11 @@
       "first_seen_at": "2026-10-21T07:45:48Z"
     },
     {
-      "title": "Persistent auditory-nerve deficits and shifted spontaneous-rate composition following noise-induced temporary threshold shift in chinchillas",
+      "title": "Persistent auditory-nerve deficits and shifted spontaneous-rate composition following noise-induced temporary threshold shift in chinchillas.",
       "authors": [
         "Afagh Farhadi",
         "Vijaya Prakash Krishnan Muthaiah",
-        "Michael G. Heinz"
+        "Michael G Heinz"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-10-20",
@@ -14584,6 +14616,7 @@
         "abstract_hash": "4cb07ece38c0f24e",
         "updated_at": "2026-10-31T08:31:07Z"
       },
+      "first_author_affiliation": "Department of Speech, Language, and Hearing Sciences, Purdue University, West Lafayette, IN, 47907, USA.",
       "last_author_affiliation": "Department of Speech, Language, and Hearing Sciences, Purdue University, West Lafayette, IN, 47907, USA; Weldon School of Biomedical Engineering, Purdue University, West Lafayette, IN, 47907, USA. Electronic address: mheinz@purdue.edu.",
       "open_access": true,
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744786/",
@@ -14605,7 +14638,7 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "crossref+pubmed",
+      "source": "pubmed",
       "available_online_date": "2026-10-20",
       "first_seen_at": "2026-10-20T07:41:58Z"
     },
@@ -17852,21 +17885,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -17879,6 +17897,21 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -20726,22 +20759,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046571",
-      "url": "https://doi.org/10.1121/10.0046571",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:59Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -20754,6 +20771,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:56Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046571",
+      "url": "https://doi.org/10.1121/10.0046571",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:59Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -30829,22 +30862,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044504",
-      "url": "https://doi.org/10.1121/10.0044504",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:37Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -30857,6 +30874,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:36Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044504",
+      "url": "https://doi.org/10.1121/10.0044504",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:37Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -59728,17 +59761,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Editorial Board",
@@ -59759,18 +59793,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -68750,22 +68783,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043829",
-      "url": "https://doi.org/10.1121/10.0043829",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:27Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -68778,6 +68795,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:34Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043829",
+      "url": "https://doi.org/10.1121/10.0043829",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:27Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -75880,23 +75913,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043227",
-      "url": "https://doi.org/10.1121/10.0043227",
-      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:38Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -75910,6 +75926,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:42Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043227",
+      "url": "https://doi.org/10.1121/10.0043227",
+      "full_text_url": "https://pubs.aip.org/jasa/article/159/4/2931/3386013/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:38Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -79461,8 +79494,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -79476,8 +79509,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -85566,8 +85599,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -85581,8 +85614,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
