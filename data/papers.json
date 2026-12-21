@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:21:02Z",
+  "generated_at": "2026-12-21T09:10:45Z",
   "papers": [
     {
       "title": "A modern empirical model for predicting rocket launch noise",
@@ -682,16 +682,6 @@
       "doi": "10.1121/10.0047651",
       "url": "https://doi.org/10.1121/10.0047651",
       "abstract": "Active sonar diver target recognition is severely constrained by the scarcity of reliably annotated targets, which makes end-to-end backpropagation training prone to overfitting and poor generalization in small-sample regimens. To address this issue, we propose a plasticity-scheduled bio-inspired learning framework (PS-BIL), which replaces backpropagation-based feature extraction with a progressive biologically inspired learning strategy that emulates the transition observed in biological circuits from rapid synaptic potentiation to long-term consolidation. Concretely, the shallow feature extractor is trained via a staged combination of multiple local plasticity rules: it begins with a highly correlation-seeking phase, proceeds to a more regulated adjustment phase, and finally enters a normalization-dominated phase that stabilizes synaptic magnitudes. In this way, discriminative feature representations that clearly encode diver-class distinctions can be learned rapidly and accurately, thereby making it sufficient to employ only a compact supervised readout layer for classification. We evaluate PS-BIL on a field-collected shallow-water active-sonar dataset under both coarse-grained (divers vs clutter) and fine-grained (open-circuit divers vs closed-circuit divers vs clutter) settings. The experiments show that PS-BIL achieves state-of-the-art performance with only 3.93 K learnable parameters while exhibiting a smaller generalization gap and more stable recognition performance under evaluated synthetic perturbations.",
-      "first_author_affiliation": "School of Marine Science and Technology, Northwestern Polytechnical University 1 , Xi'an 710072,",
-      "last_author_affiliation": "School of Marine Science and Technology, Northwestern Polytechnical University 1 , Xi'an 710072,",
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "hearing aid"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-16",
-      "first_seen_at": "2026-12-17T08:33:50Z",
       "ai_analysis": {
         "scientific_question": "在可靠标注目标稀缺的主动声纳潜水员识别任务中，能否用受生物启发的可塑性调度学习策略替代基于反向传播的特征提取，以缓解小样本条件下的过拟合与泛化不足？",
         "key_highlight": "PS-BIL以分阶段组合的局部可塑性规则训练浅层特征提取器，仅需一个紧凑的监督读出层即可完成分类，并在粗粒度与细粒度设置下报告了最先进性能、更小的泛化差距和更稳定的识别表现。",
@@ -707,7 +697,17 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "5d402cd2adf52b55",
         "updated_at": "2026-12-20T08:22:15Z"
-      }
+      },
+      "first_author_affiliation": "School of Marine Science and Technology, Northwestern Polytechnical University 1 , Xi'an 710072,",
+      "last_author_affiliation": "School of Marine Science and Technology, Northwestern Polytechnical University 1 , Xi'an 710072,",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "hearing aid"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-16",
+      "first_seen_at": "2026-12-17T08:33:50Z"
     },
     {
       "title": "Pharmacological restoration of cochlear function after noise damage",
@@ -801,14 +801,6 @@
       "doi": "10.1121/10.0047693",
       "url": "https://doi.org/10.1121/10.0047693",
       "abstract": "This paper presents an approach for automatically extracting the regions of impulse-like excitation in speech signals. The main idea is to consider a region around an impulse, as the excitation cannot be an instant property for a physical process like the speech production mechanism. Single frequency filtering (SFF) analysis of speech signals is used to derive the spectral sum (gain) at each instant. The impulse-like excitation regions are extracted from the gain contour. The extracted regions correspond to local high signal-to-noise ratio (SNR) portions of the speech signal. The glottal closure instants (GCIs) in voiced speech are obtained from the locations of the peak slope values in the gain contour in the selected regions. This method extracts approximate GCIs without using glottal inverse filtering and also without making an assumption of quasi-periodicity of the GCIs. Effectiveness of the GCI extraction is demonstrated by testing it on different types of voices and also by achieving comparable performance in identification rate and accuracy with other methods. Robustness of the proposed method is examined for different types and levels of additive noise degradation. Automatic selection of the local high SNR portions in the speech signal is useful in deriving harmonic and formant features from degraded signal.",
-      "first_author_affiliation": "International Institute of Information Technology 1 , Hyderabad-500032,",
-      "last_author_affiliation": "Meeami Technologies 2 , Hyderabad-500081,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-16",
-      "first_seen_at": "2026-12-17T08:33:50Z",
       "ai_analysis": {
         "scientific_question": "如何自动提取语音信号中类脉冲激励区域，并据此获取声门闭合时刻（GCI）？",
         "key_highlight": "该方法利用单频滤波（SFF）分析得到增益轮廓，从局部高信噪比区域提取类脉冲激励区域，并由增益轮廓峰值斜率位置获得近似GCI，无需声门逆滤波，也不假设GCI准周期性。",
@@ -824,7 +816,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "73222c22477805af",
         "updated_at": "2026-12-20T08:22:16Z"
-      }
+      },
+      "first_author_affiliation": "International Institute of Information Technology 1 , Hyderabad-500032,",
+      "last_author_affiliation": "Meeami Technologies 2 , Hyderabad-500081,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-16",
+      "first_seen_at": "2026-12-17T08:33:50Z"
     },
     {
       "title": "Speech Recognition in Complex Listening Situations of Bimodal and Single-Sided Deaf Cochlear-Implant Recipients",
@@ -1805,7 +1805,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-10",
-      "first_seen_at": "2026-12-10T16:57:37Z"
+      "first_seen_at": "2026-12-10T16:57:37Z",
+      "ai_analysis": {
+        "scientific_question": "在神经重症监护中，中耳声学传递函数（经宽频鼓室图客观提取的标量参数）是否随有创测量的颅内压变化，从而可用于估计颅内压？",
+        "key_highlight": "客观提取的宽频鼓室图标量参数至多在颅内压≥30 mmHg时呈现弱的阈值样信号，且该差异仅基于6名患者的26次记录，不足以用于颅内压监测。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "后续研究需采用预先设定的客观特征提取、耳内设计并分析完整的吸光度曲面，以检验中耳声学指标与颅内压之间是否存在可重复的关联。",
+        "evidence": [
+          "Objectively extracted scalar WBT descriptors therefore carry at most a weak, threshold-like signal at high ICP and are not suitable for ICP monitoring",
+          "This difference rested on 26 sessions from six patients, was absent within ears (+0.07 daPa/mmHg, p = 0.82)"
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "80875ac97e6bcb1d",
+        "updated_at": "2026-12-21T09:11:32Z"
+      }
     },
     {
       "title": "Macrophages are not essential for the survival of spiral ganglion neurons after the selective ablation of cochlear hair cells",
@@ -1836,7 +1852,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-11",
-      "first_seen_at": "2026-12-11T18:19:42Z"
+      "first_seen_at": "2026-12-11T18:19:42Z",
+      "ai_analysis": {
+        "scientific_question": "在选择性消融耳蜗毛细胞后，巨噬细胞是否对螺旋神经节神经元的存活是必需的？",
+        "key_highlight": "在毛细胞消融后56天，巨噬细胞数量减少约80%的小鼠与正常小鼠的螺旋神经节神经元存活无差异。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "该结果提示巨噬细胞在毛细胞丢失后并不直接保护螺旋神经节神经元，但摘要未说明其具体机制或适用范围。",
+        "evidence": [
+          "We found no differences in neuronal survival in mice with depleted macrophage numbers vs. normal mice at 56 days after hair cell ablation.",
+          "This result suggests that macrophages do not directly protect spiral ganglion neurons after hair cell loss."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "aa10a5ab83cdabbe",
+        "updated_at": "2026-12-21T09:11:30Z"
+      }
     },
     {
       "title": "Predictions of relative tuning variations for recorders",
@@ -4763,6 +4795,31 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-09-16",
       "first_seen_at": "2026-09-27T08:18:09Z"
+    },
+    {
+      "title": "Measuring and Predicting Speech Recognition in Noise and Reverberation in Adult Cochlear Implant Users With the Digits-in-Noise Test",
+      "authors": [
+        "Finn S. Holtrop",
+        "Tim J.M. Bost",
+        "Filiep J. Vanpoucke",
+        "Paul Merkus",
+        "Cas Smits"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109912",
+      "url": "https://doi.org/10.1016/j.heares.2026.109912",
+      "abstract": null,
+      "section": "Speech Communication",
+      "keywords": [],
+      "tags": [
+        "auditory physiology",
+        "cochlear implant",
+        "speech perception"
+      ],
+      "source": "crossref",
+      "first_seen_at": "2026-12-21T09:09:17Z"
     },
     {
       "title": "Medial olivocochlear strength influences auditory brainstem response development in mice",
@@ -10431,22 +10488,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047229",
-      "url": "https://doi.org/10.1121/10.0047229",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:50Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -10459,6 +10500,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:40Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047229",
+      "url": "https://doi.org/10.1121/10.0047229",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:50Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -14292,51 +14349,6 @@
       "first_seen_at": "2026-10-22T07:41:51Z"
     },
     {
-      "title": "The whale binaural rings experiment: Long-range acoustic monitoring of North Atlantic right whales in the Gulf of St. Lawrence",
-      "authors": [
-        "Yvan Simard",
-        "Kevin Duquette",
-        "Cédric Gervaise",
-        "Charlotte Constans",
-        "Lolita Bruneau",
-        "Philippe Royer",
-        "Nathalie Roy",
-        "Florian Aulanier"
-      ],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-10-21",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046898",
-      "url": "https://doi.org/10.1121/10.0046898",
-      "abstract": "Effective real-time monitoring of baleen whales over broad areas was assessed using two 20-m circular hydrophone arrays designed for detecting and localizing North Atlantic right whale (NARW) upcalls. The system was deployed over a 24-d period in August 2021 to monitor a ∼80-km-wide trough heavily frequented by NARWs in the Gulf of St. Lawrence. Key functional parameters throughout the processing chain were estimated from in situ conditions and integrated with numerical simulations. The spatiotemporal performances of the system—using deep-learning neural networks upcall detection and bearing-crossing localization—under in situ noise levels was consistent with predictions from comprehensive acoustic modelling of the full transmission pathway, from source emission to signal reception. Among the 3117 NARW upcalls detected, 30% were successfully localized within the common detection area shared by the two hydrophone arrays. Significant diel changes in call occurrence rates were observed. Spatiotemporal call patterns reveal multi-scale habitat use across the 3600-km2 surveyed region. This study highlights the enhanced capabilities and operational constraints of this beamformed, high-gain, directional listening system relative to conventional single-hydrophone passive acoustic monitoring approaches, particularly under conditions of elevated anthropogenic noise.",
-      "ai_analysis": {
-        "scientific_question": "该研究评估两个20米环形水听器阵列在圣劳伦斯湾大范围实时探测与定位北大西洋露脊鲸upcall的性能。",
-        "key_highlight": "在3117次检测到的upcall中，30%在两个阵列共有的探测区域内被成功定位，且观测到显著的昼夜呼叫发生率变化。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "结果表明该波束形成定向监听系统相对常规单水听器监测具有更强能力，但其实际应用价值仍需进一步研究。",
-        "evidence": [
-          "Among the 3117 NARW upcalls detected, 30% were successfully localized within the common detection area shared by the two hydrophone arrays.",
-          "Significant diel changes in call occurrence rates were observed."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "5515f90b8556a88a",
-        "updated_at": "2026-10-22T07:42:15Z"
-      },
-      "first_author_affiliation": "Maurice Lamontagne Institute, Fisheries and Oceans Canada 1 , Mont-Joli, Québec G5H 3Z4,",
-      "last_author_affiliation": "Maurice Lamontagne Institute, Fisheries and Oceans Canada 1 , Mont-Joli, Québec G5H 3Z4,",
-      "section": null,
-      "keywords": [],
-      "tags": [
-        "machine learning"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-10-21",
-      "first_seen_at": "2026-10-22T07:41:20Z"
-    },
-    {
       "title": "A Mandarin Speech Intelligibility Prediction Model for Hearing Aids",
       "authors": [
         "Chenyang Xu",
@@ -17885,6 +17897,21 @@
     {
       "title": "Editorial Board",
       "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -17897,21 +17924,6 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -19208,6 +19220,50 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-07-27",
       "first_seen_at": "2026-08-18T03:11:28Z"
+    },
+    {
+      "title": "The whale binaural rings experiment: Long-range acoustic monitoring of North Atlantic right whales in the Gulf of St. Lawrence.",
+      "authors": [
+        "Yvan Simard",
+        "Kevin Duquette",
+        "Cédric Gervaise",
+        "Charlotte Constans",
+        "Lolita Bruneau",
+        "Philippe Royer",
+        "Nathalie Roy",
+        "Florian Aulanier"
+      ],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046898",
+      "url": "https://doi.org/10.1121/10.0046898",
+      "abstract": "Effective real-time monitoring of baleen whales over broad areas was assessed using two 20-m circular hydrophone arrays designed for detecting and localizing North Atlantic right whale (NARW) upcalls. The system was deployed over a 24-d period in August 2021 to monitor a ∼80-km-wide trough heavily frequented by NARWs in the Gulf of St. Lawrence. Key functional parameters throughout the processing chain were estimated from in situ conditions and integrated with numerical simulations. The spatiotemporal performances of the system-using deep-learning neural networks upcall detection and bearing-crossing localization-under in situ noise levels was consistent with predictions from comprehensive acoustic modelling of the full transmission pathway, from source emission to signal reception. Among the 3117 NARW upcalls detected, 30% were successfully localized within the common detection area shared by the two hydrophone arrays. Significant diel changes in call occurrence rates were observed. Spatiotemporal call patterns reveal multi-scale habitat use across the 3600-km2 surveyed region. This study highlights the enhanced capabilities and operational constraints of this beamformed, high-gain, directional listening system relative to conventional single-hydrophone passive acoustic monitoring approaches, particularly under conditions of elevated anthropogenic noise.",
+      "ai_analysis": {
+        "scientific_question": "该研究评估两个20米环形水听器阵列在圣劳伦斯湾大范围实时探测与定位北大西洋露脊鲸upcall的性能。",
+        "key_highlight": "在3117次检测到的upcall中，30%在两个阵列共有的探测区域内被成功定位，且观测到显著的昼夜呼叫发生率变化。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果表明该波束形成定向监听系统相对常规单水听器监测具有更强能力，但其实际应用价值仍需进一步研究。",
+        "evidence": [
+          "Among the 3117 NARW upcalls detected, 30% were successfully localized within the common detection area shared by the two hydrophone arrays.",
+          "Significant diel changes in call occurrence rates were observed."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "5515f90b8556a88a",
+        "updated_at": "2026-10-22T07:42:15Z"
+      },
+      "first_author_affiliation": "Maurice Lamontagne Institute, Fisheries and Oceans Canada, Mont-Joli, Québec G5H 3Z4, Canada.",
+      "last_author_affiliation": "Maurice Lamontagne Institute, Fisheries and Oceans Canada, Mont-Joli, Québec G5H 3Z4, Canada.",
+      "section": null,
+      "keywords": [],
+      "tags": [
+        "machine learning"
+      ],
+      "source": "pubmed",
+      "first_seen_at": "2026-10-22T07:41:20Z"
     },
     {
       "title": "Variability in elastic vibration response of additively manufactured materials: A round robin study",
@@ -20759,22 +20815,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046572",
-      "url": "https://doi.org/10.1121/10.0046572",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:56Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -20787,6 +20827,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:59Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046572",
+      "url": "https://doi.org/10.1121/10.0046572",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:56Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -30862,22 +30918,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044503",
-      "url": "https://doi.org/10.1121/10.0044503",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:36Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -30890,6 +30930,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:37Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044503",
+      "url": "https://doi.org/10.1121/10.0044503",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:36Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -59761,18 +59817,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Editorial Board",
@@ -59793,17 +59848,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -68783,22 +68839,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043828",
-      "url": "https://doi.org/10.1121/10.0043828",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:34Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -68811,6 +68851,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:27Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043828",
+      "url": "https://doi.org/10.1121/10.0043828",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:34Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -75913,23 +75969,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043228",
-      "url": "https://doi.org/10.1121/10.0043228",
-      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:42Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -75943,6 +75982,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:38Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043228",
+      "url": "https://doi.org/10.1121/10.0043228",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:42Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -79494,8 +79550,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -79509,8 +79565,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -85599,8 +85655,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -85614,8 +85670,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -87343,6 +87399,12 @@
       },
       "first_author_affiliation": "Department of Speech and Hearing Science, University of Illinois Urbana-Champaign, Champagne, Illinois, USA.",
       "last_author_affiliation": "Department of Physical Therapy, Creighton University, Omaha, Nebraska, USA.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887240/",
+      "open_access_source": "pubmed_pmc",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887240/",
+      "pubmed_full_text_source": "pmc",
       "section": "Psychological and Physiological Acoustics",
       "keywords": [
         "Balance",
