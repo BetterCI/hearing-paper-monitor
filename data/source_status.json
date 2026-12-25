@@ -1,79 +1,79 @@
 {
-  "checked_at": "2026-12-22T09:18:17Z",
+  "checked_at": "2026-12-25T09:20:30Z",
   "journals": [
     {
       "key": "jasa",
       "journal": "The Journal of the Acoustical Society of America",
-      "checked_at": "2026-12-22T09:07:18Z",
+      "checked_at": "2026-12-25T09:09:55Z",
       "last_success_at": "2026-12-21T09:06:49Z",
       "state": "partial",
       "lookback_days": 60,
-      "newly_added": 1,
-      "fetched": 129,
-      "latest_publication_date": "2026-12-21",
+      "newly_added": 4,
+      "fetched": 118,
+      "latest_publication_date": "2026-12-23",
       "sources": [
         {
           "name": "Crossref",
           "state": "failed",
-          "records": 120
+          "records": 118
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 125
+          "records": 114
         }
       ]
     },
     {
       "key": "jasael",
       "journal": "JASA Express Letters",
-      "checked_at": "2026-12-22T09:07:57Z",
+      "checked_at": "2026-12-25T09:11:01Z",
       "last_success_at": "2026-12-21T09:07:27Z",
       "state": "failed",
       "lookback_days": 60,
       "newly_added": 1,
-      "fetched": 28,
-      "latest_publication_date": "2026-12-21",
+      "fetched": 29,
+      "latest_publication_date": "2026-12-22",
       "sources": [
         {
           "name": "Crossref",
           "state": "failed",
-          "records": 28
+          "records": 29
         }
       ]
     },
     {
       "key": "trends-hearing",
       "journal": "Trends in Hearing",
-      "checked_at": "2026-12-22T09:09:16Z",
-      "last_success_at": "2026-12-21T09:07:41Z",
-      "state": "partial",
+      "checked_at": "2026-12-25T09:12:08Z",
+      "last_success_at": "2026-12-25T09:12:08Z",
+      "state": "ok",
       "lookback_days": 60,
-      "newly_added": 0,
-      "fetched": 15,
-      "latest_publication_date": "2026-12-16",
+      "newly_added": 1,
+      "fetched": 16,
+      "latest_publication_date": "2026-12-22",
       "sources": [
         {
           "name": "Crossref",
-          "state": "failed",
-          "records": 15
+          "state": "ok",
+          "records": 16
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 15
+          "records": 16
         }
       ]
     },
     {
       "key": "jaro",
       "journal": "Journal of the Association for Research in Otolaryngology",
-      "checked_at": "2026-12-22T09:10:14Z",
+      "checked_at": "2026-12-25T09:13:43Z",
       "last_success_at": "2026-12-21T09:08:21Z",
       "state": "partial",
       "lookback_days": 60,
       "newly_added": 0,
-      "fetched": 5,
+      "fetched": 12,
       "latest_publication_date": "2026-12-11",
       "sources": [
         {
@@ -84,48 +84,48 @@
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 5
+          "records": 12
         }
       ]
     },
     {
       "key": "ear-hearing",
       "journal": "Ear and Hearing",
-      "checked_at": "2026-12-22T09:12:43Z",
-      "last_success_at": "2026-12-21T09:08:57Z",
-      "state": "partial",
+      "checked_at": "2026-12-25T09:15:19Z",
+      "last_success_at": "2026-12-25T09:15:19Z",
+      "state": "ok",
       "lookback_days": 60,
-      "newly_added": 0,
-      "fetched": 46,
-      "latest_publication_date": "2026-12-18",
+      "newly_added": 10,
+      "fetched": 56,
+      "latest_publication_date": "2026-12-24",
       "sources": [
         {
           "name": "Crossref",
-          "state": "failed",
-          "records": 20
+          "state": "ok",
+          "records": 30
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 46
+          "records": 56
         }
       ]
     },
     {
       "key": "hearing-research",
       "journal": "Hearing Research",
-      "checked_at": "2026-12-22T09:13:26Z",
+      "checked_at": "2026-12-25T09:16:10Z",
       "last_success_at": "2026-12-21T09:09:17Z",
       "state": "partial",
       "lookback_days": 60,
-      "newly_added": 0,
-      "fetched": 107,
-      "latest_publication_date": "2026-12-16",
+      "newly_added": 10,
+      "fetched": 118,
+      "latest_publication_date": "2027-01-01",
       "sources": [
         {
           "name": "Crossref",
           "state": "failed",
-          "records": 0
+          "records": 62
         },
         {
           "name": "PubMed",

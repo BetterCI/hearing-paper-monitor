@@ -1,29 +1,12 @@
 {
-  "checked_at": "2026-12-22T09:19:58Z",
+  "checked_at": "2026-12-25T09:21:15Z",
   "provider": "deepseek",
   "model": "deepseek-flash",
-  "pending": 2892,
+  "pending": 2870,
   "attempted": 6,
-  "updated": 2,
-  "failed": 4,
-  "failures": [
-    {
-      "doi": "10.1097/aud.0000000000001917",
-      "reason": "Evidence is not an exact abstract quote"
-    },
-    {
-      "doi": "10.1121/10.0047638",
-      "reason": "Evidence is not an exact abstract quote"
-    },
-    {
-      "doi": "10.1016/j.heares.2026.109903",
-      "reason": "Evidence is not an exact abstract quote"
-    },
-    {
-      "doi": "10.1177/23312165261511877",
-      "reason": "Evidence is not an exact abstract quote"
-    }
-  ],
+  "updated": 6,
+  "failed": 0,
+  "failures": [],
   "needs_attention": false,
-  "state": "partial"
+  "state": "ok"
 }
