@@ -1,12 +1,21 @@
 {
-  "checked_at": "2026-12-25T09:21:15Z",
+  "checked_at": "2026-12-26T09:02:12Z",
   "provider": "deepseek",
   "model": "deepseek-flash",
-  "pending": 2870,
+  "pending": 2860,
   "attempted": 6,
-  "updated": 6,
-  "failed": 0,
-  "failures": [],
+  "updated": 4,
+  "failed": 2,
+  "failures": [
+    {
+      "doi": "10.1121/10.0047689",
+      "reason": "Evidence is not an exact abstract quote"
+    },
+    {
+      "doi": "10.1097/aud.0000000000001919",
+      "reason": "Evidence is not an exact abstract quote"
+    }
+  ],
   "needs_attention": false,
-  "state": "ok"
+  "state": "partial"
 }
