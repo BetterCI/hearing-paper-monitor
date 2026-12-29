@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-28T10:06:44Z",
+  "checked_at": "2026-12-29T09:53:09Z",
   "journals": [
     {
       "key": "jasa",
       "journal": "The Journal of the Acoustical Society of America",
-      "checked_at": "2026-12-28T09:57:21Z",
+      "checked_at": "2026-12-29T09:44:27Z",
       "last_success_at": "2026-12-27T09:00:00Z",
       "state": "partial",
       "lookback_days": 60,
       "newly_added": 0,
-      "fetched": 111,
+      "fetched": 106,
       "latest_publication_date": "2026-12-23",
       "sources": [
         {
@@ -20,16 +20,16 @@
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 107
+          "records": 102
         }
       ]
     },
     {
       "key": "jasael",
       "journal": "JASA Express Letters",
-      "checked_at": "2026-12-28T09:57:37Z",
+      "checked_at": "2026-12-29T09:44:48Z",
       "last_success_at": "2026-12-28T09:57:37Z",
-      "state": "ok",
+      "state": "failed",
       "lookback_days": 60,
       "newly_added": 0,
       "fetched": 24,
@@ -37,7 +37,7 @@
       "sources": [
         {
           "name": "Crossref",
-          "state": "ok",
+          "state": "failed",
           "records": 24
         }
       ]
@@ -45,8 +45,8 @@
     {
       "key": "trends-hearing",
       "journal": "Trends in Hearing",
-      "checked_at": "2026-12-28T09:58:00Z",
-      "last_success_at": "2026-12-28T09:58:00Z",
+      "checked_at": "2026-12-29T09:45:15Z",
+      "last_success_at": "2026-12-29T09:45:15Z",
       "state": "ok",
       "lookback_days": 60,
       "newly_added": 0,
@@ -68,7 +68,7 @@
     {
       "key": "jaro",
       "journal": "Journal of the Association for Research in Otolaryngology",
-      "checked_at": "2026-12-28T09:59:11Z",
+      "checked_at": "2026-12-29T09:46:31Z",
       "last_success_at": "2026-12-26T08:51:19Z",
       "state": "partial",
       "lookback_days": 60,
@@ -91,32 +91,32 @@
     {
       "key": "ear-hearing",
       "journal": "Ear and Hearing",
-      "checked_at": "2026-12-28T10:00:50Z",
+      "checked_at": "2026-12-29T09:47:55Z",
       "last_success_at": "2026-12-27T09:03:20Z",
       "state": "partial",
       "lookback_days": 60,
       "newly_added": 0,
-      "fetched": 54,
+      "fetched": 53,
       "latest_publication_date": "2026-12-24",
       "sources": [
         {
           "name": "Crossref",
           "state": "failed",
-          "records": 28
+          "records": 27
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 54
+          "records": 53
         }
       ]
     },
     {
       "key": "hearing-research",
       "journal": "Hearing Research",
-      "checked_at": "2026-12-28T10:01:43Z",
-      "last_success_at": "2026-12-27T09:03:48Z",
-      "state": "partial",
+      "checked_at": "2026-12-29T09:48:49Z",
+      "last_success_at": "2026-12-29T09:48:49Z",
+      "state": "ok",
       "lookback_days": 60,
       "newly_added": 1,
       "fetched": 117,
@@ -124,13 +124,13 @@
       "sources": [
         {
           "name": "Crossref",
-          "state": "failed",
-          "records": 60
+          "state": "ok",
+          "records": 113
         },
         {
           "name": "PubMed",
           "state": "ok",
-          "records": 107
+          "records": 105
         }
       ]
     }

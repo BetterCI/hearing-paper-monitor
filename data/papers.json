@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:06:44Z",
+  "generated_at": "2026-12-29T09:53:09Z",
   "papers": [
     {
       "title": "A multi-view AI-driven behavioral analysis system for quantifying vestibular deficits across diverse mouse models",
@@ -2352,6 +2352,39 @@
       "first_seen_at": "2026-11-12T09:55:34Z"
     },
     {
+      "title": "ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds",
+      "authors": [
+        "Adam S. Rowell"
+      ],
+      "journal": "arXiv",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.44109v1",
+      "abstract": "Hearing aids and hear-through earbuds must enhance speech within a few milliseconds, yet the frame-based enhancers we compare run at 20ms or more. With one window for analysis and synthesis, a shorter delay means coarser frequency resolution. We present ASPEN, a family of enhancers built on weighted overlap-add with asymmetric windows, in which a long analysis window fixes the frequency resolution and the synthesis window alone sets the latency. One front end serves separately trained models at 0, 3.875 and 7.875ms, with a 15.875ms model as an upper reference. Every latency is verified by perturbing future input and requiring bit-exact earlier output, a test we also apply to published baselines. On VoiceBank-DEMAND a 1.40M parameter model at 7.875ms leads both 32ms baselines on every metric, though three longer latency streaming baselines keep a PESQ lead. At an equal training budget a 438k model at 3.875ms scores above a 0ms model 20 times its size. Out of domain, an 8.85M model at 7.875ms leads every baseline on PESQ-WB and SI-SDR on DNS2020 without reverberation, and on SI-SDR on EARS-WHAM. In fixed point, two band-shared models at 7.875ms complete each frame within its period on an Alif Ensemble E8 microcontroller.",
+      "publication_stage": "preprint",
+      "section": null,
+      "keywords": [
+        "cs.SD"
+      ],
+      "tags": [],
+      "source": "arxiv",
+      "available_online_date": "2026-12-28",
+      "source_group": "preprint_filtered",
+      "source_group_label": "Preprints (arXiv)",
+      "actual_journal": "arXiv",
+      "match_level": "topic_filtered_hearing_speech",
+      "matched_keywords": [
+        "hearing aid",
+        "hearing aids"
+      ],
+      "match_fields": [
+        "abstract"
+      ],
+      "needs_review": true,
+      "first_seen_at": "2026-12-29T09:53:09Z"
+    },
+    {
       "title": "Corrigendum to “Susceptibility of immature spiral ganglion neurons to aminoglycoside‐induced ototoxicity is mediated by the TRPV1 channel in mice” [Hearing Research 440 (2023) 108910]",
       "authors": [
         "Yijiang Bai",
@@ -2616,6 +2649,8 @@
       "publication_stage": "preprint",
       "section": null,
       "keywords": [
+        "cs.LG",
+        "cs.SD",
         "eess.AS"
       ],
       "tags": [],
@@ -2985,6 +3020,12 @@
       "abstract": "Since the outbreak of COVID-19, sudden sensorineural hearing loss (SSNHL) has been reported after infection, but epidemiological findings remain inconsistent. To investigate if SARS-CoV-2 infection is associated with SSNHL. Two complementary epidemiological designs were applied: a retrospective, registry-based cohort study of the adult population in Sweden and a self-controlled case series (SCCS), the latter not previously used for this research question. Data from Swedish national registers linked within the SCIFI-PEARL project (Swedish COVID-19 Investigation for Future Insights-A Population Epidemiology Approach Using Register Linkage) were used. From the Swedish population between January 1, 2015, and February 9, 2022, a cohort was included after applying exclusion criteria: younger than 18 years, previous diagnosis of SSNHL, Ménière disease, or vestibular schwannoma. The SCCS analysis included individuals with a diagnosis of SSNHL between March 1, 2020, and February 9, 2022. Data were analyzed from March 2025 to August 2026. Positive SARS-CoV-2 polymerase chain reaction test result. Poisson regression or conditional logistic regression models were used to estimate incidence rate ratios (IRRs) for SSNHL occurring after SARS-CoV-2 infection, within a 21-day risk period. In the total cohort analysis, unexposed person-time from 2018 to 2020 was used as a historical control group, while in the SCCS analysis each individual acted as their own control. In the cohort of 8 409 594 individuals, the median (IQR) age was 49 (34-66) years, and 4 206 434 (50%) were female. The prepandemic historical control period consisted of 16.5 million person-years, and the 21-day risk period following SARS-CoV-2 infections in the cohort comprised approximately 100 000 person-years. The adjusted IRR for the risk compared to the unexposed control period was 1.01 (95% CI, 0.59-1.58). In the SCCS of 3097 individuals (1429 [46%] female; median [IQR] age, 59 [45-71] years), the risk period was not associated with increased occurrence of SSNHL (IRR, 0.87 [95% CI, 0.53-1.43]). Sensitivity analyses excluding cases with prior COVID-19 vaccination, excluding cases with SSNHL diagnosis on the same day as infection, redefining controls as uninfected cases (2020-2022), and extending the risk period to 54 days also yielded nonsignificant results. In this large cohort study and SCCS of adults in Sweden, there was no association between SARS-CoV-2 infection and SSNHL.",
       "first_author_affiliation": "Otorhinolaryngology, Department of Clinical Sciences, Lund University, Lund, Sweden.",
       "last_author_affiliation": "Otorhinolaryngology, Department of Clinical Sciences, Lund University, Lund, Sweden.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13900130/",
+      "open_access_source": "pubmed_pmc",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13900130/",
+      "pubmed_full_text_source": "pmc",
       "publication_stage": "early_access",
       "section": null,
       "keywords": [],
@@ -3219,14 +3260,6 @@
       "doi": "10.1121/10.0047694",
       "url": "https://doi.org/10.1121/10.0047694",
       "abstract": "Traditional vowel space area (VSA) metrics are sensitive to vocal-tract morphology, complicating comparisons across age and sex. This study evaluated whether the vowel articulation index (VAI) and formant centralization ratio (FCR) provide more stable developmental representations of vowel structure than triangular (tVSA) and quadrilateral (qVSA) area measures. Published age-by-sex mean formant values for speakers ages 5–17 years were used to calculate vowel-specific F2/F1 ratios and F2−F1 differences, VAI, FCR, tVSA, and qVSA under non-scaled, Nearey uniform-scaled, and Johnson average-formant-spacing (ΔF) conditions. Developmental trajectories were assessed with linear models, and cross-age variability was quantified using coefficients of variation. VAI and FCR showed substantially less variability than tVSA and qVSA under all scaling conditions. F2/F1 did not significantly outperform F2−F1 overall, and their relative stability varied across vowels. Additional normalization did not reduce variability for VAI or FCR. Nearey scaling significantly reduced variability in both VSA measures and attenuated their age-related trajectories, whereas Johnson scaling did not significantly reduce variability in the difference or area-based measures. Overall, system-level ratio metrics provided the most stable developmental summaries, while normalization effects depended on the metric and research comparison.",
-      "first_author_affiliation": "Department of Speech, Language and Hearing Sciences, Indiana University 1 , Bloomington, Indiana 47408,",
-      "last_author_affiliation": "Department of Speech-Language-Hearing Sciences, University of Minnesota 2 , Minneapolis, Minnesota 55455,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-22",
-      "first_seen_at": "2026-12-25T09:09:55Z",
       "ai_analysis": {
         "scientific_question": "该研究评估VAI和FCR等比率指标是否比三角形和四边形元音空间面积指标更能稳定表征5–17岁儿童元音结构的发展变化。",
         "key_highlight": "在所有缩放条件下，VAI和FCR的跨年龄变异性均显著低于tVSA和qVSA，且额外归一化未进一步降低其变异性。",
@@ -3242,7 +3275,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "383b8a8c1505d174",
         "updated_at": "2026-12-28T10:08:20Z"
-      }
+      },
+      "first_author_affiliation": "Department of Speech, Language and Hearing Sciences, Indiana University 1 , Bloomington, Indiana 47408,",
+      "last_author_affiliation": "Department of Speech-Language-Hearing Sciences, University of Minnesota 2 , Minneapolis, Minnesota 55455,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-22",
+      "first_seen_at": "2026-12-25T09:09:55Z"
     },
     {
       "title": "Sound change of citation tones in Wenzhou Wu Chinese",
@@ -3444,6 +3485,22 @@
       "doi": "10.1016/j.heares.2026.109912",
       "url": "https://doi.org/10.1016/j.heares.2026.109912",
       "abstract": "This study investigated the effects of reverberation and noise on speech recognition in cochlear implant (CI) users using an adapted speech transmission index applicable to the digits-in-noise (DIN) test (STIDIN). The STI objectively accounts for the effects of room acoustics on speech intelligibility. If noise and reverberation equally degrade speech recognition, STIDIN values should be constant across conditions, allowing prediction from a stationary-noise measurement alone (the standard clinical condition). Twenty-four adult CI users listened to digit triplets from the DIN test in conditions with only noise, only reverberation, an equal contribution of both, and noise combined with a fixed reverberation time (T60) of 1 s, presented via wireless streaming to the CI processor. Speech recognition thresholds (SRTs), the signal-to-noise ratio (SNR), T60, or combination of both yielding 50% correct triplet recognition, were measured. All conditions produced comparable STIDIN values, indicating equal sensitivity to the detrimental effects of noise and reverberation. Predicted SRTs in reverberant conditions, based on STIDIN calculations and noise only measurements, closely agreed with measured values (mean difference -0.15 dB, root-mean-square error 1.5 dB and 95% of predictions within 2.2 dB). Thus, the STIDIN validly predicts speech recognition in noise and/or reverberation from a stationary noise DIN measurement. Notably, 8 of 24 participants could not complete SRT measurements in moderately reverberant conditions (T60 of 1 s), highlighting the importance of considering reverberation in clinical assessment. The STIDIN provides a method for predicting speech recognition in reverberant environments, linking standard clinical speech-in-noise measurements to conditions with noise and reverberation.",
+      "ai_analysis": {
+        "scientific_question": "在成人人工耳蜗使用者中，噪声与混响对数字噪声测试言语识别的影响是否可由适用于DIN测试的语音传输指数（STIDIN）统一刻画，并据此从仅噪声测量预测混响条件下的识别阈值？",
+        "key_highlight": "各条件下STIDIN值相当，且基于STIDIN与仅噪声测量预测的混响条件SRT与实测值接近（平均差-0.15 dB，均方根误差1.5 dB）。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "STIDIN提供了一种将标准临床噪声下言语测量与噪声和混响并存条件相联系的预测方法，并提示临床评估中需考虑混响的影响。",
+        "evidence": [
+          "All conditions produced comparable STIDIN values, indicating equal sensitivity to the detrimental effects of noise and reverberation.",
+          "Notably, 8 of 24 participants could not complete SRT measurements in moderately reverberant conditions (T60 of 1 s), highlighting the importance of considering reverberation in clinical assessment."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "325f75bc28882044",
+        "updated_at": "2026-12-28T10:08:22Z"
+      },
       "last_author_affiliation": "Department of Otolaryngology - Head and Neck Surgery, Ear & Hearing, Amsterdam Public Health research institute, Amsterdam UMC, University of Amsterdam, Amsterdam, 1081 HV, the Netherlands. Electronic address: c.smits@amsterdamumc.nl.",
       "publication_stage": "early_access",
       "section": "Speech Communication",
@@ -3463,23 +3520,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-21",
-      "first_seen_at": "2026-12-21T09:09:17Z",
-      "ai_analysis": {
-        "scientific_question": "在成人人工耳蜗使用者中，噪声与混响对数字噪声测试言语识别的影响是否可由适用于DIN测试的语音传输指数（STIDIN）统一刻画，并据此从仅噪声测量预测混响条件下的识别阈值？",
-        "key_highlight": "各条件下STIDIN值相当，且基于STIDIN与仅噪声测量预测的混响条件SRT与实测值接近（平均差-0.15 dB，均方根误差1.5 dB）。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "STIDIN提供了一种将标准临床噪声下言语测量与噪声和混响并存条件相联系的预测方法，并提示临床评估中需考虑混响的影响。",
-        "evidence": [
-          "All conditions produced comparable STIDIN values, indicating equal sensitivity to the detrimental effects of noise and reverberation.",
-          "Notably, 8 of 24 participants could not complete SRT measurements in moderately reverberant conditions (T60 of 1 s), highlighting the importance of considering reverberation in clinical assessment."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "325f75bc28882044",
-        "updated_at": "2026-12-28T10:08:22Z"
-      }
+      "first_seen_at": "2026-12-21T09:09:17Z"
     },
     {
       "title": "The effect of planar reflector positioning on backscatter coefficient estimation: A simulation study",
@@ -3978,7 +4019,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-17",
-      "first_seen_at": "2026-12-18T08:27:08Z"
+      "first_seen_at": "2026-12-18T08:27:08Z",
+      "ai_analysis": {
+        "scientific_question": "在普通话高平调（T1）与降调（T4）的知觉区分中，听者更依赖F0累积变化范围还是F0变化斜率，以及年龄相关听力损失是否改变这两种线索的权重？",
+        "key_highlight": "年轻与年长听者对F0范围的分类都相对不受音节时长影响，而对F0斜率的分类明显依赖时长，年长者的斜率×时长交互更小。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示普通话F0线索权重可能反映语言特异的累积F0位移依赖与个体听力敏感度之间的平衡，但摘要未报告因果机制。",
+        "evidence": [
+          "For older adults, F0 range remained more duration-stable than F0 slope, and older adults showed a smaller F0 slope × duration interaction.",
+          "Within the older group, higher high-frequency pure-tone average (HF-PTA) was associated with less sharp category boundaries in both continua."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "4b3fdc32f9bf2002",
+        "updated_at": "2026-12-29T09:56:57Z"
+      }
     },
     {
       "title": "Acoustic phase control of internal pressure and nucleation exposure in resonant liquid microdroplets",
@@ -6875,14 +6932,14 @@
       "first_seen_at": "2026-12-03T00:37:40Z"
     },
     {
-      "title": "A binaural loudness model for evaluating round-window stimulation based on a physiological peripheral auditory front-end module.",
+      "title": "A binaural loudness model for evaluating round-window stimulation based on a physiological peripheral auditory front-end module",
       "authors": [
         "Zhaohai Liu",
         "Houguang Liu",
         "Xinjian He",
         "Thomas Lenarz",
         "Hannes Maier",
-        "Brian C J Moore"
+        "Brian C.J. Moore"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -6922,7 +6979,7 @@
         "hearing aid",
         "psychoacoustics"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-02",
       "first_seen_at": "2026-10-02T08:37:35Z"
     },
@@ -6971,7 +7028,7 @@
       "first_seen_at": "2026-12-01T19:28:58Z"
     },
     {
-      "title": "A dual-data-driven approach for predicting cochlear implant dynamic range parameters using neural response telemetry and electrically evoked auditory brainstem response thresholds.",
+      "title": "A dual-data-driven approach for predicting cochlear implant dynamic range parameters using neural response telemetry and electrically evoked auditory brainstem response thresholds",
       "authors": [
         "Yao Liu",
         "Yijing Yang",
@@ -7017,12 +7074,12 @@
         "hearing aid",
         "machine learning"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-03",
       "first_seen_at": "2026-10-04T08:30:51Z"
     },
     {
-      "title": "A hole in the chain: Synchrotron MicroCT reveals a stapes footplate gateway to the inner ear in murine otitis media.",
+      "title": "A hole in the chain: Synchrotron MicroCT reveals a stapes footplate gateway to the inner ear in murine otitis media",
       "authors": [
         "Diana Cobas",
         "Jordan Villa",
@@ -7030,7 +7087,7 @@
         "Christoph Rau",
         "Shashidhara Marathe",
         "Joaquin Cury",
-        "Grace E Stutzmann",
+        "Grace E. Stutzmann",
         "Claus Peter Richter"
       ],
       "journal": "Hearing Research",
@@ -7071,7 +7128,7 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-16",
       "first_seen_at": "2026-10-16T07:17:30Z"
     },
@@ -7116,12 +7173,12 @@
       "first_seen_at": "2026-12-01T19:28:55Z"
     },
     {
-      "title": "A tradeoff between reliability and dimensionality in the neural code for music.",
+      "title": "A tradeoff between reliability and dimensionality in the neural code for music",
       "authors": [
-        "Pauline G Mouawad",
+        "Pauline G. Mouawad",
         "Shievanie Sabesan",
-        "Alinka E Greasley",
-        "Nicholas A Lesica"
+        "Alinka E. Greasley",
+        "Nicholas A. Lesica"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -7159,7 +7216,7 @@
         "hearing aid",
         "machine learning"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-29",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
@@ -7239,7 +7296,7 @@
       "first_seen_at": "2026-12-01T19:28:55Z"
     },
     {
-      "title": "Affective nonverbal vocalizations and implications for cochlear implants: A scoping review.",
+      "title": "Affective nonverbal vocalizations and implications for cochlear implants: A scoping review",
       "authors": [
         "Beatrice Fumagalli",
         "Katarzyna Pisanski",
@@ -7286,12 +7343,12 @@
         "auditory physiology",
         "cochlear implant"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-30",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
     {
-      "title": "Age-dependent variation in eCAP measures across cochlear electrode locations: effects of interphase gap in cochlear implant users.",
+      "title": "Age-dependent variation in eCAP measures across cochlear electrode locations: effects of interphase gap in cochlear implant users",
       "authors": [
         "Roya Karimi Pour",
         "Mohammad Maarefvand",
@@ -7335,12 +7392,12 @@
         "auditory physiology",
         "cochlear implant"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-16",
       "first_seen_at": "2026-10-17T07:01:41Z"
     },
     {
-      "title": "Altered hemispheric lateralization of speech-related cortical activity in unilateral severe hearing loss: an fMRI study.",
+      "title": "Altered hemispheric lateralization of speech-related cortical activity in unilateral severe hearing loss: an fMRI study",
       "authors": [
         "Katsura Yamamoto",
         "Yoshiyuki Kawashima",
@@ -7381,7 +7438,7 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-17",
       "first_seen_at": "2026-09-25T07:56:18Z"
     },
@@ -7426,10 +7483,10 @@
       "first_seen_at": "2026-12-01T19:28:55Z"
     },
     {
-      "title": "Binaural cue characterization in cochlear implants: Impact of signal processing and interaural linked channel selection.",
+      "title": "Binaural cue characterization in cochlear implants: Impact of signal processing and interaural linked channel selection",
       "authors": [
         "Gianpaolo Palo",
-        "Obaid Ur Rehman Qazi",
+        "Obaid ur Rehman Qazi",
         "Tom Bertens",
         "Myles Mc Laughlin",
         "Jan Wouters"
@@ -7473,12 +7530,12 @@
         "cochlear implant",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-12",
       "first_seen_at": "2026-10-13T09:31:29Z"
     },
     {
-      "title": "Boundary conditions for cortical speech tracking as an objective speech-in-noise marker: a three-dataset MEG/EEG benchmark.",
+      "title": "Boundary conditions for cortical speech tracking as an objective speech-in-noise marker: a three-dataset MEG/EEG benchmark",
       "authors": [
         "Li Guo",
         "Yang Li",
@@ -7522,16 +7579,16 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-27",
       "first_seen_at": "2026-09-29T08:39:35Z"
     },
     {
-      "title": "Brain-wide mapping of neuroanatomical connections to the auditory cortex of hearing and deaf mice.",
+      "title": "Brain-wide mapping of neuroanatomical connections to the auditory cortex of hearing and deaf mice",
       "authors": [
-        "Thomas C Harmon",
-        "Andrew C Jin",
-        "Evelyn J Hardin",
+        "Thomas C. Harmon",
+        "Andrew C. Jin",
+        "Evelyn J. Hardin",
         "Richard Mooney"
       ],
       "journal": "Hearing Research",
@@ -7575,15 +7632,15 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-09",
       "first_seen_at": "2026-09-10T07:21:38Z"
     },
     {
-      "title": "Central auditory decline precedes cochlear deficits in a D-galactose mimetic model of aging.",
+      "title": "Central auditory decline precedes cochlear deficits in a D-galactose mimetic model of aging",
       "authors": [
         "Aravindakshan Parthasarathy",
-        "Edward L Bartlett"
+        "Edward L. Bartlett"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -7623,14 +7680,14 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-12",
       "first_seen_at": "2026-10-13T09:31:29Z"
     },
     {
-      "title": "Central auditory processing skills in stuttering school-age children with and without dyslexia: a preliminary study.",
+      "title": "Central auditory processing skills in stuttering school-age children with and without dyslexia: a preliminary study",
       "authors": [
-        "Alaa Mamdouh Abdelhamed Radwan",
+        "Alaa Mamdouh abdelhamed Radwan",
         "HebatAllah Ismail Abdelmotaleb"
       ],
       "journal": "Hearing Research",
@@ -7669,7 +7726,7 @@
         "psychoacoustics",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-30",
       "first_seen_at": "2026-10-04T13:29:35Z"
     },
@@ -7697,7 +7754,7 @@
       "first_seen_at": "2026-12-25T09:16:10Z"
     },
     {
-      "title": "Concentration-dependent effects of dimethyl sulfoxide on cochlear efferent function and outer hair cell motility.",
+      "title": "Concentration-dependent effects of dimethyl sulfoxide on cochlear efferent function and outer hair cell motility",
       "authors": [
         "Choongheon Lee",
         "Jong-Hoon Nam"
@@ -7736,7 +7793,7 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-02",
       "first_seen_at": "2026-10-03T08:14:20Z"
     },
@@ -7813,7 +7870,7 @@
       "first_seen_at": "2026-11-07T08:53:38Z"
     },
     {
-      "title": "Efficacy and safety of intracochlear corticosteroid delivery as salvage therapy for complete sudden sensorineural hearing loss.",
+      "title": "Efficacy and safety of intracochlear corticosteroid delivery as salvage therapy for complete sudden sensorineural hearing loss",
       "authors": [
         "Wei Li",
         "Andi Zhang",
@@ -7869,7 +7926,7 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-19",
       "first_seen_at": "2026-10-01T09:02:42Z"
     },
@@ -7951,7 +8008,7 @@
       "first_seen_at": "2026-10-01T09:02:30Z"
     },
     {
-      "title": "Expanding the genetic landscape of MYO15A: Discovery of a novel splice-region variant in an Iranian family and insights into splicing variants.",
+      "title": "Expanding the genetic landscape of MYO15A: Discovery of a novel splice-region variant in an Iranian family and insights into splicing variants",
       "authors": [
         "Tohid Naghdi",
         "Parnian Alagha",
@@ -7992,17 +8049,17 @@
       "tags": [
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-14",
       "first_seen_at": "2026-10-15T07:32:23Z"
     },
     {
-      "title": "Exploring Auditory Attention Decoding to go with mobile and portable hardware.",
+      "title": "Exploring Auditory Attention Decoding to go with mobile and portable hardware",
       "authors": [
         "Thorge Haupt",
         "Lisa Straetmans",
         "Kamil Adiloglu",
-        "Martin G Bleichner",
+        "Martin G. Bleichner",
         "Stefan Debener"
       ],
       "journal": "Hearing Research",
@@ -8041,12 +8098,12 @@
         "auditory physiology",
         "hearing aid"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:35Z"
     },
     {
-      "title": "FK506-mediated prevention of noise-induced hearing loss is associated with attenuated ER stress responses.",
+      "title": "FK506-mediated prevention of noise-induced hearing loss is associated with attenuated ER stress responses",
       "authors": [
         "Hongguo Su",
         "Fan Wu",
@@ -8089,7 +8146,7 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-26",
       "first_seen_at": "2026-10-01T09:02:42Z"
     },
@@ -8116,7 +8173,7 @@
       "first_seen_at": "2026-12-25T09:16:10Z"
     },
     {
-      "title": "Frequency, intensity, and reference dependence of scalp-recorded auditory evoked potentials in the common marmoset.",
+      "title": "Frequency, intensity, and reference dependence of scalp-recorded auditory evoked potentials in the common marmoset",
       "authors": [
         "Kosuke Itoh",
         "Naho Konoike",
@@ -8157,7 +8214,7 @@
         "Reference electrode"
       ],
       "tags": [],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-29",
       "first_seen_at": "2026-10-04T08:30:51Z"
     },
@@ -8239,7 +8296,7 @@
       "first_seen_at": "2026-12-25T09:16:10Z"
     },
     {
-      "title": "Hyperacusis and noise sensitivity: Empirical evidence for two distinct but overlapping constructs.",
+      "title": "Hyperacusis and noise sensitivity: Empirical evidence for two distinct but overlapping constructs",
       "authors": [
         "Wolfgang Ellermeier",
         "Karin Zimmer",
@@ -8280,7 +8337,7 @@
       "tags": [
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-11",
       "first_seen_at": "2026-09-12T07:12:30Z"
     },
@@ -8344,11 +8401,11 @@
       "first_seen_at": "2026-12-25T09:16:10Z"
     },
     {
-      "title": "Low-frequency oscillations in frontocentral EEG responses associated with auditory motion processing.",
+      "title": "Low-frequency oscillations in frontocentral EEG responses associated with auditory motion processing",
       "authors": [
-        "Ekaterina A Petropavlovskaia",
-        "Varvara V Semenova",
-        "Lidia B Shestopalova"
+        "Ekaterina A. Petropavlovskaia",
+        "Varvara V. Semenova",
+        "Lidia B. Shestopalova"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -8382,15 +8439,15 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-16",
       "first_seen_at": "2026-09-27T08:18:09Z"
     },
     {
-      "title": "Medial olivocochlear strength influences auditory brainstem response development in mice.",
+      "title": "Medial olivocochlear strength influences auditory brainstem response development in mice",
       "authors": [
-        "Valeria C Castagna",
-        "Amanda M Lauer",
+        "Valeria C. Castagna",
+        "Amanda M. Lauer",
         "Ana Belén Elgoyhen",
         "María Eugenia Gomez-Casati"
       ],
@@ -8434,9 +8491,29 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-10-03",
       "first_seen_at": "2026-10-04T08:30:51Z"
+    },
+    {
+      "title": "Menstrual cycle and contraceptive phase alter the electrophysiological signature of selective auditory spatial attention",
+      "authors": [
+        "Michael-Christian Schlüter",
+        "Marlies Pinnow",
+        "Martin Brüne",
+        "Jörg Lewald"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/j.heares.2026.109927",
+      "url": "https://doi.org/10.1016/j.heares.2026.109927",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-12-29T09:48:49Z"
     },
     {
       "title": "Neural Tracking of the Speech Envelope as an Index of Spatial Release from Masking",
@@ -8733,17 +8810,17 @@
       "first_seen_at": "2026-09-11T07:20:18Z"
     },
     {
-      "title": "Structure-guided mapping of ototoxicity-related proteins: drug entry, damage amplification, cell death execution, and endogenous otoprotection.",
+      "title": "Structure-guided mapping of ototoxicity-related proteins: drug entry, damage amplification, cell death execution, and endogenous otoprotection",
       "authors": [
         "Verónica Aranda-Chan",
-        "Gabriel I Ortega-López",
+        "Gabriel I. Ortega-López",
         "Paola Ester López-Díaz",
         "Andrea Michelle Hernández-Nava",
         "Montserrat Gutiérrez-Soto",
         "Jorge Luis Rosas Trigueros",
         "Rosaura Palma Orozco",
         "Absalom Zamorano Carrillo",
-        "Claudia G Benítez-Cardoza"
+        "Claudia G. Benítez-Cardoza"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-12-01",
@@ -8781,7 +8858,7 @@
         "clinical audiology",
         "hearing aid"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-13",
       "first_seen_at": "2026-09-14T07:57:46Z"
     },
@@ -8944,11 +9021,11 @@
       "first_seen_at": "2026-12-01T19:28:58Z"
     },
     {
-      "title": "Toward accessible hearing care: A systematic review of low-cost portable otoacoustic emission devices and measurement advances.",
+      "title": "Toward accessible hearing care: A systematic review of low-cost portable otoacoustic emission devices and measurement advances",
       "authors": [
         "Hassan Almaeeni",
         "Suna Ro",
-        "Walter D Leon-Salas",
+        "Walter D. Leon-Salas",
         "Joshua Alexander",
         "Noori Kim"
       ],
@@ -8986,7 +9063,7 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-24",
       "first_seen_at": "2026-10-01T09:02:42Z"
     },
@@ -12753,22 +12830,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047229",
-      "url": "https://doi.org/10.1121/10.0047229",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:50Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -12781,6 +12842,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:40Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047229",
+      "url": "https://doi.org/10.1121/10.0047229",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:50Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -13181,11 +13258,11 @@
       "first_seen_at": "2026-11-03T09:40:50Z"
     },
     {
-      "title": "A loudness model for time-varying sounds predicts asymmetries in estimates of loudness change for sounds that increase or decrease in level.",
+      "title": "A loudness model for time-varying sounds predicts asymmetries in estimates of loudness change for sounds that increase or decrease in level",
       "authors": [
-        "Andrew J Kolarik",
+        "Andrew J. Kolarik",
         "Anna Koblitz",
-        "Brian C J Moore",
+        "Brian C.J. Moore",
         "Ian van der Linde",
         "William Campbell",
         "Shahina Pardhan"
@@ -13222,7 +13299,7 @@
         "psychoacoustics",
         "real-world listening"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-18",
       "first_seen_at": "2026-08-21T03:18:19Z"
     },
@@ -13264,7 +13341,7 @@
       "first_seen_at": "2026-11-03T09:42:21Z"
     },
     {
-      "title": "Age-related changes in acoustic cue use for speech-in-speech perception.",
+      "title": "Age-related changes in acoustic cue use for speech-in-speech perception",
       "authors": [
         "Elizabeth Fish",
         "Mishaela DiNino"
@@ -13304,12 +13381,12 @@
         "psychoacoustics",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-20",
       "first_seen_at": "2026-08-27T12:51:57Z"
     },
     {
-      "title": "Aminoglycoside injury, but not genetic hair cell ablation, preferentially reduces Type Ic spiral ganglion neurons.",
+      "title": "Aminoglycoside injury, but not genetic hair cell ablation, preferentially reduces Type Ic spiral ganglion neurons",
       "authors": [
         "Yoko Fukunaga",
         "Chisato Chikugo",
@@ -13351,12 +13428,12 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-10",
       "first_seen_at": "2026-09-11T07:20:33Z"
     },
     {
-      "title": "Are there distinctive EEG Signatures of tinnitus-related emotional distress? Evidence from spectral parameterization and source-level functional connectivity.",
+      "title": "Are there distinctive EEG Signatures of tinnitus-related emotional distress? Evidence from spectral parameterization and source-level functional connectivity",
       "authors": [
         "Bo Zhang",
         "Junce Wang",
@@ -13397,12 +13474,12 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-09",
       "first_seen_at": "2026-09-10T07:21:38Z"
     },
     {
-      "title": "Biomarkers of Subjective Tinnitus Presence and Clinical Burden: A Systematic Review.",
+      "title": "Biomarkers of Subjective Tinnitus Presence and Clinical Burden: A Systematic Review",
       "authors": [
         "Nathan Shields",
         "Elva Arulchelvan",
@@ -13440,12 +13517,12 @@
       "tags": [
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-07",
       "first_seen_at": "2026-08-08T03:45:40Z"
     },
     {
-      "title": "Boosting auditory nerve function with cell therapy - status, surgical approach and potential candidates.",
+      "title": "Boosting auditory nerve function with cell therapy - status, surgical approach and potential candidates",
       "authors": [
         "Niels West",
         "Charlotte Amalie Navntoft",
@@ -13488,12 +13565,12 @@
         "cochlear implant",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-12",
       "first_seen_at": "2026-09-13T07:31:08Z"
     },
     {
-      "title": "Close-to-critical Hopf oscillators boost cochlear gain in realistic models with fluid focusing.",
+      "title": "Close-to-critical Hopf oscillators boost cochlear gain in realistic models with fluid focusing",
       "authors": [
         "Renata Sisto",
         "Arturo Moleti"
@@ -13528,15 +13605,15 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-28",
       "first_seen_at": "2026-08-31T08:42:32Z"
     },
     {
-      "title": "Contributions of aging, auditory nerve health, and speed of processing to psychophysical gap detection thresholds in cochlear implant users.",
+      "title": "Contributions of aging, auditory nerve health, and speed of processing to psychophysical gap detection thresholds in cochlear implant users",
       "authors": [
-        "Kara C Schvartz-Leyzac",
-        "Kelly C Harris"
+        "Kara C. Schvartz-Leyzac",
+        "Kelly C. Harris"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -13576,12 +13653,12 @@
         "auditory physiology",
         "cochlear implant"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-04",
       "first_seen_at": "2026-09-04T07:17:01Z"
     },
     {
-      "title": "Domain-specific deficits in categorical perception unveil the neural architecture of auditory agnosia in dementia.",
+      "title": "Domain-specific deficits in categorical perception unveil the neural architecture of auditory agnosia in dementia",
       "authors": [
         "Xiaotian Gao",
         "Dan Ma",
@@ -13624,7 +13701,7 @@
         "machine learning",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-22",
       "first_seen_at": "2026-08-27T12:51:57Z"
     },
@@ -13644,7 +13721,7 @@
       "first_seen_at": "2026-09-30T08:39:38Z"
     },
     {
-      "title": "Effects of gap onset time and gap duration on the deviant-related negativity in typically developing school-age children.",
+      "title": "Effects of gap onset time and gap duration on the deviant-related negativity in typically developing school-age children",
       "authors": [
         "Shaghayegh Omidvar",
         "Kenneth Campbell",
@@ -13684,14 +13761,14 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-03",
       "first_seen_at": "2026-09-04T07:17:01Z"
     },
     {
-      "title": "Effects of salicylate on organ-of-Corti vibrations in the second turn of the gerbil cochlea.",
+      "title": "Effects of salicylate on organ-of-Corti vibrations in the second turn of the gerbil cochlea",
       "authors": [
-        "Sebastiaan W F Meenderink",
+        "Sebastiaan W.F. Meenderink",
         "Wei Dong"
       ],
       "journal": "Hearing Research",
@@ -13726,15 +13803,15 @@
         "auditory physiology",
         "hearing aid"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-04",
       "first_seen_at": "2026-09-05T06:58:29Z"
     },
     {
-      "title": "Evaluating perceptual evidence of cross-modal plasticity in older adults with hearing loss using an audio-visual word mismatch task.",
+      "title": "Evaluating perceptual evidence of cross-modal plasticity in older adults with hearing loss using an audio–visual word mismatch task",
       "authors": [
-        "Patricia V Aguiar",
-        "Brandon T Paul"
+        "Patricia V. Aguiar",
+        "Brandon T. Paul"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -13771,15 +13848,15 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-18",
       "first_seen_at": "2026-08-28T14:24:28Z"
     },
     {
-      "title": "Formant-frequency encoding in the inferior colliculus of awake rabbit: Physiological and model responses.",
+      "title": "Formant-frequency encoding in the inferior colliculus of awake rabbit: Physiological and model responses",
       "authors": [
         "Swapna Agarwalla",
-        "Laurel H Carney"
+        "Laurel H. Carney"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -13818,12 +13895,12 @@
       "tags": [
         "psychoacoustics"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-20",
       "first_seen_at": "2026-08-27T12:51:57Z"
     },
     {
-      "title": "Hidden auditory dysfunction in tinnitus with normal audiograms: selective and chronicity-dependent ABR changes in middle-aged adults.",
+      "title": "Hidden auditory dysfunction in tinnitus with normal audiograms: selective and chronicity-dependent ABR changes in middle-aged adults",
       "authors": [
         "Qian He",
         "Sheng-Yu Tao",
@@ -13865,14 +13942,14 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-25",
       "first_seen_at": "2026-09-01T07:52:01Z"
     },
     {
-      "title": "Hippocampal and amygdalar structures preferentially target somatostatin-expressing interneurons in the auditory cortex.",
+      "title": "Hippocampal and amygdalar structures preferentially target somatostatin-expressing interneurons in the auditory cortex",
       "authors": [
-        "Philip T Williams",
+        "Philip T. Williams",
         "Tania Rinaldi Barkat",
         "Florian Studer"
       ],
@@ -13907,18 +13984,18 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-04",
       "first_seen_at": "2026-09-05T06:58:29Z"
     },
     {
-      "title": "Increased listening effort and decreased speech perception at high presentation sound levels in older hearing-impaired adult listeners.",
+      "title": "Increased listening effort and decreased speech perception at high presentation sound levels in older hearing-impaired adult listeners",
       "authors": [
-        "Chengjie G Huang",
-        "Natalie A Field",
+        "Chengjie G. Huang",
+        "Natalie A. Field",
         "Marie-Elise Latorre",
         "Samira Anderson",
-        "Matthew J Goupell"
+        "Matthew J. Goupell"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -13953,12 +14030,12 @@
         "real-world listening",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-11",
       "first_seen_at": "2026-09-12T07:12:30Z"
     },
     {
-      "title": "Mathematical and computational modelling of cochlear responses to environmental noise exposure: A preliminary multiscale computational study.",
+      "title": "Mathematical and computational modelling of cochlear responses to environmental noise exposure: A preliminary multiscale computational study",
       "authors": [
         "Thiago Mathias de Oliveira",
         "Amauri Amorin Assef",
@@ -14002,17 +14079,17 @@
         "clinical audiology",
         "hearing aid"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-30",
       "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
-      "title": "Musicianship enhances hearing-in-noise performance in older and younger adults: Evidence from the Music-in-Noise Task.",
+      "title": "Musicianship enhances hearing-in-noise performance in older and younger adults: Evidence from the Music-in-Noise Task",
       "authors": [
         "Nathan Gagné",
         "Marie-Anick Savard",
         "Giulia Panaioli",
-        "Emily B J Coffey"
+        "Emily B.J. Coffey"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -14045,20 +14122,20 @@
       "tags": [
         "real-world listening"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-10",
       "first_seen_at": "2026-09-11T07:20:33Z"
     },
     {
-      "title": "Neural origins of the acoustic change complex auditory evoked potential: Topographical maps and source localization in the auditory cortex.",
+      "title": "Neural origins of the acoustic change complex auditory evoked potential: Topographical maps and source localization in the auditory cortex",
       "authors": [
         "Sarah Meehan",
         "Robert van den Berg",
-        "Nick M J Hanenberg",
-        "Marloes L Adank",
-        "Laura I A Schellekens",
+        "Nick M․ J․ Hanenberg",
+        "Marloes L. Adank",
+        "Laura I.A. Schellekens",
         "Geert Geleijnse",
-        "Jantien L Vroegop"
+        "Jantien L. Vroegop"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -14093,12 +14170,12 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-03",
       "first_seen_at": "2026-09-04T07:17:01Z"
     },
     {
-      "title": "Oxaliplatin-chemotherapy induced cochlear synaptopathy.",
+      "title": "Oxaliplatin-chemotherapy induced cochlear synaptopathy",
       "authors": [
         "Marion Souchal",
         "David Balayssac",
@@ -14138,16 +14215,16 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-22",
       "first_seen_at": "2026-08-29T09:07:40Z"
     },
     {
-      "title": "Predicting performance on the digits-in-noise test in noise and reverberation using the speech transmission index.",
+      "title": "Predicting performance on the digits-in-noise test in noise and reverberation using the speech transmission index",
       "authors": [
-        "Finn S Holtrop",
-        "Daphne L Geijsen",
-        "Filiep J Vanpoucke",
+        "Finn S. Holtrop",
+        "Daphne L. Geijsen",
+        "Filiep J. Vanpoucke",
         "Cas Smits"
       ],
       "journal": "Hearing Research",
@@ -14184,18 +14261,18 @@
         "cochlear implant",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-14",
       "first_seen_at": "2026-08-15T03:07:29Z"
     },
     {
-      "title": "SOX10 restricts the formation of ectopic sensory patches in the postnatal mouse cochlea.",
+      "title": "SOX10 restricts the formation of ectopic sensory patches in the postnatal mouse cochlea",
       "authors": [
-        "Melissa M McGovern",
+        "Melissa M. McGovern",
         "Luyi Zhou",
-        "Michelle R Randle",
-        "Andrew K Groves",
-        "Brandon C Cox"
+        "Michelle R. Randle",
+        "Andrew K. Groves",
+        "Brandon C. Cox"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -14227,12 +14304,12 @@
       "tags": [
         "auditory physiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-26",
       "first_seen_at": "2026-09-01T07:52:01Z"
     },
     {
-      "title": "Seven-day hypobaric hypoxia induces early basal cochlear presynaptic ribbon injury and oxidative stress in mice before overt cellular loss.",
+      "title": "Seven-day hypobaric hypoxia induces early basal cochlear presynaptic ribbon injury and oxidative stress in mice before overt cellular loss",
       "authors": [
         "Qingping Zhang",
         "Xiaoli Zhang",
@@ -14278,15 +14355,15 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-07-27",
       "first_seen_at": "2026-08-20T03:12:32Z"
     },
     {
-      "title": "The band importance function for the Dutch digits-in-noise test: A computational derivation using human and automatic speech recognition data, including extended high frequencies.",
+      "title": "The band importance function for the Dutch digits-in-noise test: A computational derivation using human and automatic speech recognition data, including extended high frequencies",
       "authors": [
-        "Nick D van Huis",
-        "Niek J Versfeld",
+        "Nick D. van Huis",
+        "Niek J. Versfeld",
         "Cas Smits"
       ],
       "journal": "Hearing Research",
@@ -14320,18 +14397,18 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-25",
       "first_seen_at": "2026-08-31T08:42:32Z"
     },
     {
-      "title": "The effect of sound level and signal-to-noise ratio on adaptation to noise in spectral and temporal modulation detection.",
+      "title": "The effect of sound level and signal-to-noise ratio on adaptation to noise in spectral and temporal modulation detection",
       "authors": [
         "David López-Ramos",
         "Almudena Eustaquio-Martín",
-        "Miriam I Marrufo-Pérez",
-        "Luis E López-Bascuas",
-        "Enrique A Lopez-Poveda"
+        "Miriam I. Marrufo-Pérez",
+        "Luis E. López-Bascuas",
+        "Enrique A. Lopez-Poveda"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -14362,12 +14439,12 @@
       "tags": [
         "psychoacoustics"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-28",
       "first_seen_at": "2026-09-04T07:17:01Z"
     },
     {
-      "title": "The role of binaural input in music perception: Evidence from adults with single-sided deafness.",
+      "title": "The role of binaural input in music perception: Evidence from adults with single-sided deafness",
       "authors": [
         "Mert Kılıç",
         "Hatice Merve Yücel",
@@ -14407,20 +14484,20 @@
         "psychoacoustics",
         "real-world listening"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-19",
       "first_seen_at": "2026-08-28T14:24:28Z"
     },
     {
-      "title": "Tinnitus and decreased sound tolerance in military Veterans: Relationship with cochlear deafferentation.",
+      "title": "Tinnitus and decreased sound tolerance in military Veterans: Relationship with cochlear deafferentation",
       "authors": [
-        "Haley A Szabo",
-        "Sarah M Theodoroff",
-        "Garnett P McMillan",
-        "Sean D Kampel",
-        "Anne E Heassler",
-        "Nicole K Whittle",
-        "Naomi F Bramhall"
+        "Haley A. Szabo",
+        "Sarah M. Theodoroff",
+        "Garnett P. McMillan",
+        "Sean D. Kampel",
+        "Anne E. Heassler",
+        "Nicole K. Whittle",
+        "Naomi F. Bramhall"
       ],
       "journal": "Hearing Research",
       "publication_date": "2026-11-01",
@@ -14456,12 +14533,12 @@
         "auditory physiology",
         "clinical audiology"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-08-27",
       "first_seen_at": "2026-09-16T07:46:16Z"
     },
     {
-      "title": "Validation of the 'Arabic commands in noise test' and evaluation of the impact of conscientiousness on test performance.",
+      "title": "Validation of the 'Arabic commands in noise test' and evaluation of the impact of conscientiousness on test performance",
       "authors": [
         "Iman Rawas",
         "Daniel Rowan",
@@ -14501,7 +14578,7 @@
         "clinical audiology",
         "speech perception"
       ],
-      "source": "pubmed",
+      "source": "crossref+pubmed",
       "available_online_date": "2026-09-02",
       "first_seen_at": "2026-09-03T07:13:37Z"
     },
@@ -19040,6 +19117,21 @@
     {
       "title": "Editorial Board",
       "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -19052,21 +19144,6 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -22422,22 +22499,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046572",
-      "url": "https://doi.org/10.1121/10.0046572",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:56Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -22450,6 +22511,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:59Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046572",
+      "url": "https://doi.org/10.1121/10.0046572",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:56Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -32350,22 +32427,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044503",
-      "url": "https://doi.org/10.1121/10.0044503",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:36Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -32378,6 +32439,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:37Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044503",
+      "url": "https://doi.org/10.1121/10.0044503",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:36Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -61249,18 +61326,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Editorial Board",
@@ -61281,17 +61357,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -70271,22 +70348,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043828",
-      "url": "https://doi.org/10.1121/10.0043828",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:34Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -70299,6 +70360,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:27Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043828",
+      "url": "https://doi.org/10.1121/10.0043828",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:34Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -77401,23 +77478,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043228",
-      "url": "https://doi.org/10.1121/10.0043228",
-      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:42Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -77431,6 +77491,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:38Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043228",
+      "url": "https://doi.org/10.1121/10.0043228",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:42Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -80982,8 +81059,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -80997,8 +81074,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -87087,8 +87164,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -87102,8 +87179,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
