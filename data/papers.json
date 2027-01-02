@@ -1,30 +1,6 @@
 {
-  "generated_at": "2027-01-01T09:55:41Z",
+  "generated_at": "2027-01-02T09:20:34Z",
   "papers": [
-    {
-      "title": "Frequency discrimination and verbal short-term memory as predictors of speech perception under adverse listening conditions in aging singers, instrumentalists and non-musicians active controls",
-      "authors": [
-        "Maélie Royal",
-        "Marc-André Marion-Flamand",
-        "Roxane Parent",
-        "Pascale Tremblay"
-      ],
-      "journal": "Hearing Research",
-      "publication_date": "2027-02-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/j.heares.2026.109923",
-      "url": "https://doi.org/10.1016/j.heares.2026.109923",
-      "abstract": null,
-      "publication_stage": "early_access",
-      "section": "Speech Communication",
-      "keywords": [],
-      "tags": [
-        "speech perception"
-      ],
-      "source": "crossref",
-      "available_online_date": "2026-12-23",
-      "first_seen_at": "2026-12-25T09:16:10Z"
-    },
     {
       "title": "A multi-view AI-driven behavioral analysis system for quantifying vestibular deficits across diverse mouse models",
       "authors": [
@@ -530,6 +506,71 @@
       ],
       "needs_review": false,
       "first_seen_at": "2026-10-29T08:37:24Z"
+    },
+    {
+      "title": "Associations Between Cognition and Speech Understanding in Cochlear Implant Candidates.",
+      "authors": [
+        "Paul Mick",
+        "Natalie Morog",
+        "Jiwon Yoon",
+        "Richard Ngo",
+        "M Kathleen Pichora-Fuller",
+        "Walter Wittich",
+        "Natalie Phillips"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "year",
+      "doi": "10.1097/aud.0000000000001867",
+      "url": "https://doi.org/10.1097/aud.0000000000001867",
+      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001867~associations-between-cognition-and-speech-understanding-in",
+      "abstract": "Individuals who are being considered for cochlear implantation are assessed with tests of speech understanding to estimate hearing aid adequacy and, thus, cochlear implant (CI) candidacy. Lower scores suggest a CI may provide benefit, and specific thresholds (e.g., <60% correct responses) are established as criteria for CI. The influence of cognition on speech understanding is not considered in most CI clinics or in candidacy criteria, despite a scientific literature describing its importance for speech understanding when the signal is ambiguous (e.g., due to hearing loss or background noise). It is unclear if there is an upper limit of hearing loss (e.g., as determined by pure-tone threshold average [PTA]) beyond which the afferent signal does not provide enough information to facilitate cognitive processing for speech understanding. The objectives of the study were to determine, among adults presenting for CI candidacy assessment, the degree to which measures of executive function and memory are associated with performance on common tests of speech understanding used in CI clinics, and whether associations are larger in patients with lower (better) PTA. Adult participants presenting for CI candidacy assessment at a tertiary referral center were recruited. An existing dementia diagnosis was an exclusion criterion. Participants underwent routine CI candidacy assessments. Cognition was assessed using the Brief Visuospatial Memory Test-Revised, the Mental Alternation Test, the Animal Fluency Test, semantic fluency tests, and the Stroop test. Tests of speech understanding included the AzBio sentence test (in noise and quiet) and the consonant-nucleus-consonant word test (in quiet). Associations between cognition and speech understanding were determined using multivariable linear regression, adjusting for age, sex, deafness duration, and PTA. Multiplicative interaction terms were used to test for interactions between cognitive variables and PTA. There were 64 participants in total (PTA range 70 to 120+ dB HL). Multivariable regression results were as follows: Mental Alternation Test was associated with AzBio sentence-in-noise performance for individuals with PTA <92 dB HL and with AzBio sentence-in-quiet performance for individuals with PTA <87 dB HL. Brief Visuospatial Memory Test-Revised was associated with consonant-nucleus-consonant for individuals with PTA <100 dB HL (all associations in the expected direction). Measures of memory and executive function were positively associated with speech understanding among potential CI candidates with better hearing (i.e., PTA <87 to 100 dB HL, depending on the speech test). The results suggest that speech understanding scores are a function of both the adequacy of the afferent signal and cognitive processing among CI candidates with better PTA.",
+      "ai_analysis": {
+        "scientific_question": "在成人人工耳蜗候选者中，执行功能和记忆测量与临床常用言语理解测试成绩的关联程度如何，以及这些关联在纯音听阈均值（PTA）较低（较好）的患者中是否更大？",
+        "key_highlight": "研究发现，在PTA较好（约<87至100 dB HL，因言语测试而异）的候选者中，记忆与执行功能测量与言语理解成绩呈正向关联。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示，在PTA较好的候选者中，言语理解成绩可能同时取决于传入信号的充分性和认知加工，但这一含义尚需进一步研究验证。",
+        "evidence": [
+          "Mental Alternation Test was associated with AzBio sentence-in-noise performance for individuals with PTA <92 dB HL and with AzBio sentence-in-quiet performance for individuals with PTA <87 dB HL.",
+          "Measures of memory and executive function were positively associated with speech understanding among potential CI candidates with better hearing (i.e., PTA <87 to 100 dB HL, depending on the speech test)."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "4858c5334fb9ab68",
+        "updated_at": "2026-11-05T09:39:35Z"
+      },
+      "first_author_affiliation": "Department of Surgery, University of Saskatchewan, Saskatoon, Canada.",
+      "last_author_affiliation": "Department of Psychology, Concordia University, Montréal, Canada.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860752/",
+      "open_access_source": "pubmed_pmc",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "open_access_image_checked_at": "2026-11-03T09:42:29Z",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860752/",
+      "pubmed_full_text_source": "pmc",
+      "media_checked_at": "2026-11-03T09:42:30Z",
+      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Cochlear implant",
+        "Cognition",
+        "Executive function",
+        "Memory",
+        "Speech discrimination",
+        "Speech understanding"
+      ],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "cochlear implant",
+        "hearing aid"
+      ],
+      "source": "pubmed",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:41:35Z"
     },
     {
       "title": "Auditory brainstem responses reveal persistent temporal processing deficits after noise-induced temporary threshold shift in macaques",
@@ -1683,6 +1724,7 @@
       "publication_date_precision": "year",
       "doi": "10.1109/taslpro.2026.3757107",
       "url": "https://doi.org/10.1109/taslpro.2026.3757107",
+      "full_text_url": "https://ieeexplore.ieee.org/document/11812566/",
       "abstract": null,
       "first_author_affiliation": "Technical University of Denmark",
       "last_author_affiliation": "Technical University of Denmark",
@@ -1690,6 +1732,8 @@
       "open_access_url": "http://xplorestaging.ieee.org/ielx8/10723155/11841257/11812566.pdf?arnumber=11812566",
       "open_access_source": "crossref_license",
       "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "open_access_image_checked_at": "2027-01-01T09:55:57Z",
+      "media_checked_at": "2027-01-01T09:55:57Z",
       "section": null,
       "keywords": [],
       "tags": [],
@@ -1705,10 +1749,7 @@
         "title"
       ],
       "needs_review": false,
-      "first_seen_at": "2026-11-25T11:27:09Z",
-      "full_text_url": "https://ieeexplore.ieee.org/document/11812566/",
-      "media_checked_at": "2027-01-01T09:55:57Z",
-      "open_access_image_checked_at": "2027-01-01T09:55:57Z"
+      "first_seen_at": "2026-11-25T11:27:09Z"
     },
     {
       "title": "Enhancing better-ear listening by creating low-frequency level cues: A free-field evaluation of contralateral sound field attenuation in hearing-aid users",
@@ -1796,6 +1837,68 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-11-21",
       "first_seen_at": "2026-11-21T09:56:02Z"
+    },
+    {
+      "title": "Exploring the Relationships Between Auditory Processing, Language, Cognitive, and Speech-in-Noise Abilities in School-Aged Children.",
+      "authors": [
+        "Xuehan Zhou",
+        "Harvey Dillon",
+        "Dani Tomlin",
+        "Kelly Burgoyne",
+        "Helen Gurteen",
+        "Grace Nixon",
+        "Alisha Isaac Gudkar",
+        "Antje Heinrich"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2027-01-01",
+      "publication_date_precision": "year",
+      "doi": "10.1097/aud.0000000000001905",
+      "url": "https://doi.org/10.1097/aud.0000000000001905",
+      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001905~exploring-the-relationships-between-auditory-processing",
+      "abstract": "Understanding speech in noise and reverberation requires the integration of auditory, language, and cognitive abilities. Many children experience listening difficulties in such environments which, if persistent, can affect long-term academic outcomes. However, relative contributions of underlying processes remain poorly understood. This study investigated how nonspeech auditory processing, language and cognitive abilities contribute to phoneme identification and sentence understanding in noise in a representative sample of school-aged children. The study included 221 primary school children aged 6 to 11 yr (88 boys, 133 girls), all with normal peripheral hearing. Participants completed measures of nonspeech auditory processing, phoneme identification, and sentence understanding in noise and reverberation, as well as language ability, attention, nonverbal intelligence, and memory. Using structural equation modeling enabled us to consider the influence of multiple predictors simultaneously. A complex pattern of relationships emerged. Bottom-up nonspeech auditory processing supported phoneme identification, which in turn supported sentence understanding in noise. Language ability had a direct top-down influence on sentence understanding. Memory and intelligence contributed indirectly through their influence on language. Minimal associations were observed between cognition and nonspeech auditory processing, supporting a conceptual distinction between auditory and higher-level processes. The results show that bottom-up and top-down abilities make distinct contributions to listening and identify direct and indirect pathways underlying children's listening in adverse conditions. Auditory processing contributed to phoneme perception, which in turn supported sentence understanding in noise. Language abilities exerted a strong independent influence to sentence understanding in noise, while nonverbal intelligence and memory affected performance only indirectly through language.",
+      "ai_analysis": {
+        "scientific_question": "在学龄儿童中，非言语听觉加工、语言与认知能力如何分别贡献于噪声及混响环境下的音素识别与句子理解？",
+        "key_highlight": "研究通过结构方程模型发现，自下而上的听觉加工支持音素识别并进而支持噪声中句子理解，语言能力则对句子理解有直接的自上而下影响，而记忆与智力通过语言间接起作用。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示听觉加工与语言能力对不利条件下的聆听有各自独立的贡献路径，但这属于基于相关模型的推断，尚需进一步研究验证其因果与临床意义。",
+        "evidence": [
+          "Bottom-up nonspeech auditory processing supported phoneme identification, which in turn supported sentence understanding in noise.",
+          "Language ability had a direct top-down influence on sentence understanding."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "a55f05c94fa31467",
+        "updated_at": "2026-11-08T09:09:33Z"
+      },
+      "first_author_affiliation": "Manchester Centre for Audiology and Deafness, Division of Human Communication, Development & Hearing, School of Health Sciences, The University of Manchester, Manchester, United Kingdom.",
+      "last_author_affiliation": "Manchester Centre for Audiology and Deafness, Division of Human Communication, Development & Hearing, School of Health Sciences, The University of Manchester, Manchester, United Kingdom.",
+      "open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860741/",
+      "open_access_source": "pubmed_pmc",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "open_access_image_checked_at": "2026-11-03T09:42:31Z",
+      "pubmed_full_text_available": true,
+      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860741/",
+      "pubmed_full_text_source": "pmc",
+      "media_checked_at": "2026-11-03T09:42:31Z",
+      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Auditory processing",
+        "Cognition",
+        "Language processing",
+        "Listening difficulties",
+        "Speech-in-noise perception"
+      ],
+      "tags": [
+        "speech perception"
+      ],
+      "source": "pubmed",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:41:35Z"
     },
     {
       "title": "Exploring the effect of attention on the acoustic change complex: cross-condition reliability and between-subject variability",
@@ -3698,19 +3801,6 @@
       "doi": "10.1121/10.0047678",
       "url": "https://doi.org/10.1121/10.0047678",
       "abstract": "Understanding why some normal-hearing listeners struggle more than others in “cocktail-party” listening environments remains a challenge in auditory science. Although acoustic cues above 8 kHz can support speech perception, their role in segregating competing speech is not fully understood. The present study examined whether variability in extended high-frequency (EHF) hearing accounts for differences in speech perception across multi-talker listening conditions. Speech recognition thresholds (SRTs) were measured in young adults (18–31 years) with normal clinical audiograms using digit triplets presented with two-talker maskers under four conditions that systematically varied talker-sex and spatial cues: baseline (collocated, talker-sex matched), talker cue (collocated, talker-sex mismatched), spatial cue (spatially separated, talker-sex matched), and combined cue (spatially separated, talker-sex mismatched). Puretone average for EHFs significantly predicted SRTs in the talker-cue, spatial-cue, and combined-cue conditions but not in the baseline condition. In contrast, thresholds at standard frequencies, age, or sex did not predict performance in any condition. These findings suggest that variability in EHF hearing sensitivity can partly explain individual differences in speech perception in multi-talker environments, particularly when spatial cues are available to support segregation of competing speech streams. Among listeners with normal audiograms, EHF sensitivity captures aspects of auditory function not reflected in standard audiometric thresholds, highlighting its potential relevance to real-world listening difficulties.",
-      "first_author_affiliation": "Department of Speech, Language and Hearing Sciences, The University of Texas at Austin , Austin, Texas 78712,",
-      "last_author_affiliation": "Department of Speech, Language and Hearing Sciences, The University of Texas at Austin , Austin, Texas 78712,",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [],
-      "tags": [
-        "clinical audiology",
-        "priority section",
-        "real-world listening",
-        "speech perception"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-31",
-      "first_seen_at": "2027-01-01T09:54:10Z",
       "ai_analysis": {
         "scientific_question": "在临床听力图正常的年轻成人中，扩展高频（EHF）听敏度的个体差异是否能解释多说话人“鸡尾酒会”聆听条件下言语识别阈值的差异？",
         "key_highlight": "EHF纯音平均听阈显著预测了说话人线索、空间线索和联合线索条件下的言语识别阈值，但在基线条件下不具预测作用，而标准频率听阈、年龄和性别在任何条件下均未预测表现。",
@@ -3726,7 +3816,20 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "c105121f0a64d816",
         "updated_at": "2027-01-01T09:59:05Z"
-      }
+      },
+      "first_author_affiliation": "Department of Speech, Language and Hearing Sciences, The University of Texas at Austin , Austin, Texas 78712,",
+      "last_author_affiliation": "Department of Speech, Language and Hearing Sciences, The University of Texas at Austin , Austin, Texas 78712,",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [],
+      "tags": [
+        "clinical audiology",
+        "priority section",
+        "real-world listening",
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-31",
+      "first_seen_at": "2027-01-01T09:54:10Z"
     },
     {
       "title": "Efficient modeling of nonlinear difference-frequency sound fields generated by vortex-based parametric array loudspeakers",
@@ -3743,14 +3846,6 @@
       "doi": "10.1121/10.0047634",
       "url": "https://doi.org/10.1121/10.0047634",
       "abstract": "Acoustic vortex beams carry orbital angular momentum and have attracted interest in diverse applications. When vortex modes are introduced into parametric array loudspeakers (PALs), nonlinear wave mixing gives rise to a modal selection rule for the demodulated audio sound field, whose azimuthal order is the difference between the topological charges of the two ultrasonic primary waves. However, efficient modeling of vortex-based PALs is challenging because the audio sound field is generated by a distributed nonlinear virtual source, and the non-axisymmetric source distributions cannot be handled by the conventional axisymmetric King integral. In this work, generalized linear King integrals are combined with Hankel transforms and axial convolution for nonlinear modeling of PALs with single azimuthal source modes. By exploiting azimuthal orthogonality, the ultrasonic pressure is reduced to a Hankel-transform representation, and the particle velocity components involve the same and adjacent transform orders. For the audio sound field, the virtual source density carries the selected azimuthal order. The audio sound pressure is then calculated using the corresponding Hankel transform and fast Fourier transform-based axial convolution, with the local nonlinear contribution included through an algebraic correction. Numerical results validate the accuracy and stability of the proposed method.",
-      "first_author_affiliation": "Key Laboratory of Modern Acoustics and Institute of Acoustics, Nanjing University , Nanjing 210093,",
-      "last_author_affiliation": "Key Laboratory of Modern Acoustics and Institute of Acoustics, Nanjing University , Nanjing 210093,",
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-30",
-      "first_seen_at": "2026-12-31T09:33:55Z",
       "ai_analysis": {
         "scientific_question": "如何高效建模由涡旋型参量阵扬声器产生的非线性差频声场，尤其是当声源分布非轴对称、传统轴对称King积分不再适用时？",
         "key_highlight": "该工作将广义线性King积分与Hankel变换及轴向卷积结合，利用方位角正交性把超声声压化为Hankel变换表示，并通过代数修正纳入局部非线性贡献，数值结果验证了方法的精度与稳定性。",
@@ -3766,7 +3861,15 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "adc4cc7bb65fce21",
         "updated_at": "2027-01-01T09:59:07Z"
-      }
+      },
+      "first_author_affiliation": "Key Laboratory of Modern Acoustics and Institute of Acoustics, Nanjing University , Nanjing 210093,",
+      "last_author_affiliation": "Key Laboratory of Modern Acoustics and Institute of Acoustics, Nanjing University , Nanjing 210093,",
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-30",
+      "first_seen_at": "2026-12-31T09:33:55Z"
     },
     {
       "title": "Frequency-dependent acoustic attenuation of urinary stones: Implications for shock wave lithotripsy",
@@ -3848,6 +3951,59 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-30",
       "first_seen_at": "2026-12-31T09:33:55Z"
+    },
+    {
+      "title": "The Effect of Stimulation Rate on Speech Cue Discrimination in Cochlear-Implant Users",
+      "authors": [
+        "Erin Doyle",
+        "Anna R. Tinnemore",
+        "Nicole Nguyen",
+        "Matthew J. Goupell"
+      ],
+      "journal": "Ear and Hearing",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "day",
+      "doi": "10.1097/aud.0000000000001907",
+      "url": "https://doi.org/10.1097/aud.0000000000001907",
+      "abstract": "Objectives: Cochlear implants (CIs) are capable of partially restoring speech recognition in individuals with moderate-to-profound hearing loss who receive limited benefit from hearing aids; however, outcomes among CI recipients are highly variable. Individualized programming of the devices by audiologists can help to achieve the best possible outcomes for poorer-performing CI recipients. Most CI users’ processors are programmed using a default stimulation rate, despite evidence that some individuals benefit from non-default stimulation rates. The goal of this study was to determine how to optimize stimulation rate for the perception of various speech cues in single words, and whether individual patient factors such as age and duration of severe-to-profound hearing loss may predict that effect. It was hypothesized that temporal-cue discrimination would improve with increasing stimulation rate and spectral-cue discrimination would worsen with increasing stimulation rate. Further, it was hypothesized that the optimal stimulation rate would vary across individuals, with older individuals and those with longer durations of severe-to-profound hearing loss benefiting from lower stimulation rates. Design: Temporal-cue discrimination, spectral-cue discrimination, and sentence recognition were measured in 17 adult Cochlear Ltd. CI users ranging in age from 19 to 83 years. Performance was measured for each participant using programs created at five stimulation rates: 250, 500, 720, 900, and 1800 pulses per second. Temporal- and spectral-cue discrimination was evaluated using a phoneme categorization task with continua created between four word pairs varying in a single cue: Dish-Ditch (silent interval duration), Beak-Peak (voice onset time), Wheat-Weed (vowel duration), and Bid-Bed (formant frequency). Sentence recognition was evaluated using sentences from the Perceptually Robust English Sentence Test Open-set. Results: Dish-Ditch discrimination (temporal contrast, silent interval duration) improved with increasing stimulation rate for younger, but not older participants. Bid-Bed discrimination (spectral contrast, formant frequency change) demonstrated a significant age by stimulation rate interaction. The effect of stimulation rate on sentence recognition was not significant at the group level, but some individual participants, regardless of age or duration of severe-to-profound hearing loss, showed large changes in performance with changes in stimulation rate. Conclusions: The optimal stimulation rate varied across adult CI users and the type of speech cue being assessed. Furthermore, it was not readily predicted by participant age or duration of severe-to-profound hearing loss. When a CI patient is not meeting performance expectations with their device, analysis of the types of cues that are problematic for that individual, along with consideration of patient factors, may provide guidance to audiologists for changing stimulation rate away from a default rate. Further work exploring additional individual factors that may influence the effect of stimulation rate on speech recognition with a CI can lead to more efficient, informed, and clinically feasible methods for optimizing stimulation rate during CI programming.",
+      "first_author_affiliation": "Department of Hearing and Speech Sciences, University of Maryland, College Park, Maryland, USA",
+      "last_author_affiliation": "Department of Hearing and Speech Sciences, University of Maryland, College Park, Maryland, USA",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Cochlear implants",
+        "Spectral processing",
+        "Speech discrimination",
+        "Speech recognition",
+        "Stimulation rate",
+        "Temporal processing"
+      ],
+      "tags": [
+        "auditory physiology",
+        "clinical audiology",
+        "cochlear implant",
+        "hearing aid",
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-30",
+      "first_seen_at": "2027-01-02T09:18:56Z",
+      "ai_analysis": {
+        "scientific_question": "刺激速率如何影响人工耳蜗使用者对单词中不同语音线索的辨别，以及年龄和重度至极重度听力损失持续时间等个体因素能否预测这种影响？",
+        "key_highlight": "最佳刺激速率因使用者和所评估的语音线索类型而异，且不能由年龄或重度至极重度听力损失持续时间轻易预测。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "当人工耳蜗使用者未达到预期表现时，分析其存在困难的线索类型并结合患者因素，可能为听力师调整默认刺激速率提供参考；摘要同时指出仍需探索其他个体因素。",
+        "evidence": [
+          "The optimal stimulation rate varied across adult CI users and the type of speech cue being assessed.",
+          "Furthermore, it was not readily predicted by participant age or duration of severe-to-profound hearing loss."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "d8e5965f7556af86",
+        "updated_at": "2027-01-02T09:23:59Z"
+      }
     },
     {
       "title": "Active feedback control on non-Hermitian skin effect of odd elastic metamaterial",
@@ -4576,6 +4732,22 @@
       "doi": "10.1016/j.heares.2026.109928",
       "url": "https://doi.org/10.1016/j.heares.2026.109928",
       "abstract": "Understanding speech in noisy environments relies strongly on binaural cues such as interaural time and level differences (ITDs and ILDs), which support spatial hearing and the segregation of competing sound sources. When these cues are degraded, listeners experience substantial difficulty in complex acoustic environments. Behavioural measures of binaural benefit, such as binaural masking level differences, binaural intelligibility level differences, and spatial release from masking (SRM), are well established in normal-hearing (NH) listeners, but they require an active behavioural response. Neural speech tracking using electroencephalography (EEG) has emerged as a promising approach for quantifying neural processing of continuous speech, yet its sensitivity to spatial hearing cues remains insufficiently characterised. We investigated the neural correlates of spatial release from masking in NH listeners using EEG-based neural speech tracking. Nineteen participants listened to continuous Dutch speech stories presented with masking noise under two spatial configurations, collocated (S0N0) and spatially separated (S0N90), across multiple signal-to-noise ratios (SNRs). Neural tracking of the speech envelope was quantified using both envelope reconstruction and temporal response function (TRF) analyses. Spatial separation enhanced neural tracking of the target speech envelope, particularly at challenging SNRs where self-reported SRM was also observed. TRF analysis further revealed increased amplitudes and decreased latencies of late cortical components consistent with spatial unmasking effects. These findings show that neural speech tracking is sensitive to cortical correlates of spatial unmasking and broadly parallels behavioural improvements in speech understanding. Establishing these relationships in NH listeners supports the development of objective neural measures for evaluating binaural benefit in difficult-to-test populations.",
+      "ai_analysis": {
+        "scientific_question": "在正常听力者中，基于脑电的语音包络神经追踪能否反映空间释放掩蔽（SRM）的神经相关变化？",
+        "key_highlight": "空间分离增强了目标语音包络的神经追踪，尤其在困难信噪比下，并与自报的SRM及晚期皮层成分的幅度增大、潜伏期缩短相一致。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "在正常听力者中建立这些关系，可为在难以进行行为测试的人群中开发评估双耳获益的客观神经指标提供支持，但这属于潜在应用而非已证实的结论。",
+        "evidence": [
+          "Spatial separation enhanced neural tracking of the target speech envelope, particularly at challenging SNRs where self-reported SRM was also observed.",
+          "TRF analysis further revealed increased amplitudes and decreased latencies of late cortical components consistent with spatial unmasking effects."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "35ee4c5397492197",
+        "updated_at": "2027-01-01T09:59:13Z"
+      },
       "last_author_affiliation": "KU Leuven, Dept. Neurosciences, ExpORL, Leuven, Belgium. Electronic address: jan.wouters@kuleuven.be.",
       "publication_stage": "early_access",
       "section": "Psychological and Physiological Acoustics",
@@ -4592,23 +4764,7 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-24",
-      "first_seen_at": "2026-12-25T09:16:10Z",
-      "ai_analysis": {
-        "scientific_question": "在正常听力者中，基于脑电的语音包络神经追踪能否反映空间释放掩蔽（SRM）的神经相关变化？",
-        "key_highlight": "空间分离增强了目标语音包络的神经追踪，尤其在困难信噪比下，并与自报的SRM及晚期皮层成分的幅度增大、潜伏期缩短相一致。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "在正常听力者中建立这些关系，可为在难以进行行为测试的人群中开发评估双耳获益的客观神经指标提供支持，但这属于潜在应用而非已证实的结论。",
-        "evidence": [
-          "Spatial separation enhanced neural tracking of the target speech envelope, particularly at challenging SNRs where self-reported SRM was also observed.",
-          "TRF analysis further revealed increased amplitudes and decreased latencies of late cortical components consistent with spatial unmasking effects."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "35ee4c5397492197",
-        "updated_at": "2027-01-01T09:59:13Z"
-      }
+      "first_seen_at": "2026-12-25T09:16:10Z"
     },
     {
       "title": "Rule-Based Audiometric Pattern Classification and Mild Cognitive Impairment Among Japanese Older Adults: The Hitachi Health Study II",
@@ -4948,22 +5104,6 @@
       "doi": "10.1016/j.heares.2026.109924",
       "url": "https://doi.org/10.1016/j.heares.2026.109924",
       "abstract": "Temporal modulation processing, including the integration and comparison of information across frequency channels, is important for auditory perception, particularly for speech understanding in complex listening environments. Individuals with autism spectrum disorder (ASD) often exhibit atypical sensory processing, but these auditory processes have not been systematically investigated in this population. This study examined temporal modulation processing within and across frequency channels in adults with ASD using comodulation masking release (CMR) and modulation detection interference (MDI). Eighteen adults with ASD and 23 control adults with normal hearing participated. In Experiment 1, signal detection thresholds were measured under comodulated masker, anti-phase masker, and on-frequency sinusoidally amplitude-modulated (SAM) tone masker conditions to evaluate CMR. In Experiment 2, modulation detection thresholds were measured under SAM tone masker, pure-tone masker, and no-masker conditions to evaluate MDI. In addition to mean thresholds, between-subject variability and within-subject variability across the three threshold estimates for each participant were compared between groups. Significant effects of condition, but no group differences or interactions, were observed in both experiments. No statistically significant group differences in within-subject variability were detected. However, adults with ASD exhibited significantly greater between-subject variability in the on-frequency SAM tone masker condition of the CMR experiment (Bonferroni-corrected p = 0.011). No statistically significant group differences were observed in mean CMR or MDI performance. The exploratory finding of greater between-subject variability in one CMR condition suggests that examining variability in addition to mean performance may provide additional information about auditory processing in adults with ASD.",
-      "last_author_affiliation": "Communication Science Laboratories, NTT, Inc., Atsugi, Kanagawa, Japan.",
-      "publication_stage": "early_access",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [
-        "Autism spectrum disorder",
-        "Comodulation masking release",
-        "Heterogeneity",
-        "Modulation detection interference",
-        "Temporal modulation processing"
-      ],
-      "tags": [
-        "psychoacoustics"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-12-23",
-      "first_seen_at": "2026-12-25T09:16:10Z",
       "ai_analysis": {
         "scientific_question": "在成人自闭症谱系障碍（ASD）群体中，跨频率通道的时间调制加工（以共调制掩蔽释放CMR和调制检测干扰MDI衡量）是否与正常听力对照组存在差异？",
         "key_highlight": "两项实验均未发现ASD组与对照组在平均CMR或MDI表现及组内变异性上的显著差异，但ASD组在CMR实验的同频SAM音掩蔽条件下表现出显著更大的组间（被试间）变异性。",
@@ -4979,6 +5119,72 @@
         "prompt_version": "2026-10-04-abstract-evidence",
         "abstract_hash": "b918bd023b676327",
         "updated_at": "2027-01-01T09:59:14Z"
+      },
+      "last_author_affiliation": "Communication Science Laboratories, NTT, Inc., Atsugi, Kanagawa, Japan.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Autism spectrum disorder",
+        "Comodulation masking release",
+        "Heterogeneity",
+        "Modulation detection interference",
+        "Temporal modulation processing"
+      ],
+      "tags": [
+        "psychoacoustics"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-23",
+      "first_seen_at": "2026-12-25T09:16:10Z"
+    },
+    {
+      "title": "Frequency discrimination and verbal short-term memory as predictors of speech perception under adverse listening conditions in aging singers, instrumentalists and non-musicians active controls",
+      "authors": [
+        "Maélie Royal",
+        "Marc-André Marion-Flamand",
+        "Roxane Parent",
+        "Pascale Tremblay"
+      ],
+      "journal": "Hearing Research",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "doi": "10.1016/j.heares.2026.109923",
+      "url": "https://doi.org/10.1016/j.heares.2026.109923",
+      "abstract": "Speech perception is challenged by both background noise, which degrades the signal, and talker variability, which increases processing demands. With age, these difficulties intensify, possibly due to declines in pitch discrimination and verbal short-term memory. Musical practice has been proposed as a potential protective factor, but its impact on these age-related challenges remains uncertain. In this study, we characterized the effect of age on speech perception while considering both extrinsic factors (talker variability and background noise) and intrinsic factors (auditory frequency discrimination and verbal short-term memory capacities). One hundred twenty-two adults aged 20-88 were recruited, consisting of 39 amateur singers, 43 amateur instrumentalists, and 40 non-musician active controls. Participants completed a syllable discrimination task in which noise level and talker variability were manipulated. Sensitivity (d') and reaction times (RT) were analyzed. Our results show that sensitivity decreased with lower SNR and talker variability, more so when combined. Older age was associated with longer RTs and lower d', but we found no evidence that either factor amplified age differences in d'. At +3 and 0 dB SNR, age differences in RT were smaller with mixed talkers. Better frequency discrimination was associated with a weaker negative association between age and d', but only in the single-talker condition. The association between verbal short-term memory and age differences also depended on SNR and talker variability but was not significant within any single condition. We found no evidence of differences between singers, instrumentalists, and active controls. Our findings clarify how listener characteristics and listening conditions jointly shape age-related differences in speech perception and refine expectations regarding the benefits of musical experience.",
+      "last_author_affiliation": "CERVO Brain Research Centre, Quebec City, Canada; Université Laval, Faculté de Médecine, École des Sciences de la Réadaptation, Quebec City, Canada; Centre for Research on Brain, Language and Music - CRBLM, Montreal, Canada. Electronic address: pascale.tremblay@fmed.ulaval.ca.",
+      "publication_stage": "early_access",
+      "section": "Psychological and Physiological Acoustics",
+      "keywords": [
+        "Aging",
+        "Frequency discrimination",
+        "Instrumentalists",
+        "Singers",
+        "Speech perception",
+        "Talker variability",
+        "Verbal short-term memory"
+      ],
+      "tags": [
+        "psychoacoustics",
+        "speech perception"
+      ],
+      "source": "crossref+pubmed",
+      "available_online_date": "2026-12-23",
+      "first_seen_at": "2026-12-25T09:16:10Z",
+      "ai_analysis": {
+        "scientific_question": "年龄、听觉频率辨别与言语短时记忆如何共同影响不同说话人变异和背景噪声条件下的语音感知差异？",
+        "key_highlight": "研究发现年龄与反应时延长和辨别力下降相关，但噪声和说话人变异并未放大年龄相关的辨别力差异，且未发现歌手、器乐演奏者与活跃非音乐者之间存在差异。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "结果提示年龄相关语音感知差异受听者特征与聆听条件共同影响，并需重新审视对音乐经验益处的预期；但摘要未报告因果机制或干预效果。",
+        "evidence": [
+          "Older age was associated with longer RTs and lower d', but we found no evidence that either factor amplified age differences in d'.",
+          "We found no evidence of differences between singers, instrumentalists, and active controls."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "8dc1016469bc07b5",
+        "updated_at": "2027-01-02T09:24:05Z"
       }
     },
     {
@@ -5011,7 +5217,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-23",
-      "first_seen_at": "2026-12-25T09:16:10Z"
+      "first_seen_at": "2026-12-25T09:16:10Z",
+      "ai_analysis": {
+        "scientific_question": "这篇讣告如何概述Henning Scheich的科学生涯及其对听觉皮层研究的贡献？",
+        "key_highlight": "摘要指出，Scheich结合行为、电生理、神经解剖和功能成像方法，表明听觉皮层加工受学习、任务需求、多感官交互和行为情境的根本影响，并提出“认知听觉皮层”和“语义处理器”概念。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "摘要认为，Scheich最持久的科学遗产可能在于其跨物种、跨方法和跨学科的整合式神经科学取向，而非任何单一发现。",
+        "evidence": [
+          "This obituary traces his scientific career, from his early studies in comparative neurobiology and neuroethology to his pioneering contributions to our understanding of auditory cortical function, learning, and memory.",
+          "These findings, considered alongside parallel developments in international auditory neuroscience, culminated in his concepts of the \"cognitive auditory cortex\" and the \"semantic processor\", challenging traditional views of sensory cortical function."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "b7793d33f62b2d73",
+        "updated_at": "2027-01-02T09:24:10Z"
+      }
     },
     {
       "title": "Intracochlear sound pressure during temporal bone drilling in human cadaver heads",
@@ -5043,7 +5265,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-23",
-      "first_seen_at": "2026-12-25T09:16:10Z"
+      "first_seen_at": "2026-12-25T09:16:10Z",
+      "ai_analysis": {
+        "scientific_question": "颞骨钻孔在人类尸体头部中产生的耳蜗内压力有多大，其传播途径是什么，对应的自由场声压级估计是多少，以及同侧与对侧钻孔有何差异？",
+        "key_highlight": "颞骨钻孔产生很高的耳蜗内压力，宽带差分耳蜗内压力中位数为122.4至141.1 dB SPL（估计自由场等效为109.5至129.1 dB SPL），且与鼓岬速度在约1至10 kHz高度相干，提示存在显著的骨传导贡献。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "这些结果提示颞骨钻孔可能对同侧和对侧耳均构成噪声性听力损失的潜在风险，但摘要中的自由场声压级仅为估计值，不能据此断定实际听力损伤。",
+        "evidence": [
+          "Broadband differential intracochlear pressure medians ranged from 122.4 to 141.1 dB SPL (estimated free-field equivalent 109.5 to 129.1 dB SPL), with a between-specimen spread of 18.7 dB",
+          "Temporal-bone drilling generates high intracochlear pressure, consistent with a substantial bone-conducted contribution, presenting a potential risk of noise-induced hearing loss to both ipsilateral and contralateral ears."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "ea6e70b159d076db",
+        "updated_at": "2027-01-02T09:24:11Z"
+      }
     },
     {
       "title": "Speech intelligibility benefits of contralateral sound attenuation in normal-hearing listeners and hearing-aid users in a dynamic cocktail-party environment",
@@ -5078,7 +5316,23 @@
       ],
       "source": "crossref+pubmed",
       "available_online_date": "2026-12-23",
-      "first_seen_at": "2026-12-25T09:16:10Z"
+      "first_seen_at": "2026-12-25T09:16:10Z",
+      "ai_analysis": {
+        "scientific_question": "对侧声音衰减（CSA）在具有混响、多个干扰声源且掩蔽声位置不可预测的动态鸡尾酒会场景中，是否仍能为正常听力者和助听器使用者带来言语识别获益？",
+        "key_highlight": "摘要报告CSA在各SSN位置和单/双耳聆听模式下维持或改善了言语识别，助听器使用者的总体获益大于正常听力者，并提高了空间掩蔽释放。",
+        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
+        "research_implication": "摘要结果提示CSA可能适用于更接近真实的动态复杂聆听环境，但具体适用条件与机制仍需进一步研究确认。",
+        "evidence": [
+          "CSA maintained or improved speech recognition across SSN locations and listening modes, with a greater overall benefit in HA users than in NH listeners.",
+          "CSA also increased spatial release from masking, yielding a larger increase for HA users."
+        ],
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "language": "zh",
+        "prompt_version": "2026-10-04-abstract-evidence",
+        "abstract_hash": "1b504e530000a752",
+        "updated_at": "2027-01-02T09:24:13Z"
+      }
     },
     {
       "title": "Statistical inference of oceanic interior sound speeds from satellite surface products",
@@ -14670,71 +14924,6 @@
       "first_seen_at": "2026-11-03T09:40:40Z"
     },
     {
-      "title": "Associations Between Cognition and Speech Understanding in Cochlear Implant Candidates",
-      "authors": [
-        "Paul Mick",
-        "Natalie Morog",
-        "Jiwon Yoon",
-        "Richard Ngo",
-        "M. Kathleen Pichora-Fuller",
-        "Walter Wittich",
-        "Natalie Phillips"
-      ],
-      "journal": "Ear and Hearing",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1097/aud.0000000000001867",
-      "url": "https://doi.org/10.1097/aud.0000000000001867",
-      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001867~associations-between-cognition-and-speech-understanding-in",
-      "abstract": "Objectives: Individuals who are being considered for cochlear implantation are assessed with tests of speech understanding to estimate hearing aid adequacy and, thus, cochlear implant (CI) candidacy. Lower scores suggest a CI may provide benefit, and specific thresholds (e.g., <60% correct responses) are established as criteria for CI. The influence of cognition on speech understanding is not considered in most CI clinics or in candidacy criteria, despite a scientific literature describing its importance for speech understanding when the signal is ambiguous (e.g., due to hearing loss or background noise). It is unclear if there is an upper limit of hearing loss (e.g., as determined by pure-tone threshold average [PTA]) beyond which the afferent signal does not provide enough information to facilitate cognitive processing for speech understanding. The objectives of the study were to determine, among adults presenting for CI candidacy assessment, the degree to which measures of executive function and memory are associated with performance on common tests of speech understanding used in CI clinics, and whether associations are larger in patients with lower (better) PTA. Design: Adult participants presenting for CI candidacy assessment at a tertiary referral center were recruited. An existing dementia diagnosis was an exclusion criterion. Participants underwent routine CI candidacy assessments. Cognition was assessed using the Brief Visuospatial Memory Test-Revised, the Mental Alternation Test, the Animal Fluency Test, semantic fluency tests, and the Stroop test. Tests of speech understanding included the AzBio sentence test (in noise and quiet) and the consonant-nucleus-consonant word test (in quiet). Associations between cognition and speech understanding were determined using multivariable linear regression, adjusting for age, sex, deafness duration, and PTA. Multiplicative interaction terms were used to test for interactions between cognitive variables and PTA. Results: There were 64 participants in total (PTA range 70 to 120+ dB HL). Multivariable regression results were as follows: Mental Alternation Test was associated with AzBio sentence-in-noise performance for individuals with PTA <92 dB HL and with AzBio sentence-in-quiet performance for individuals with PTA <87 dB HL. Brief Visuospatial Memory Test-Revised was associated with consonant-nucleus-consonant for individuals with PTA <100 dB HL (all associations in the expected direction). Conclusions: Measures of memory and executive function were positively associated with speech understanding among potential CI candidates with better hearing (i.e., PTA <87 to 100 dB HL, depending on the speech test). The results suggest that speech understanding scores are a function of both the adequacy of the afferent signal and cognitive processing among CI candidates with better PTA.",
-      "ai_analysis": {
-        "scientific_question": "在成人人工耳蜗候选者中，执行功能和记忆测量与临床常用言语理解测试成绩的关联程度如何，以及这些关联在纯音听阈均值（PTA）较低（较好）的患者中是否更大？",
-        "key_highlight": "研究发现，在PTA较好（约<87至100 dB HL，因言语测试而异）的候选者中，记忆与执行功能测量与言语理解成绩呈正向关联。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "结果提示，在PTA较好的候选者中，言语理解成绩可能同时取决于传入信号的充分性和认知加工，但这一含义尚需进一步研究验证。",
-        "evidence": [
-          "Mental Alternation Test was associated with AzBio sentence-in-noise performance for individuals with PTA <92 dB HL and with AzBio sentence-in-quiet performance for individuals with PTA <87 dB HL.",
-          "Measures of memory and executive function were positively associated with speech understanding among potential CI candidates with better hearing (i.e., PTA <87 to 100 dB HL, depending on the speech test)."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "4858c5334fb9ab68",
-        "updated_at": "2026-11-05T09:39:35Z"
-      },
-      "first_author_affiliation": "Department of Surgery, University of Saskatchewan, Saskatoon, Canada",
-      "last_author_affiliation": "Department of Psychology, Concordia University, Montréal, Canada.",
-      "open_access": true,
-      "open_access_url": "https://www.ovid.com/10.1097/AUD.0000000000001867",
-      "open_access_source": "crossref_license",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "open_access_image_checked_at": "2026-11-03T09:42:29Z",
-      "pubmed_full_text_available": true,
-      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860752/",
-      "pubmed_full_text_source": "pmc",
-      "media_checked_at": "2026-11-03T09:42:30Z",
-      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [
-        "Cochlear implant",
-        "Cognition",
-        "Executive function",
-        "Memory",
-        "Speech discrimination",
-        "Speech understanding"
-      ],
-      "tags": [
-        "auditory physiology",
-        "clinical audiology",
-        "cochlear implant",
-        "hearing aid"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:41:35Z"
-    },
-    {
       "title": "Detecting whale vocalizations up to 2.5 kHz using a seafloor distributed acoustic sensing array with incorporated loops",
       "authors": [
         "Samantha C. Juber",
@@ -14785,22 +14974,6 @@
     {
       "title": "EDITORIAL BOARD",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0047229",
-      "url": "https://doi.org/10.1121/10.0047229",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:40:50Z"
-    },
-    {
-      "title": "EDITORIAL BOARD",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-11-02",
       "publication_date_precision": "day",
@@ -14813,6 +14986,22 @@
       "source": "crossref",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:40Z"
+    },
+    {
+      "title": "EDITORIAL BOARD",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-11-02",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0047229",
+      "url": "https://doi.org/10.1121/10.0047229",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-11-02",
+      "first_seen_at": "2026-11-03T09:40:50Z"
     },
     {
       "title": "Effects of vocal fold vibration on the turbulent sound generation in voiced sibilant fricatives",
@@ -14922,68 +15111,6 @@
       "source": "crossref+pubmed",
       "available_online_date": "2026-11-02",
       "first_seen_at": "2026-11-03T09:40:40Z"
-    },
-    {
-      "title": "Exploring the Relationships Between Auditory Processing, Language, Cognitive, and Speech-in-Noise Abilities in School-Aged Children",
-      "authors": [
-        "Xuehan Zhou",
-        "Harvey Dillon",
-        "Dani Tomlin",
-        "Kelly Burgoyne",
-        "Helen Gurteen",
-        "Grace Nixon",
-        "Alisha Isaac Gudkar",
-        "Antje Heinrich"
-      ],
-      "journal": "Ear and Hearing",
-      "publication_date": "2026-11-02",
-      "publication_date_precision": "day",
-      "doi": "10.1097/aud.0000000000001905",
-      "url": "https://doi.org/10.1097/aud.0000000000001905",
-      "full_text_url": "https://www.ovid.com/jnls/ear-hearing/fulltext/10.1097/aud.0000000000001905~exploring-the-relationships-between-auditory-processing",
-      "abstract": "Objectives: Understanding speech in noise and reverberation requires the integration of auditory, language, and cognitive abilities. Many children experience listening difficulties in such environments which, if persistent, can affect long-term academic outcomes. However, relative contributions of underlying processes remain poorly understood. This study investigated how nonspeech auditory processing, language and cognitive abilities contribute to phoneme identification and sentence understanding in noise in a representative sample of school-aged children. Design: The study included 221 primary school children aged 6 to 11 yr (88 boys, 133 girls), all with normal peripheral hearing. Participants completed measures of nonspeech auditory processing, phoneme identification, and sentence understanding in noise and reverberation, as well as language ability, attention, nonverbal intelligence, and memory. Using structural equation modeling enabled us to consider the influence of multiple predictors simultaneously. Results: A complex pattern of relationships emerged. Bottom-up nonspeech auditory processing supported phoneme identification, which in turn supported sentence understanding in noise. Language ability had a direct top-down influence on sentence understanding. Memory and intelligence contributed indirectly through their influence on language. Minimal associations were observed between cognition and nonspeech auditory processing, supporting a conceptual distinction between auditory and higher-level processes. Conclusions: The results show that bottom-up and top-down abilities make distinct contributions to listening and identify direct and indirect pathways underlying children’s listening in adverse conditions. Auditory processing contributed to phoneme perception, which in turn supported sentence understanding in noise. Language abilities exerted a strong independent influence to sentence understanding in noise, while nonverbal intelligence and memory affected performance only indirectly through language.",
-      "ai_analysis": {
-        "scientific_question": "在学龄儿童中，非言语听觉加工、语言与认知能力如何分别贡献于噪声及混响环境下的音素识别与句子理解？",
-        "key_highlight": "研究通过结构方程模型发现，自下而上的听觉加工支持音素识别并进而支持噪声中句子理解，语言能力则对句子理解有直接的自上而下影响，而记忆与智力通过语言间接起作用。",
-        "main_limitation": "摘要未明确报告局限，无法仅凭摘要判断。",
-        "research_implication": "结果提示听觉加工与语言能力对不利条件下的聆听有各自独立的贡献路径，但这属于基于相关模型的推断，尚需进一步研究验证其因果与临床意义。",
-        "evidence": [
-          "Bottom-up nonspeech auditory processing supported phoneme identification, which in turn supported sentence understanding in noise.",
-          "Language ability had a direct top-down influence on sentence understanding."
-        ],
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "language": "zh",
-        "prompt_version": "2026-10-04-abstract-evidence",
-        "abstract_hash": "a55f05c94fa31467",
-        "updated_at": "2026-11-08T09:09:33Z"
-      },
-      "first_author_affiliation": "Manchester Centre for Audiology and Deafness, Division of Human Communication, Development & Hearing, School of Health Sciences, The University of Manchester, Manchester, United Kingdom",
-      "last_author_affiliation": "Manchester Centre for Audiology and Deafness, Division of Human Communication, Development & Hearing, School of Health Sciences, The University of Manchester, Manchester, United Kingdom",
-      "open_access": true,
-      "open_access_url": "https://www.ovid.com/10.1097/AUD.0000000000001905",
-      "open_access_source": "crossref_license",
-      "license_url": "http://creativecommons.org/licenses/by/4.0/",
-      "open_access_image_checked_at": "2026-11-03T09:42:31Z",
-      "pubmed_full_text_available": true,
-      "pubmed_full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860741/",
-      "pubmed_full_text_source": "pmc",
-      "media_checked_at": "2026-11-03T09:42:31Z",
-      "key_image_url": "https://www.ovid.com//images/og_image_white.webp",
-      "section": "Psychological and Physiological Acoustics",
-      "keywords": [
-        "Auditory processing",
-        "Cognition",
-        "Language processing",
-        "Listening difficulties",
-        "Speech-in-noise perception"
-      ],
-      "tags": [
-        "speech perception"
-      ],
-      "source": "crossref+pubmed",
-      "available_online_date": "2026-11-02",
-      "first_seen_at": "2026-11-03T09:41:35Z"
     },
     {
       "title": "Modal radiation efficiencies that still set the benchmark",
@@ -20852,6 +20979,21 @@
     {
       "title": "Editorial Board",
       "authors": [],
+      "journal": "Hearing Research",
+      "publication_date": "2026-10-01",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00266-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "first_seen_at": "2026-09-02T07:09:02Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-10-01",
       "publication_date_precision": "day",
@@ -20864,21 +21006,6 @@
       "source": "crossref",
       "available_online_date": "2026-10-01",
       "first_seen_at": "2026-10-02T08:37:26Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
-      "journal": "Hearing Research",
-      "publication_date": "2026-10-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00266-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00266-2",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "first_seen_at": "2026-09-02T07:09:02Z"
     },
     {
       "title": "Effective model of fiber Bragg gratings for simulation of ultrasonic guided wave measurements using spectral finite elements",
@@ -24175,22 +24302,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-09-22",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0046572",
-      "url": "https://doi.org/10.1121/10.0046572",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-09-22",
-      "first_seen_at": "2026-09-23T07:48:56Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-09-22",
       "publication_date_precision": "day",
@@ -24203,6 +24314,22 @@
       "source": "crossref",
       "available_online_date": "2026-09-22",
       "first_seen_at": "2026-09-23T07:48:59Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-09-22",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0046572",
+      "url": "https://doi.org/10.1121/10.0046572",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-09-22",
+      "first_seen_at": "2026-09-23T07:48:56Z"
     },
     {
       "title": "Estimating the number of vocal bullfrogs using a single passive acoustic sensor",
@@ -33712,22 +33839,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "The Journal of the Acoustical Society of America",
-      "publication_date": "2026-08-03",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044503",
-      "url": "https://doi.org/10.1121/10.0044503",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-08-03",
-      "first_seen_at": "2026-08-04T05:26:36Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "JASA Express Letters",
       "publication_date": "2026-08-03",
       "publication_date_precision": "day",
@@ -33740,6 +33851,22 @@
       "source": "crossref",
       "available_online_date": "2026-08-03",
       "first_seen_at": "2026-08-04T05:26:37Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "The Journal of the Acoustical Society of America",
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044503",
+      "url": "https://doi.org/10.1121/10.0044503",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-08-03",
+      "first_seen_at": "2026-08-04T05:26:36Z"
     },
     {
       "title": "Examining speech transmission index thresholds for Mandarin speech intelligibility in university classrooms",
@@ -62363,18 +62490,17 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
+      "journal": "Hearing Research",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0044221",
-      "url": "https://doi.org/10.1121/10.0044221",
+      "publication_date_precision": "month",
+      "doi": "10.1016/s0378-5955(26)00174-7",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "available_online_date": "2026-07-01",
-      "first_seen_at": "2026-07-02T06:12:44Z"
+      "first_seen_at": "2026-06-05T06:46:03Z"
     },
     {
       "title": "Editorial Board",
@@ -62395,17 +62521,18 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "Hearing Research",
+      "journal": "JASA Express Letters",
       "publication_date": "2026-07-01",
-      "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00174-7",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00174-7",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0044221",
+      "url": "https://doi.org/10.1121/10.0044221",
       "abstract": null,
       "section": null,
       "keywords": [],
       "tags": [],
       "source": "crossref",
-      "first_seen_at": "2026-06-05T06:46:03Z"
+      "available_online_date": "2026-07-01",
+      "first_seen_at": "2026-07-02T06:12:44Z"
     },
     {
       "title": "Effect of ambisonic order on sound localization in the horizontal plane",
@@ -71013,22 +71140,6 @@
     {
       "title": "Editorial Board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-05-12",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043828",
-      "url": "https://doi.org/10.1121/10.0043828",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-05-12",
-      "first_seen_at": "2026-05-13T05:59:34Z"
-    },
-    {
-      "title": "Editorial Board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-05-12",
       "publication_date_precision": "day",
@@ -71041,6 +71152,22 @@
       "source": "crossref",
       "available_online_date": "2026-05-12",
       "first_seen_at": "2026-05-13T05:59:27Z"
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-05-12",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043828",
+      "url": "https://doi.org/10.1121/10.0043828",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-05-12",
+      "first_seen_at": "2026-05-13T05:59:34Z"
     },
     {
       "title": "Hearing aid effectiveness and probable dementia risk across 33 countries: A pooled analysis of seven cohorts",
@@ -78143,23 +78270,6 @@
     {
       "title": "Editorial board",
       "authors": [],
-      "journal": "JASA Express Letters",
-      "publication_date": "2026-04-01",
-      "publication_date_precision": "day",
-      "doi": "10.1121/10.0043228",
-      "url": "https://doi.org/10.1121/10.0043228",
-      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
-      "abstract": null,
-      "section": null,
-      "keywords": [],
-      "tags": [],
-      "source": "crossref",
-      "available_online_date": "2026-04-01",
-      "first_seen_at": "2026-05-14T02:28:42Z"
-    },
-    {
-      "title": "Editorial board",
-      "authors": [],
       "journal": "The Journal of the Acoustical Society of America",
       "publication_date": "2026-04-01",
       "publication_date_precision": "day",
@@ -78173,6 +78283,23 @@
       "source": "crossref",
       "available_online_date": "2026-04-01",
       "first_seen_at": "2026-05-14T02:28:38Z"
+    },
+    {
+      "title": "Editorial board",
+      "authors": [],
+      "journal": "JASA Express Letters",
+      "publication_date": "2026-04-01",
+      "publication_date_precision": "day",
+      "doi": "10.1121/10.0043228",
+      "url": "https://doi.org/10.1121/10.0043228",
+      "full_text_url": "https://pubs.aip.org/jel/article/6/4/049901/3386014/Editorial-board",
+      "abstract": null,
+      "section": null,
+      "keywords": [],
+      "tags": [],
+      "source": "crossref",
+      "available_online_date": "2026-04-01",
+      "first_seen_at": "2026-05-14T02:28:42Z"
     },
     {
       "title": "Effects of Electrode Position on Vestibular Implant Performance in Rhesus Macaque.",
@@ -81724,8 +81851,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00087-0",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
+      "doi": "10.1016/s0378-5955(26)00060-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -81739,8 +81866,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-03-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00060-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00060-2",
+      "doi": "10.1016/s0378-5955(26)00087-0",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00087-0",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -87829,8 +87956,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(26)00009-2",
-      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
+      "doi": "10.1016/s0378-5955(25)00334-x",
+      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
       "abstract": null,
       "section": null,
       "keywords": [],
@@ -87844,8 +87971,8 @@
       "journal": "Hearing Research",
       "publication_date": "2026-01-01",
       "publication_date_precision": "month",
-      "doi": "10.1016/s0378-5955(25)00334-x",
-      "url": "https://doi.org/10.1016/s0378-5955(25)00334-x",
+      "doi": "10.1016/s0378-5955(26)00009-2",
+      "url": "https://doi.org/10.1016/s0378-5955(26)00009-2",
       "abstract": null,
       "section": null,
       "keywords": [],
